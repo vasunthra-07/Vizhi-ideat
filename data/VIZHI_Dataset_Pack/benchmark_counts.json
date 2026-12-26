@@ -1,0 +1,23 @@
+{
+  "profiles": 100,
+  "dependents": 205,
+  "successors": 300,
+  "responsibilities": 1200,
+  "obligations": 500,
+  "synthetic_insurance_policies": 100,
+  "procedures": 949,
+  "decision_records": 600,
+  "access_grants": 901,
+  "dependency_graphs": 100,
+  "interviews": 100,
+  "absence_scenarios": 300,
+  "expected_outcomes": 300,
+  "recovery_workflows": 300,
+  "golden_cases": 12,
+  "authorization_cases": 12,
+  "split_by_person": {
+    "development": 70,
+    "validation": 15,
+    "test": 15
+  }
+}

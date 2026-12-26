@@ -1,0 +1,1 @@
+"""Deterministic absence simulation engine."""

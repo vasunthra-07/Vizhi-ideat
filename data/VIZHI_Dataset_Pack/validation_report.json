@@ -1,0 +1,10 @@
+{
+  "validation": "PASS",
+  "profiles": 100,
+  "scenarios_checked": 300,
+  "hand_authored_simulation_cases_checked": 12,
+  "authorization_cases_checked": 12,
+  "source_download_hashes_verified": 9,
+  "source_links_in_rag_notes": 13,
+  "warning": "Checks validate fixture consistency, not clinical/legal/actuarial accuracy or product performance."
+}

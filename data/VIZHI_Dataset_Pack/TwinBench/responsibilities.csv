@@ -1,0 +1,1201 @@
+task_id,person_id,task_code,title,category,priority,due_in_days,due_date,depends_on_task_id,documentation_status,procedure_id,backup_successor_id,backup_training,financial_obligation_id,classification,synthetic
+P001-T01,P001,BANK_RECORDS,Locate account summary,financial,high,1,2026-12-24,,missing,,,untrained,,restricted,True
+P001-T02,P001,HOUSE_BILLS,Review household bills,financial,high,6,2026-12-29,P001-T01,stale,P001-PR02,P001-S1,untrained,P001-O02,restricted,True
+P001-T03,P001,INSURANCE,Review insurance file,insurance,high,2,2026-12-25,,approved,P001-PR03,P001-S3,ready,,restricted,True
+P001-T04,P001,LOAN,Review loan installment,financial,high,13,2027-01-05,P001-T01,approved,P001-PR04,,untrained,P001-O04,restricted,True
+P001-T05,P001,CONTACTS,Notify approved contacts,personal,high,3,2026-12-26,,stale,P001-PR05,P001-S1,ready,,restricted,True
+P001-T06,P001,CALENDAR,Review commitments,operational,medium,5,2026-12-28,,approved,P001-PR06,,untrained,,restricted,True
+P001-T07,P001,INCOME,Review income records,financial,medium,9,2027-01-01,P001-T01,approved,P001-PR07,P001-S1,untrained,,restricted,True
+P001-T08,P001,PAYROLL,Prepare payroll / household support review,operational,high,16,2027-01-08,P001-T01,approved,P001-PR08,P001-S2,ready,P001-O08,restricted,True
+P001-T09,P001,VENDOR,Review supplier / service obligations,operational,high,22,2027-01-14,P001-T05,missing,,P001-S2,untrained,P001-O09,restricted,True
+P001-T10,P001,COMPLIANCE,Prepare compliance / annual admin documents,operational,medium,30,2027-01-22,P001-T06,approved,P001-PR10,P001-S3,ready,,restricted,True
+P001-T11,P001,RENEWAL,Review upcoming renewal,insurance,medium,45,2027-02-06,P001-T03,approved,P001-PR11,P001-S3,untrained,P001-O11,restricted,True
+P001-T12,P001,HANDOVER,Prepare handover summary,continuity,low,75,2027-03-08,P001-T05,approved,P001-PR12,P001-S2,ready,,restricted,True
+P002-T01,P002,BANK_RECORDS,Locate account summary,financial,high,1,2026-12-24,,missing,,P002-S1,untrained,,restricted,True
+P002-T02,P002,HOUSE_BILLS,Review household bills,financial,high,6,2026-12-29,P002-T01,missing,,P002-S1,untrained,P002-O02,restricted,True
+P002-T03,P002,INSURANCE,Review insurance file,insurance,high,4,2026-12-27,,approved,P002-PR03,P002-S3,ready,,restricted,True
+P002-T04,P002,LOAN,Review loan installment,financial,high,14,2027-01-06,P002-T01,stale,P002-PR04,,untrained,P002-O04,restricted,True
+P002-T05,P002,CONTACTS,Notify approved contacts,personal,high,3,2026-12-26,,stale,P002-PR05,P002-S1,untrained,,restricted,True
+P002-T06,P002,CALENDAR,Review commitments,operational,medium,5,2026-12-28,,approved,P002-PR06,,untrained,,restricted,True
+P002-T07,P002,INCOME,Review income records,financial,medium,10,2027-01-02,P002-T01,approved,P002-PR07,,untrained,,restricted,True
+P002-T08,P002,PAYROLL,Prepare payroll / household support review,operational,high,16,2027-01-08,P002-T01,approved,P002-PR08,P002-S2,untrained,P002-O08,restricted,True
+P002-T09,P002,VENDOR,Review supplier / service obligations,operational,high,21,2027-01-13,P002-T05,missing,,P002-S2,ready,P002-O09,restricted,True
+P002-T10,P002,COMPLIANCE,Prepare compliance / annual admin documents,operational,medium,30,2027-01-22,P002-T06,approved,P002-PR10,,untrained,,restricted,True
+P002-T11,P002,RENEWAL,Review upcoming renewal,insurance,medium,45,2027-02-06,P002-T03,missing,,P002-S3,untrained,P002-O11,restricted,True
+P002-T12,P002,HANDOVER,Prepare handover summary,continuity,low,75,2027-03-08,P002-T05,approved,P002-PR12,,untrained,,restricted,True
+P003-T01,P003,BANK_RECORDS,Locate account summary,financial,high,2,2026-12-25,,approved,P003-PR01,P003-S1,untrained,,restricted,True
+P003-T02,P003,HOUSE_BILLS,Review household bills,financial,high,7,2026-12-30,P003-T01,approved,P003-PR02,P003-S1,ready,P003-O02,restricted,True
+P003-T03,P003,INSURANCE,Review insurance file,insurance,high,4,2026-12-27,,approved,P003-PR03,P003-S3,ready,,restricted,True
+P003-T04,P003,LOAN,Review loan installment,financial,high,14,2027-01-06,P003-T01,missing,,P003-S1,ready,P003-O04,restricted,True
+P003-T05,P003,CONTACTS,Notify approved contacts,personal,high,4,2026-12-27,,approved,P003-PR05,P003-S1,ready,,restricted,True
+P003-T06,P003,CALENDAR,Review commitments,operational,medium,4,2026-12-27,,stale,P003-PR06,,untrained,,restricted,True
+P003-T07,P003,INCOME,Review income records,financial,medium,10,2027-01-02,P003-T01,approved,P003-PR07,,untrained,,restricted,True
+P003-T08,P003,PAYROLL,Prepare payroll / household support review,operational,high,15,2027-01-07,P003-T01,approved,P003-PR08,,untrained,P003-O08,restricted,True
+P003-T09,P003,VENDOR,Review supplier / service obligations,operational,high,21,2027-01-13,P003-T05,stale,P003-PR09,P003-S2,ready,P003-O09,restricted,True
+P003-T10,P003,COMPLIANCE,Prepare compliance / annual admin documents,operational,medium,31,2027-01-23,P003-T06,stale,P003-PR10,P003-S3,ready,,restricted,True
+P003-T11,P003,RENEWAL,Review upcoming renewal,insurance,medium,47,2027-02-08,P003-T03,approved,P003-PR11,P003-S3,ready,P003-O11,restricted,True
+P003-T12,P003,HANDOVER,Prepare handover summary,continuity,low,77,2027-03-10,P003-T05,stale,P003-PR12,P003-S2,ready,,restricted,True
+P004-T01,P004,BANK_RECORDS,Locate account summary,financial,high,3,2026-12-26,,stale,P004-PR01,P004-S1,untrained,,restricted,True
+P004-T02,P004,HOUSE_BILLS,Review household bills,financial,high,6,2026-12-29,P004-T01,approved,P004-PR02,P004-S1,ready,P004-O02,restricted,True
+P004-T03,P004,INSURANCE,Review insurance file,insurance,high,3,2026-12-26,,approved,P004-PR03,,untrained,,restricted,True
+P004-T04,P004,LOAN,Review loan installment,financial,high,14,2027-01-06,P004-T01,approved,P004-PR04,P004-S1,ready,P004-O04,restricted,True
+P004-T05,P004,CONTACTS,Notify approved contacts,personal,high,1,2026-12-24,,stale,P004-PR05,P004-S1,untrained,,restricted,True
+P004-T06,P004,CALENDAR,Review commitments,operational,medium,3,2026-12-26,,missing,,P004-S2,ready,,restricted,True
+P004-T07,P004,INCOME,Review income records,financial,medium,10,2027-01-02,P004-T01,missing,,P004-S1,ready,,restricted,True
+P004-T08,P004,PAYROLL,Prepare payroll / household support review,operational,high,17,2027-01-09,P004-T01,missing,,,untrained,P004-O08,restricted,True
+P004-T09,P004,VENDOR,Review supplier / service obligations,operational,high,23,2027-01-15,P004-T05,approved,P004-PR09,P004-S2,ready,P004-O09,restricted,True
+P004-T10,P004,COMPLIANCE,Prepare compliance / annual admin documents,operational,medium,31,2027-01-23,P004-T06,approved,P004-PR10,P004-S3,ready,,restricted,True
+P004-T11,P004,RENEWAL,Review upcoming renewal,insurance,medium,47,2027-02-08,P004-T03,approved,P004-PR11,P004-S3,untrained,P004-O11,restricted,True
+P004-T12,P004,HANDOVER,Prepare handover summary,continuity,low,76,2027-03-09,P004-T05,approved,P004-PR12,,untrained,,restricted,True
+P005-T01,P005,BANK_RECORDS,Locate account summary,financial,high,1,2026-12-24,,missing,,P005-S1,ready,,restricted,True
+P005-T02,P005,HOUSE_BILLS,Review household bills,financial,high,6,2026-12-29,P005-T01,approved,P005-PR02,,untrained,P005-O02,restricted,True
+P005-T03,P005,INSURANCE,Review insurance file,insurance,high,2,2026-12-25,,stale,P005-PR03,P005-S3,ready,,restricted,True
+P005-T04,P005,LOAN,Review loan installment,financial,high,12,2027-01-04,P005-T01,approved,P005-PR04,,untrained,P005-O04,restricted,True
+P005-T05,P005,CONTACTS,Notify approved contacts,personal,high,3,2026-12-26,,approved,P005-PR05,P005-S1,untrained,,restricted,True
+P005-T06,P005,CALENDAR,Review commitments,operational,medium,3,2026-12-26,,approved,P005-PR06,,untrained,,restricted,True
+P005-T07,P005,INCOME,Review income records,financial,medium,10,2027-01-02,P005-T01,stale,P005-PR07,P005-S1,untrained,,restricted,True
+P005-T08,P005,PAYROLL,Prepare payroll / household support review,operational,high,16,2027-01-08,P005-T01,approved,P005-PR08,,untrained,P005-O08,restricted,True
+P005-T09,P005,VENDOR,Review supplier / service obligations,operational,high,23,2027-01-15,P005-T05,approved,P005-PR09,P005-S2,ready,P005-O09,restricted,True
+P005-T10,P005,COMPLIANCE,Prepare compliance / annual admin documents,operational,medium,30,2027-01-22,P005-T06,approved,P005-PR10,,untrained,,restricted,True
+P005-T11,P005,RENEWAL,Review upcoming renewal,insurance,medium,47,2027-02-08,P005-T03,approved,P005-PR11,P005-S3,ready,P005-O11,restricted,True
+P005-T12,P005,HANDOVER,Prepare handover summary,continuity,low,76,2027-03-09,P005-T05,approved,P005-PR12,,untrained,,restricted,True
+P006-T01,P006,BANK_RECORDS,Locate account summary,financial,high,2,2026-12-25,,missing,,P006-S1,ready,,restricted,True
+P006-T02,P006,HOUSE_BILLS,Review household bills,financial,high,5,2026-12-28,P006-T01,stale,P006-PR02,,untrained,P006-O02,restricted,True
+P006-T03,P006,INSURANCE,Review insurance file,insurance,high,3,2026-12-26,,approved,P006-PR03,,untrained,,restricted,True
+P006-T04,P006,LOAN,Review loan installment,financial,high,14,2027-01-06,P006-T01,approved,P006-PR04,,untrained,P006-O04,restricted,True
+P006-T05,P006,CONTACTS,Notify approved contacts,personal,high,2,2026-12-25,,approved,P006-PR05,P006-S1,ready,,restricted,True
+P006-T06,P006,CALENDAR,Review commitments,operational,medium,3,2026-12-26,,approved,P006-PR06,P006-S2,ready,,restricted,True
+P006-T07,P006,INCOME,Review income records,financial,medium,9,2027-01-01,P006-T01,missing,,P006-S1,ready,,restricted,True
+P006-T08,P006,PAYROLL,Prepare payroll / household support review,operational,high,17,2027-01-09,P006-T01,stale,P006-PR08,P006-S2,ready,P006-O08,restricted,True
+P006-T09,P006,VENDOR,Review supplier / service obligations,operational,high,21,2027-01-13,P006-T05,approved,P006-PR09,P006-S2,ready,P006-O09,restricted,True
+P006-T10,P006,COMPLIANCE,Prepare compliance / annual admin documents,operational,medium,30,2027-01-22,P006-T06,approved,P006-PR10,P006-S3,untrained,,restricted,True
+P006-T11,P006,RENEWAL,Review upcoming renewal,insurance,medium,46,2027-02-07,P006-T03,approved,P006-PR11,P006-S3,ready,P006-O11,restricted,True
+P006-T12,P006,HANDOVER,Prepare handover summary,continuity,low,76,2027-03-09,P006-T05,approved,P006-PR12,P006-S2,ready,,restricted,True
+P007-T01,P007,BANK_RECORDS,Locate account summary,financial,high,3,2026-12-26,,approved,P007-PR01,P007-S1,ready,,restricted,True
+P007-T02,P007,HOUSE_BILLS,Review household bills,financial,high,5,2026-12-28,P007-T01,approved,P007-PR02,,untrained,P007-O02,restricted,True
+P007-T03,P007,INSURANCE,Review insurance file,insurance,high,4,2026-12-27,,approved,P007-PR03,P007-S3,ready,,restricted,True
+P007-T04,P007,LOAN,Review loan installment,financial,high,12,2027-01-04,P007-T01,approved,P007-PR04,P007-S1,untrained,P007-O04,restricted,True
+P007-T05,P007,CONTACTS,Notify approved contacts,personal,high,2,2026-12-25,,approved,P007-PR05,P007-S1,ready,,restricted,True
+P007-T06,P007,CALENDAR,Review commitments,operational,medium,6,2026-12-29,,missing,,P007-S2,ready,,restricted,True
+P007-T07,P007,INCOME,Review income records,financial,medium,10,2027-01-02,P007-T01,approved,P007-PR07,P007-S1,untrained,,restricted,True
+P007-T08,P007,PAYROLL,Prepare payroll / household support review,operational,high,15,2027-01-07,P007-T01,stale,P007-PR08,,untrained,P007-O08,restricted,True
+P007-T09,P007,VENDOR,Review supplier / service obligations,operational,high,22,2027-01-14,P007-T05,missing,,P007-S2,untrained,P007-O09,restricted,True
+P007-T10,P007,COMPLIANCE,Prepare compliance / annual admin documents,operational,medium,32,2027-01-24,P007-T06,missing,,P007-S3,ready,,restricted,True
+P007-T11,P007,RENEWAL,Review upcoming renewal,insurance,medium,45,2027-02-06,P007-T03,approved,P007-PR11,P007-S3,ready,P007-O11,restricted,True
+P007-T12,P007,HANDOVER,Prepare handover summary,continuity,low,77,2027-03-10,P007-T05,stale,P007-PR12,P007-S2,ready,,restricted,True
+P008-T01,P008,BANK_RECORDS,Locate account summary,financial,high,2,2026-12-25,,approved,P008-PR01,P008-S1,ready,,restricted,True
+P008-T02,P008,HOUSE_BILLS,Review household bills,financial,high,5,2026-12-28,P008-T01,stale,P008-PR02,P008-S1,untrained,P008-O02,restricted,True
+P008-T03,P008,INSURANCE,Review insurance file,insurance,high,4,2026-12-27,,stale,P008-PR03,P008-S3,ready,,restricted,True
+P008-T04,P008,LOAN,Review loan installment,financial,high,14,2027-01-06,P008-T01,approved,P008-PR04,P008-S1,ready,P008-O04,restricted,True
+P008-T05,P008,CONTACTS,Notify approved contacts,personal,high,3,2026-12-26,,approved,P008-PR05,,untrained,,restricted,True
+P008-T06,P008,CALENDAR,Review commitments,operational,medium,4,2026-12-27,,approved,P008-PR06,,untrained,,restricted,True
+P008-T07,P008,INCOME,Review income records,financial,medium,10,2027-01-02,P008-T01,approved,P008-PR07,P008-S1,ready,,restricted,True
+P008-T08,P008,PAYROLL,Prepare payroll / household support review,operational,high,17,2027-01-09,P008-T01,approved,P008-PR08,P008-S2,ready,P008-O08,restricted,True
+P008-T09,P008,VENDOR,Review supplier / service obligations,operational,high,21,2027-01-13,P008-T05,approved,P008-PR09,,untrained,P008-O09,restricted,True
+P008-T10,P008,COMPLIANCE,Prepare compliance / annual admin documents,operational,medium,30,2027-01-22,P008-T06,approved,P008-PR10,P008-S3,ready,,restricted,True
+P008-T11,P008,RENEWAL,Review upcoming renewal,insurance,medium,45,2027-02-06,P008-T03,missing,,P008-S3,untrained,P008-O11,restricted,True
+P008-T12,P008,HANDOVER,Prepare handover summary,continuity,low,77,2027-03-10,P008-T05,missing,,,untrained,,restricted,True
+P009-T01,P009,BANK_RECORDS,Locate account summary,financial,high,1,2026-12-24,,approved,P009-PR01,P009-S1,ready,,restricted,True
+P009-T02,P009,HOUSE_BILLS,Review household bills,financial,high,5,2026-12-28,P009-T01,approved,P009-PR02,P009-S1,ready,P009-O02,restricted,True
+P009-T03,P009,INSURANCE,Review insurance file,insurance,high,4,2026-12-27,,missing,,P009-S3,ready,,restricted,True
+P009-T04,P009,LOAN,Review loan installment,financial,high,14,2027-01-06,P009-T01,approved,P009-PR04,,untrained,P009-O04,restricted,True
+P009-T05,P009,CONTACTS,Notify approved contacts,personal,high,3,2026-12-26,,approved,P009-PR05,P009-S1,ready,,restricted,True
+P009-T06,P009,CALENDAR,Review commitments,operational,medium,4,2026-12-27,,approved,P009-PR06,P009-S2,ready,,restricted,True
+P009-T07,P009,INCOME,Review income records,financial,medium,8,2026-12-31,P009-T01,approved,P009-PR07,P009-S1,ready,,restricted,True
+P009-T08,P009,PAYROLL,Prepare payroll / household support review,operational,high,15,2027-01-07,P009-T01,approved,P009-PR08,,untrained,P009-O08,restricted,True
+P009-T09,P009,VENDOR,Review supplier / service obligations,operational,high,23,2027-01-15,P009-T05,approved,P009-PR09,,untrained,P009-O09,restricted,True
+P009-T10,P009,COMPLIANCE,Prepare compliance / annual admin documents,operational,medium,32,2027-01-24,P009-T06,approved,P009-PR10,P009-S3,ready,,restricted,True
+P009-T11,P009,RENEWAL,Review upcoming renewal,insurance,medium,46,2027-02-07,P009-T03,approved,P009-PR11,P009-S3,ready,P009-O11,restricted,True
+P009-T12,P009,HANDOVER,Prepare handover summary,continuity,low,77,2027-03-10,P009-T05,approved,P009-PR12,P009-S2,ready,,restricted,True
+P010-T01,P010,BANK_RECORDS,Locate account summary,financial,high,2,2026-12-25,,approved,P010-PR01,P010-S1,ready,,restricted,True
+P010-T02,P010,HOUSE_BILLS,Review household bills,financial,high,5,2026-12-28,P010-T01,approved,P010-PR02,P010-S1,ready,P010-O02,restricted,True
+P010-T03,P010,INSURANCE,Review insurance file,insurance,high,5,2026-12-28,,approved,P010-PR03,P010-S3,ready,,restricted,True
+P010-T04,P010,LOAN,Review loan installment,financial,high,13,2027-01-05,P010-T01,approved,P010-PR04,P010-S1,ready,P010-O04,restricted,True
+P010-T05,P010,CONTACTS,Notify approved contacts,personal,high,3,2026-12-26,,missing,,P010-S1,ready,,restricted,True
+P010-T06,P010,CALENDAR,Review commitments,operational,medium,6,2026-12-29,,approved,P010-PR06,,untrained,,restricted,True
+P010-T07,P010,INCOME,Review income records,financial,medium,9,2027-01-01,P010-T01,missing,,,untrained,,restricted,True
+P010-T08,P010,PAYROLL,Prepare payroll / household support review,operational,high,17,2027-01-09,P010-T01,approved,P010-PR08,P010-S2,ready,P010-O08,restricted,True
+P010-T09,P010,VENDOR,Review supplier / service obligations,operational,high,22,2027-01-14,P010-T05,approved,P010-PR09,P010-S2,ready,P010-O09,restricted,True
+P010-T10,P010,COMPLIANCE,Prepare compliance / annual admin documents,operational,medium,30,2027-01-22,P010-T06,approved,P010-PR10,P010-S3,ready,,restricted,True
+P010-T11,P010,RENEWAL,Review upcoming renewal,insurance,medium,46,2027-02-07,P010-T03,missing,,,untrained,P010-O11,restricted,True
+P010-T12,P010,HANDOVER,Prepare handover summary,continuity,low,77,2027-03-10,P010-T05,approved,P010-PR12,P010-S2,ready,,restricted,True
+P011-T01,P011,BANK_RECORDS,Locate account summary,financial,high,1,2026-12-24,,approved,P011-PR01,P011-S1,ready,,restricted,True
+P011-T02,P011,HOUSE_BILLS,Review household bills,financial,high,7,2026-12-30,P011-T01,approved,P011-PR02,,untrained,P011-O02,restricted,True
+P011-T03,P011,INSURANCE,Review insurance file,insurance,high,4,2026-12-27,,stale,P011-PR03,P011-S3,ready,,restricted,True
+P011-T04,P011,LOAN,Review loan installment,financial,high,12,2027-01-04,P011-T01,approved,P011-PR04,,untrained,P011-O04,restricted,True
+P011-T05,P011,CONTACTS,Notify approved contacts,personal,high,1,2026-12-24,,approved,P011-PR05,,untrained,,restricted,True
+P011-T06,P011,CALENDAR,Review commitments,operational,medium,3,2026-12-26,,missing,,P011-S2,ready,,restricted,True
+P011-T07,P011,INCOME,Review income records,financial,medium,9,2027-01-01,P011-T01,approved,P011-PR07,P011-S1,ready,,restricted,True
+P011-T08,P011,PAYROLL,Prepare payroll / household support review,operational,high,17,2027-01-09,P011-T01,approved,P011-PR08,P011-S2,ready,P011-O08,restricted,True
+P011-T09,P011,VENDOR,Review supplier / service obligations,operational,high,23,2027-01-15,P011-T05,approved,P011-PR09,P011-S2,ready,P011-O09,restricted,True
+P011-T10,P011,COMPLIANCE,Prepare compliance / annual admin documents,operational,medium,30,2027-01-22,P011-T06,approved,P011-PR10,P011-S3,ready,,restricted,True
+P011-T11,P011,RENEWAL,Review upcoming renewal,insurance,medium,46,2027-02-07,P011-T03,approved,P011-PR11,P011-S3,untrained,P011-O11,restricted,True
+P011-T12,P011,HANDOVER,Prepare handover summary,continuity,low,76,2027-03-09,P011-T05,stale,P011-PR12,P011-S2,ready,,restricted,True
+P012-T01,P012,BANK_RECORDS,Locate account summary,financial,high,1,2026-12-24,,approved,P012-PR01,P012-S1,ready,,restricted,True
+P012-T02,P012,HOUSE_BILLS,Review household bills,financial,high,7,2026-12-30,P012-T01,missing,,P012-S1,untrained,P012-O02,restricted,True
+P012-T03,P012,INSURANCE,Review insurance file,insurance,high,3,2026-12-26,,stale,P012-PR03,,untrained,,restricted,True
+P012-T04,P012,LOAN,Review loan installment,financial,high,13,2027-01-05,P012-T01,approved,P012-PR04,,untrained,P012-O04,restricted,True
+P012-T05,P012,CONTACTS,Notify approved contacts,personal,high,1,2026-12-24,,missing,,P012-S1,ready,,restricted,True
+P012-T06,P012,CALENDAR,Review commitments,operational,medium,4,2026-12-27,,approved,P012-PR06,P012-S2,ready,,restricted,True
+P012-T07,P012,INCOME,Review income records,financial,medium,9,2027-01-01,P012-T01,approved,P012-PR07,,untrained,,restricted,True
+P012-T08,P012,PAYROLL,Prepare payroll / household support review,operational,high,17,2027-01-09,P012-T01,stale,P012-PR08,P012-S2,ready,P012-O08,restricted,True
+P012-T09,P012,VENDOR,Review supplier / service obligations,operational,high,23,2027-01-15,P012-T05,approved,P012-PR09,P012-S2,ready,P012-O09,restricted,True
+P012-T10,P012,COMPLIANCE,Prepare compliance / annual admin documents,operational,medium,30,2027-01-22,P012-T06,missing,,P012-S3,ready,,restricted,True
+P012-T11,P012,RENEWAL,Review upcoming renewal,insurance,medium,45,2027-02-06,P012-T03,missing,,P012-S3,ready,P012-O11,restricted,True
+P012-T12,P012,HANDOVER,Prepare handover summary,continuity,low,77,2027-03-10,P012-T05,approved,P012-PR12,P012-S2,untrained,,restricted,True
+P013-T01,P013,BANK_RECORDS,Locate account summary,financial,high,3,2026-12-26,,approved,P013-PR01,P013-S1,ready,,restricted,True
+P013-T02,P013,HOUSE_BILLS,Review household bills,financial,high,7,2026-12-30,P013-T01,stale,P013-PR02,P013-S1,untrained,P013-O02,restricted,True
+P013-T03,P013,INSURANCE,Review insurance file,insurance,high,4,2026-12-27,,missing,,P013-S3,ready,,restricted,True
+P013-T04,P013,LOAN,Review loan installment,financial,high,14,2027-01-06,P013-T01,missing,,P013-S1,ready,P013-O04,restricted,True
+P013-T05,P013,CONTACTS,Notify approved contacts,personal,high,1,2026-12-24,,missing,,,untrained,,restricted,True
+P013-T06,P013,CALENDAR,Review commitments,operational,medium,6,2026-12-29,,approved,P013-PR06,P013-S2,ready,,restricted,True
+P013-T07,P013,INCOME,Review income records,financial,medium,8,2026-12-31,P013-T01,approved,P013-PR07,P013-S1,ready,,restricted,True
+P013-T08,P013,PAYROLL,Prepare payroll / household support review,operational,high,17,2027-01-09,P013-T01,missing,,P013-S2,untrained,P013-O08,restricted,True
+P013-T09,P013,VENDOR,Review supplier / service obligations,operational,high,23,2027-01-15,P013-T05,stale,P013-PR09,,untrained,P013-O09,restricted,True
+P013-T10,P013,COMPLIANCE,Prepare compliance / annual admin documents,operational,medium,32,2027-01-24,P013-T06,approved,P013-PR10,P013-S3,ready,,restricted,True
+P013-T11,P013,RENEWAL,Review upcoming renewal,insurance,medium,46,2027-02-07,P013-T03,approved,P013-PR11,,untrained,P013-O11,restricted,True
+P013-T12,P013,HANDOVER,Prepare handover summary,continuity,low,75,2027-03-08,P013-T05,missing,,P013-S2,ready,,restricted,True
+P014-T01,P014,BANK_RECORDS,Locate account summary,financial,high,1,2026-12-24,,stale,P014-PR01,P014-S1,ready,,restricted,True
+P014-T02,P014,HOUSE_BILLS,Review household bills,financial,high,7,2026-12-30,P014-T01,approved,P014-PR02,P014-S1,untrained,P014-O02,restricted,True
+P014-T03,P014,INSURANCE,Review insurance file,insurance,high,3,2026-12-26,,approved,P014-PR03,P014-S3,ready,,restricted,True
+P014-T04,P014,LOAN,Review loan installment,financial,high,12,2027-01-04,P014-T01,approved,P014-PR04,P014-S1,untrained,P014-O04,restricted,True
+P014-T05,P014,CONTACTS,Notify approved contacts,personal,high,3,2026-12-26,,stale,P014-PR05,P014-S1,ready,,restricted,True
+P014-T06,P014,CALENDAR,Review commitments,operational,medium,6,2026-12-29,,approved,P014-PR06,P014-S2,ready,,restricted,True
+P014-T07,P014,INCOME,Review income records,financial,medium,9,2027-01-01,P014-T01,approved,P014-PR07,P014-S1,ready,,restricted,True
+P014-T08,P014,PAYROLL,Prepare payroll / household support review,operational,high,16,2027-01-08,P014-T01,approved,P014-PR08,P014-S2,untrained,P014-O08,restricted,True
+P014-T09,P014,VENDOR,Review supplier / service obligations,operational,high,23,2027-01-15,P014-T05,approved,P014-PR09,P014-S2,ready,P014-O09,restricted,True
+P014-T10,P014,COMPLIANCE,Prepare compliance / annual admin documents,operational,medium,30,2027-01-22,P014-T06,approved,P014-PR10,P014-S3,untrained,,restricted,True
+P014-T11,P014,RENEWAL,Review upcoming renewal,insurance,medium,47,2027-02-08,P014-T03,approved,P014-PR11,P014-S3,ready,P014-O11,restricted,True
+P014-T12,P014,HANDOVER,Prepare handover summary,continuity,low,75,2027-03-08,P014-T05,approved,P014-PR12,,untrained,,restricted,True
+P015-T01,P015,BANK_RECORDS,Locate account summary,financial,high,3,2026-12-26,,missing,,,untrained,,restricted,True
+P015-T02,P015,HOUSE_BILLS,Review household bills,financial,high,6,2026-12-29,P015-T01,approved,P015-PR02,P015-S1,ready,P015-O02,restricted,True
+P015-T03,P015,INSURANCE,Review insurance file,insurance,high,3,2026-12-26,,approved,P015-PR03,P015-S3,ready,,restricted,True
+P015-T04,P015,LOAN,Review loan installment,financial,high,13,2027-01-05,P015-T01,missing,,P015-S1,ready,P015-O04,restricted,True
+P015-T05,P015,CONTACTS,Notify approved contacts,personal,high,1,2026-12-24,,approved,P015-PR05,,untrained,,restricted,True
+P015-T06,P015,CALENDAR,Review commitments,operational,medium,4,2026-12-27,,stale,P015-PR06,P015-S2,ready,,restricted,True
+P015-T07,P015,INCOME,Review income records,financial,medium,9,2027-01-01,P015-T01,approved,P015-PR07,P015-S1,ready,,restricted,True
+P015-T08,P015,PAYROLL,Prepare payroll / household support review,operational,high,17,2027-01-09,P015-T01,missing,,P015-S2,ready,P015-O08,restricted,True
+P015-T09,P015,VENDOR,Review supplier / service obligations,operational,high,21,2027-01-13,P015-T05,approved,P015-PR09,,untrained,P015-O09,restricted,True
+P015-T10,P015,COMPLIANCE,Prepare compliance / annual admin documents,operational,medium,30,2027-01-22,P015-T06,approved,P015-PR10,P015-S3,ready,,restricted,True
+P015-T11,P015,RENEWAL,Review upcoming renewal,insurance,medium,45,2027-02-06,P015-T03,missing,,P015-S3,ready,P015-O11,restricted,True
+P015-T12,P015,HANDOVER,Prepare handover summary,continuity,low,76,2027-03-09,P015-T05,approved,P015-PR12,P015-S2,ready,,restricted,True
+P016-T01,P016,BANK_RECORDS,Locate account summary,financial,high,1,2026-12-24,,approved,P016-PR01,P016-S1,ready,,restricted,True
+P016-T02,P016,HOUSE_BILLS,Review household bills,financial,high,6,2026-12-29,P016-T01,approved,P016-PR02,P016-S1,untrained,P016-O02,restricted,True
+P016-T03,P016,INSURANCE,Review insurance file,insurance,high,4,2026-12-27,,approved,P016-PR03,P016-S3,ready,,restricted,True
+P016-T04,P016,LOAN,Review loan installment,financial,high,13,2027-01-05,P016-T01,missing,,,untrained,P016-O04,restricted,True
+P016-T05,P016,CONTACTS,Notify approved contacts,personal,high,4,2026-12-27,,stale,P016-PR05,P016-S1,ready,,restricted,True
+P016-T06,P016,CALENDAR,Review commitments,operational,medium,4,2026-12-27,,approved,P016-PR06,,untrained,,restricted,True
+P016-T07,P016,INCOME,Review income records,financial,medium,8,2026-12-31,P016-T01,approved,P016-PR07,P016-S1,ready,,restricted,True
+P016-T08,P016,PAYROLL,Prepare payroll / household support review,operational,high,17,2027-01-09,P016-T01,approved,P016-PR08,P016-S2,ready,P016-O08,restricted,True
+P016-T09,P016,VENDOR,Review supplier / service obligations,operational,high,23,2027-01-15,P016-T05,stale,P016-PR09,P016-S2,ready,P016-O09,restricted,True
+P016-T10,P016,COMPLIANCE,Prepare compliance / annual admin documents,operational,medium,30,2027-01-22,P016-T06,approved,P016-PR10,P016-S3,ready,,restricted,True
+P016-T11,P016,RENEWAL,Review upcoming renewal,insurance,medium,47,2027-02-08,P016-T03,approved,P016-PR11,P016-S3,ready,P016-O11,restricted,True
+P016-T12,P016,HANDOVER,Prepare handover summary,continuity,low,77,2027-03-10,P016-T05,approved,P016-PR12,P016-S2,ready,,restricted,True
+P017-T01,P017,BANK_RECORDS,Locate account summary,financial,high,1,2026-12-24,,approved,P017-PR01,P017-S1,untrained,,restricted,True
+P017-T02,P017,HOUSE_BILLS,Review household bills,financial,high,6,2026-12-29,P017-T01,approved,P017-PR02,P017-S1,ready,P017-O02,restricted,True
+P017-T03,P017,INSURANCE,Review insurance file,insurance,high,3,2026-12-26,,approved,P017-PR03,,untrained,,restricted,True
+P017-T04,P017,LOAN,Review loan installment,financial,high,14,2027-01-06,P017-T01,approved,P017-PR04,P017-S1,ready,P017-O04,restricted,True
+P017-T05,P017,CONTACTS,Notify approved contacts,personal,high,2,2026-12-25,,approved,P017-PR05,P017-S1,ready,,restricted,True
+P017-T06,P017,CALENDAR,Review commitments,operational,medium,6,2026-12-29,,approved,P017-PR06,,untrained,,restricted,True
+P017-T07,P017,INCOME,Review income records,financial,medium,9,2027-01-01,P017-T01,approved,P017-PR07,P017-S1,ready,,restricted,True
+P017-T08,P017,PAYROLL,Prepare payroll / household support review,operational,high,16,2027-01-08,P017-T01,approved,P017-PR08,P017-S2,ready,P017-O08,restricted,True
+P017-T09,P017,VENDOR,Review supplier / service obligations,operational,high,21,2027-01-13,P017-T05,approved,P017-PR09,,untrained,P017-O09,restricted,True
+P017-T10,P017,COMPLIANCE,Prepare compliance / annual admin documents,operational,medium,30,2027-01-22,P017-T06,approved,P017-PR10,P017-S3,ready,,restricted,True
+P017-T11,P017,RENEWAL,Review upcoming renewal,insurance,medium,47,2027-02-08,P017-T03,approved,P017-PR11,P017-S3,ready,P017-O11,restricted,True
+P017-T12,P017,HANDOVER,Prepare handover summary,continuity,low,76,2027-03-09,P017-T05,approved,P017-PR12,P017-S2,ready,,restricted,True
+P018-T01,P018,BANK_RECORDS,Locate account summary,financial,high,1,2026-12-24,,approved,P018-PR01,,untrained,,restricted,True
+P018-T02,P018,HOUSE_BILLS,Review household bills,financial,high,5,2026-12-28,P018-T01,approved,P018-PR02,P018-S1,ready,P018-O02,restricted,True
+P018-T03,P018,INSURANCE,Review insurance file,insurance,high,2,2026-12-25,,stale,P018-PR03,P018-S3,ready,,restricted,True
+P018-T04,P018,LOAN,Review loan installment,financial,high,12,2027-01-04,P018-T01,missing,,P018-S1,untrained,P018-O04,restricted,True
+P018-T05,P018,CONTACTS,Notify approved contacts,personal,high,3,2026-12-26,,approved,P018-PR05,P018-S1,ready,,restricted,True
+P018-T06,P018,CALENDAR,Review commitments,operational,medium,4,2026-12-27,,missing,,P018-S2,ready,,restricted,True
+P018-T07,P018,INCOME,Review income records,financial,medium,8,2026-12-31,P018-T01,approved,P018-PR07,P018-S1,ready,,restricted,True
+P018-T08,P018,PAYROLL,Prepare payroll / household support review,operational,high,16,2027-01-08,P018-T01,approved,P018-PR08,P018-S2,ready,P018-O08,restricted,True
+P018-T09,P018,VENDOR,Review supplier / service obligations,operational,high,23,2027-01-15,P018-T05,missing,,P018-S2,untrained,P018-O09,restricted,True
+P018-T10,P018,COMPLIANCE,Prepare compliance / annual admin documents,operational,medium,31,2027-01-23,P018-T06,approved,P018-PR10,,untrained,,restricted,True
+P018-T11,P018,RENEWAL,Review upcoming renewal,insurance,medium,46,2027-02-07,P018-T03,approved,P018-PR11,P018-S3,ready,P018-O11,restricted,True
+P018-T12,P018,HANDOVER,Prepare handover summary,continuity,low,75,2027-03-08,P018-T05,approved,P018-PR12,,untrained,,restricted,True
+P019-T01,P019,BANK_RECORDS,Locate account summary,financial,high,2,2026-12-25,,missing,,P019-S1,ready,,restricted,True
+P019-T02,P019,HOUSE_BILLS,Review household bills,financial,high,5,2026-12-28,P019-T01,stale,P019-PR02,P019-S1,ready,P019-O02,restricted,True
+P019-T03,P019,INSURANCE,Review insurance file,insurance,high,3,2026-12-26,,approved,P019-PR03,,untrained,,restricted,True
+P019-T04,P019,LOAN,Review loan installment,financial,high,14,2027-01-06,P019-T01,approved,P019-PR04,P019-S1,untrained,P019-O04,restricted,True
+P019-T05,P019,CONTACTS,Notify approved contacts,personal,high,4,2026-12-27,,approved,P019-PR05,P019-S1,ready,,restricted,True
+P019-T06,P019,CALENDAR,Review commitments,operational,medium,5,2026-12-28,,approved,P019-PR06,P019-S2,ready,,restricted,True
+P019-T07,P019,INCOME,Review income records,financial,medium,10,2027-01-02,P019-T01,missing,,P019-S1,ready,,restricted,True
+P019-T08,P019,PAYROLL,Prepare payroll / household support review,operational,high,16,2027-01-08,P019-T01,approved,P019-PR08,P019-S2,ready,P019-O08,restricted,True
+P019-T09,P019,VENDOR,Review supplier / service obligations,operational,high,23,2027-01-15,P019-T05,approved,P019-PR09,P019-S2,ready,P019-O09,restricted,True
+P019-T10,P019,COMPLIANCE,Prepare compliance / annual admin documents,operational,medium,32,2027-01-24,P019-T06,approved,P019-PR10,,untrained,,restricted,True
+P019-T11,P019,RENEWAL,Review upcoming renewal,insurance,medium,47,2027-02-08,P019-T03,approved,P019-PR11,P019-S3,ready,P019-O11,restricted,True
+P019-T12,P019,HANDOVER,Prepare handover summary,continuity,low,77,2027-03-10,P019-T05,approved,P019-PR12,P019-S2,ready,,restricted,True
+P020-T01,P020,BANK_RECORDS,Locate account summary,financial,high,2,2026-12-25,,stale,P020-PR01,,untrained,,restricted,True
+P020-T02,P020,HOUSE_BILLS,Review household bills,financial,high,6,2026-12-29,P020-T01,approved,P020-PR02,P020-S1,ready,P020-O02,restricted,True
+P020-T03,P020,INSURANCE,Review insurance file,insurance,high,5,2026-12-28,,approved,P020-PR03,P020-S3,ready,,restricted,True
+P020-T04,P020,LOAN,Review loan installment,financial,high,14,2027-01-06,P020-T01,approved,P020-PR04,P020-S1,ready,P020-O04,restricted,True
+P020-T05,P020,CONTACTS,Notify approved contacts,personal,high,3,2026-12-26,,approved,P020-PR05,P020-S1,ready,,restricted,True
+P020-T06,P020,CALENDAR,Review commitments,operational,medium,4,2026-12-27,,approved,P020-PR06,P020-S2,ready,,restricted,True
+P020-T07,P020,INCOME,Review income records,financial,medium,8,2026-12-31,P020-T01,missing,,P020-S1,ready,,restricted,True
+P020-T08,P020,PAYROLL,Prepare payroll / household support review,operational,high,15,2027-01-07,P020-T01,approved,P020-PR08,P020-S2,ready,P020-O08,restricted,True
+P020-T09,P020,VENDOR,Review supplier / service obligations,operational,high,22,2027-01-14,P020-T05,missing,,P020-S2,ready,P020-O09,restricted,True
+P020-T10,P020,COMPLIANCE,Prepare compliance / annual admin documents,operational,medium,30,2027-01-22,P020-T06,missing,,,untrained,,restricted,True
+P020-T11,P020,RENEWAL,Review upcoming renewal,insurance,medium,47,2027-02-08,P020-T03,missing,,P020-S3,ready,P020-O11,restricted,True
+P020-T12,P020,HANDOVER,Prepare handover summary,continuity,low,75,2027-03-08,P020-T05,approved,P020-PR12,P020-S2,ready,,restricted,True
+P021-T01,P021,BANK_RECORDS,Locate account summary,financial,high,3,2026-12-26,,stale,P021-PR01,P021-S1,ready,,restricted,True
+P021-T02,P021,HOUSE_BILLS,Review household bills,financial,high,7,2026-12-30,P021-T01,approved,P021-PR02,P021-S1,ready,P021-O02,restricted,True
+P021-T03,P021,INSURANCE,Review insurance file,insurance,high,5,2026-12-28,,approved,P021-PR03,,untrained,,restricted,True
+P021-T04,P021,LOAN,Review loan installment,financial,high,13,2027-01-05,P021-T01,stale,P021-PR04,P021-S1,ready,P021-O04,restricted,True
+P021-T05,P021,CONTACTS,Notify approved contacts,personal,high,1,2026-12-24,,approved,P021-PR05,P021-S1,ready,,restricted,True
+P021-T06,P021,CALENDAR,Review commitments,operational,medium,3,2026-12-26,,approved,P021-PR06,P021-S2,untrained,,restricted,True
+P021-T07,P021,INCOME,Review income records,financial,medium,9,2027-01-01,P021-T01,approved,P021-PR07,P021-S1,ready,,restricted,True
+P021-T08,P021,PAYROLL,Prepare payroll / household support review,operational,high,17,2027-01-09,P021-T01,approved,P021-PR08,,untrained,P021-O08,restricted,True
+P021-T09,P021,VENDOR,Review supplier / service obligations,operational,high,22,2027-01-14,P021-T05,approved,P021-PR09,,untrained,P021-O09,restricted,True
+P021-T10,P021,COMPLIANCE,Prepare compliance / annual admin documents,operational,medium,30,2027-01-22,P021-T06,approved,P021-PR10,P021-S3,ready,,restricted,True
+P021-T11,P021,RENEWAL,Review upcoming renewal,insurance,medium,46,2027-02-07,P021-T03,approved,P021-PR11,P021-S3,ready,P021-O11,restricted,True
+P021-T12,P021,HANDOVER,Prepare handover summary,continuity,low,76,2027-03-09,P021-T05,approved,P021-PR12,,untrained,,restricted,True
+P022-T01,P022,BANK_RECORDS,Locate account summary,financial,high,1,2026-12-24,,stale,P022-PR01,P022-S1,ready,,restricted,True
+P022-T02,P022,HOUSE_BILLS,Review household bills,financial,high,6,2026-12-29,P022-T01,approved,P022-PR02,P022-S1,untrained,P022-O02,restricted,True
+P022-T03,P022,INSURANCE,Review insurance file,insurance,high,4,2026-12-27,,approved,P022-PR03,P022-S3,untrained,,restricted,True
+P022-T04,P022,LOAN,Review loan installment,financial,high,14,2027-01-06,P022-T01,approved,P022-PR04,P022-S1,ready,P022-O04,restricted,True
+P022-T05,P022,CONTACTS,Notify approved contacts,personal,high,1,2026-12-24,,approved,P022-PR05,P022-S1,ready,,restricted,True
+P022-T06,P022,CALENDAR,Review commitments,operational,medium,4,2026-12-27,,missing,,P022-S2,ready,,restricted,True
+P022-T07,P022,INCOME,Review income records,financial,medium,10,2027-01-02,P022-T01,missing,,P022-S1,untrained,,restricted,True
+P022-T08,P022,PAYROLL,Prepare payroll / household support review,operational,high,15,2027-01-07,P022-T01,approved,P022-PR08,P022-S2,ready,P022-O08,restricted,True
+P022-T09,P022,VENDOR,Review supplier / service obligations,operational,high,23,2027-01-15,P022-T05,approved,P022-PR09,,untrained,P022-O09,restricted,True
+P022-T10,P022,COMPLIANCE,Prepare compliance / annual admin documents,operational,medium,30,2027-01-22,P022-T06,missing,,P022-S3,ready,,restricted,True
+P022-T11,P022,RENEWAL,Review upcoming renewal,insurance,medium,47,2027-02-08,P022-T03,missing,,P022-S3,ready,P022-O11,restricted,True
+P022-T12,P022,HANDOVER,Prepare handover summary,continuity,low,76,2027-03-09,P022-T05,approved,P022-PR12,P022-S2,ready,,restricted,True
+P023-T01,P023,BANK_RECORDS,Locate account summary,financial,high,3,2026-12-26,,approved,P023-PR01,P023-S1,ready,,restricted,True
+P023-T02,P023,HOUSE_BILLS,Review household bills,financial,high,7,2026-12-30,P023-T01,approved,P023-PR02,P023-S1,ready,P023-O02,restricted,True
+P023-T03,P023,INSURANCE,Review insurance file,insurance,high,3,2026-12-26,,stale,P023-PR03,P023-S3,ready,,restricted,True
+P023-T04,P023,LOAN,Review loan installment,financial,high,12,2027-01-04,P023-T01,missing,,P023-S1,ready,P023-O04,restricted,True
+P023-T05,P023,CONTACTS,Notify approved contacts,personal,high,3,2026-12-26,,approved,P023-PR05,P023-S1,ready,,restricted,True
+P023-T06,P023,CALENDAR,Review commitments,operational,medium,4,2026-12-27,,stale,P023-PR06,P023-S2,ready,,restricted,True
+P023-T07,P023,INCOME,Review income records,financial,medium,8,2026-12-31,P023-T01,approved,P023-PR07,P023-S1,ready,,restricted,True
+P023-T08,P023,PAYROLL,Prepare payroll / household support review,operational,high,15,2027-01-07,P023-T01,approved,P023-PR08,P023-S2,ready,P023-O08,restricted,True
+P023-T09,P023,VENDOR,Review supplier / service obligations,operational,high,23,2027-01-15,P023-T05,missing,,P023-S2,ready,P023-O09,restricted,True
+P023-T10,P023,COMPLIANCE,Prepare compliance / annual admin documents,operational,medium,30,2027-01-22,P023-T06,approved,P023-PR10,,untrained,,restricted,True
+P023-T11,P023,RENEWAL,Review upcoming renewal,insurance,medium,45,2027-02-06,P023-T03,missing,,,untrained,P023-O11,restricted,True
+P023-T12,P023,HANDOVER,Prepare handover summary,continuity,low,75,2027-03-08,P023-T05,approved,P023-PR12,P023-S2,ready,,restricted,True
+P024-T01,P024,BANK_RECORDS,Locate account summary,financial,high,1,2026-12-24,,approved,P024-PR01,P024-S1,ready,,restricted,True
+P024-T02,P024,HOUSE_BILLS,Review household bills,financial,high,5,2026-12-28,P024-T01,approved,P024-PR02,P024-S1,ready,P024-O02,restricted,True
+P024-T03,P024,INSURANCE,Review insurance file,insurance,high,2,2026-12-25,,approved,P024-PR03,P024-S3,ready,,restricted,True
+P024-T04,P024,LOAN,Review loan installment,financial,high,12,2027-01-04,P024-T01,stale,P024-PR04,P024-S1,ready,P024-O04,restricted,True
+P024-T05,P024,CONTACTS,Notify approved contacts,personal,high,4,2026-12-27,,approved,P024-PR05,P024-S1,ready,,restricted,True
+P024-T06,P024,CALENDAR,Review commitments,operational,medium,6,2026-12-29,,approved,P024-PR06,,untrained,,restricted,True
+P024-T07,P024,INCOME,Review income records,financial,medium,8,2026-12-31,P024-T01,approved,P024-PR07,,untrained,,restricted,True
+P024-T08,P024,PAYROLL,Prepare payroll / household support review,operational,high,16,2027-01-08,P024-T01,approved,P024-PR08,P024-S2,ready,P024-O08,restricted,True
+P024-T09,P024,VENDOR,Review supplier / service obligations,operational,high,23,2027-01-15,P024-T05,approved,P024-PR09,P024-S2,ready,P024-O09,restricted,True
+P024-T10,P024,COMPLIANCE,Prepare compliance / annual admin documents,operational,medium,30,2027-01-22,P024-T06,approved,P024-PR10,P024-S3,ready,,restricted,True
+P024-T11,P024,RENEWAL,Review upcoming renewal,insurance,medium,46,2027-02-07,P024-T03,missing,,P024-S3,untrained,P024-O11,restricted,True
+P024-T12,P024,HANDOVER,Prepare handover summary,continuity,low,75,2027-03-08,P024-T05,approved,P024-PR12,,untrained,,restricted,True
+P025-T01,P025,BANK_RECORDS,Locate account summary,financial,high,2,2026-12-25,,approved,P025-PR01,P025-S1,untrained,,restricted,True
+P025-T02,P025,HOUSE_BILLS,Review household bills,financial,high,6,2026-12-29,P025-T01,missing,,,untrained,P025-O02,restricted,True
+P025-T03,P025,INSURANCE,Review insurance file,insurance,high,5,2026-12-28,,approved,P025-PR03,,untrained,,restricted,True
+P025-T04,P025,LOAN,Review loan installment,financial,high,13,2027-01-05,P025-T01,stale,P025-PR04,P025-S1,untrained,P025-O04,restricted,True
+P025-T05,P025,CONTACTS,Notify approved contacts,personal,high,1,2026-12-24,,approved,P025-PR05,P025-S1,ready,,restricted,True
+P025-T06,P025,CALENDAR,Review commitments,operational,medium,5,2026-12-28,,approved,P025-PR06,P025-S2,ready,,restricted,True
+P025-T07,P025,INCOME,Review income records,financial,medium,8,2026-12-31,P025-T01,approved,P025-PR07,P025-S1,ready,,restricted,True
+P025-T08,P025,PAYROLL,Prepare payroll / household support review,operational,high,17,2027-01-09,P025-T01,approved,P025-PR08,,untrained,P025-O08,restricted,True
+P025-T09,P025,VENDOR,Review supplier / service obligations,operational,high,22,2027-01-14,P025-T05,approved,P025-PR09,P025-S2,ready,P025-O09,restricted,True
+P025-T10,P025,COMPLIANCE,Prepare compliance / annual admin documents,operational,medium,32,2027-01-24,P025-T06,approved,P025-PR10,P025-S3,ready,,restricted,True
+P025-T11,P025,RENEWAL,Review upcoming renewal,insurance,medium,45,2027-02-06,P025-T03,stale,P025-PR11,P025-S3,ready,P025-O11,restricted,True
+P025-T12,P025,HANDOVER,Prepare handover summary,continuity,low,76,2027-03-09,P025-T05,approved,P025-PR12,P025-S2,ready,,restricted,True
+P026-T01,P026,BANK_RECORDS,Locate account summary,financial,high,1,2026-12-24,,approved,P026-PR01,P026-S1,ready,,restricted,True
+P026-T02,P026,HOUSE_BILLS,Review household bills,financial,high,6,2026-12-29,P026-T01,stale,P026-PR02,P026-S1,ready,P026-O02,restricted,True
+P026-T03,P026,INSURANCE,Review insurance file,insurance,high,5,2026-12-28,,approved,P026-PR03,P026-S3,ready,,restricted,True
+P026-T04,P026,LOAN,Review loan installment,financial,high,13,2027-01-05,P026-T01,missing,,,untrained,P026-O04,restricted,True
+P026-T05,P026,CONTACTS,Notify approved contacts,personal,high,1,2026-12-24,,approved,P026-PR05,P026-S1,ready,,restricted,True
+P026-T06,P026,CALENDAR,Review commitments,operational,medium,6,2026-12-29,,missing,,P026-S2,ready,,restricted,True
+P026-T07,P026,INCOME,Review income records,financial,medium,10,2027-01-02,P026-T01,stale,P026-PR07,,untrained,,restricted,True
+P026-T08,P026,PAYROLL,Prepare payroll / household support review,operational,high,17,2027-01-09,P026-T01,approved,P026-PR08,,untrained,P026-O08,restricted,True
+P026-T09,P026,VENDOR,Review supplier / service obligations,operational,high,23,2027-01-15,P026-T05,approved,P026-PR09,P026-S2,untrained,P026-O09,restricted,True
+P026-T10,P026,COMPLIANCE,Prepare compliance / annual admin documents,operational,medium,32,2027-01-24,P026-T06,missing,,,untrained,,restricted,True
+P026-T11,P026,RENEWAL,Review upcoming renewal,insurance,medium,46,2027-02-07,P026-T03,approved,P026-PR11,P026-S3,ready,P026-O11,restricted,True
+P026-T12,P026,HANDOVER,Prepare handover summary,continuity,low,77,2027-03-10,P026-T05,approved,P026-PR12,P026-S2,ready,,restricted,True
+P027-T01,P027,BANK_RECORDS,Locate account summary,financial,high,1,2026-12-24,,missing,,,untrained,,restricted,True
+P027-T02,P027,HOUSE_BILLS,Review household bills,financial,high,6,2026-12-29,P027-T01,approved,P027-PR02,P027-S1,ready,P027-O02,restricted,True
+P027-T03,P027,INSURANCE,Review insurance file,insurance,high,5,2026-12-28,,approved,P027-PR03,P027-S3,ready,,restricted,True
+P027-T04,P027,LOAN,Review loan installment,financial,high,12,2027-01-04,P027-T01,approved,P027-PR04,P027-S1,untrained,P027-O04,restricted,True
+P027-T05,P027,CONTACTS,Notify approved contacts,personal,high,2,2026-12-25,,approved,P027-PR05,P027-S1,ready,,restricted,True
+P027-T06,P027,CALENDAR,Review commitments,operational,medium,5,2026-12-28,,missing,,P027-S2,ready,,restricted,True
+P027-T07,P027,INCOME,Review income records,financial,medium,10,2027-01-02,P027-T01,approved,P027-PR07,P027-S1,ready,,restricted,True
+P027-T08,P027,PAYROLL,Prepare payroll / household support review,operational,high,15,2027-01-07,P027-T01,approved,P027-PR08,P027-S2,ready,P027-O08,restricted,True
+P027-T09,P027,VENDOR,Review supplier / service obligations,operational,high,23,2027-01-15,P027-T05,approved,P027-PR09,P027-S2,untrained,P027-O09,restricted,True
+P027-T10,P027,COMPLIANCE,Prepare compliance / annual admin documents,operational,medium,30,2027-01-22,P027-T06,approved,P027-PR10,P027-S3,ready,,restricted,True
+P027-T11,P027,RENEWAL,Review upcoming renewal,insurance,medium,46,2027-02-07,P027-T03,approved,P027-PR11,P027-S3,ready,P027-O11,restricted,True
+P027-T12,P027,HANDOVER,Prepare handover summary,continuity,low,75,2027-03-08,P027-T05,approved,P027-PR12,,untrained,,restricted,True
+P028-T01,P028,BANK_RECORDS,Locate account summary,financial,high,1,2026-12-24,,approved,P028-PR01,P028-S1,ready,,restricted,True
+P028-T02,P028,HOUSE_BILLS,Review household bills,financial,high,7,2026-12-30,P028-T01,approved,P028-PR02,,untrained,P028-O02,restricted,True
+P028-T03,P028,INSURANCE,Review insurance file,insurance,high,2,2026-12-25,,approved,P028-PR03,P028-S3,ready,,restricted,True
+P028-T04,P028,LOAN,Review loan installment,financial,high,13,2027-01-05,P028-T01,approved,P028-PR04,P028-S1,ready,P028-O04,restricted,True
+P028-T05,P028,CONTACTS,Notify approved contacts,personal,high,3,2026-12-26,,approved,P028-PR05,P028-S1,untrained,,restricted,True
+P028-T06,P028,CALENDAR,Review commitments,operational,medium,4,2026-12-27,,approved,P028-PR06,,untrained,,restricted,True
+P028-T07,P028,INCOME,Review income records,financial,medium,10,2027-01-02,P028-T01,approved,P028-PR07,P028-S1,ready,,restricted,True
+P028-T08,P028,PAYROLL,Prepare payroll / household support review,operational,high,15,2027-01-07,P028-T01,stale,P028-PR08,P028-S2,ready,P028-O08,restricted,True
+P028-T09,P028,VENDOR,Review supplier / service obligations,operational,high,22,2027-01-14,P028-T05,approved,P028-PR09,P028-S2,ready,P028-O09,restricted,True
+P028-T10,P028,COMPLIANCE,Prepare compliance / annual admin documents,operational,medium,31,2027-01-23,P028-T06,approved,P028-PR10,P028-S3,ready,,restricted,True
+P028-T11,P028,RENEWAL,Review upcoming renewal,insurance,medium,47,2027-02-08,P028-T03,missing,,P028-S3,ready,P028-O11,restricted,True
+P028-T12,P028,HANDOVER,Prepare handover summary,continuity,low,75,2027-03-08,P028-T05,stale,P028-PR12,P028-S2,untrained,,restricted,True
+P029-T01,P029,BANK_RECORDS,Locate account summary,financial,high,1,2026-12-24,,approved,P029-PR01,P029-S1,ready,,restricted,True
+P029-T02,P029,HOUSE_BILLS,Review household bills,financial,high,6,2026-12-29,P029-T01,missing,,P029-S1,ready,P029-O02,restricted,True
+P029-T03,P029,INSURANCE,Review insurance file,insurance,high,2,2026-12-25,,missing,,P029-S3,ready,,restricted,True
+P029-T04,P029,LOAN,Review loan installment,financial,high,14,2027-01-06,P029-T01,approved,P029-PR04,,untrained,P029-O04,restricted,True
+P029-T05,P029,CONTACTS,Notify approved contacts,personal,high,4,2026-12-27,,approved,P029-PR05,P029-S1,untrained,,restricted,True
+P029-T06,P029,CALENDAR,Review commitments,operational,medium,5,2026-12-28,,approved,P029-PR06,,untrained,,restricted,True
+P029-T07,P029,INCOME,Review income records,financial,medium,8,2026-12-31,P029-T01,approved,P029-PR07,P029-S1,untrained,,restricted,True
+P029-T08,P029,PAYROLL,Prepare payroll / household support review,operational,high,16,2027-01-08,P029-T01,approved,P029-PR08,,untrained,P029-O08,restricted,True
+P029-T09,P029,VENDOR,Review supplier / service obligations,operational,high,21,2027-01-13,P029-T05,approved,P029-PR09,,untrained,P029-O09,restricted,True
+P029-T10,P029,COMPLIANCE,Prepare compliance / annual admin documents,operational,medium,30,2027-01-22,P029-T06,approved,P029-PR10,P029-S3,untrained,,restricted,True
+P029-T11,P029,RENEWAL,Review upcoming renewal,insurance,medium,46,2027-02-07,P029-T03,approved,P029-PR11,P029-S3,ready,P029-O11,restricted,True
+P029-T12,P029,HANDOVER,Prepare handover summary,continuity,low,75,2027-03-08,P029-T05,approved,P029-PR12,P029-S2,ready,,restricted,True
+P030-T01,P030,BANK_RECORDS,Locate account summary,financial,high,1,2026-12-24,,approved,P030-PR01,,untrained,,restricted,True
+P030-T02,P030,HOUSE_BILLS,Review household bills,financial,high,7,2026-12-30,P030-T01,stale,P030-PR02,,untrained,P030-O02,restricted,True
+P030-T03,P030,INSURANCE,Review insurance file,insurance,high,5,2026-12-28,,missing,,,untrained,,restricted,True
+P030-T04,P030,LOAN,Review loan installment,financial,high,14,2027-01-06,P030-T01,approved,P030-PR04,P030-S1,ready,P030-O04,restricted,True
+P030-T05,P030,CONTACTS,Notify approved contacts,personal,high,4,2026-12-27,,approved,P030-PR05,P030-S1,ready,,restricted,True
+P030-T06,P030,CALENDAR,Review commitments,operational,medium,4,2026-12-27,,approved,P030-PR06,P030-S2,ready,,restricted,True
+P030-T07,P030,INCOME,Review income records,financial,medium,8,2026-12-31,P030-T01,approved,P030-PR07,,untrained,,restricted,True
+P030-T08,P030,PAYROLL,Prepare payroll / household support review,operational,high,17,2027-01-09,P030-T01,stale,P030-PR08,P030-S2,ready,P030-O08,restricted,True
+P030-T09,P030,VENDOR,Review supplier / service obligations,operational,high,22,2027-01-14,P030-T05,approved,P030-PR09,P030-S2,ready,P030-O09,restricted,True
+P030-T10,P030,COMPLIANCE,Prepare compliance / annual admin documents,operational,medium,32,2027-01-24,P030-T06,stale,P030-PR10,,untrained,,restricted,True
+P030-T11,P030,RENEWAL,Review upcoming renewal,insurance,medium,46,2027-02-07,P030-T03,missing,,P030-S3,untrained,P030-O11,restricted,True
+P030-T12,P030,HANDOVER,Prepare handover summary,continuity,low,75,2027-03-08,P030-T05,approved,P030-PR12,P030-S2,ready,,restricted,True
+P031-T01,P031,BANK_RECORDS,Locate account summary,financial,high,1,2026-12-24,,approved,P031-PR01,,untrained,,restricted,True
+P031-T02,P031,HOUSE_BILLS,Review household bills,financial,high,6,2026-12-29,P031-T01,approved,P031-PR02,P031-S1,ready,P031-O02,restricted,True
+P031-T03,P031,INSURANCE,Review insurance file,insurance,high,2,2026-12-25,,approved,P031-PR03,P031-S3,ready,,restricted,True
+P031-T04,P031,LOAN,Review loan installment,financial,high,12,2027-01-04,P031-T01,approved,P031-PR04,P031-S1,ready,P031-O04,restricted,True
+P031-T05,P031,CONTACTS,Notify approved contacts,personal,high,3,2026-12-26,,stale,P031-PR05,P031-S1,ready,,restricted,True
+P031-T06,P031,CALENDAR,Review commitments,operational,medium,6,2026-12-29,,approved,P031-PR06,P031-S2,ready,,restricted,True
+P031-T07,P031,INCOME,Review income records,financial,medium,10,2027-01-02,P031-T01,missing,,P031-S1,ready,,restricted,True
+P031-T08,P031,PAYROLL,Prepare payroll / household support review,operational,high,17,2027-01-09,P031-T01,approved,P031-PR08,,untrained,P031-O08,restricted,True
+P031-T09,P031,VENDOR,Review supplier / service obligations,operational,high,23,2027-01-15,P031-T05,missing,,P031-S2,ready,P031-O09,restricted,True
+P031-T10,P031,COMPLIANCE,Prepare compliance / annual admin documents,operational,medium,30,2027-01-22,P031-T06,approved,P031-PR10,P031-S3,ready,,restricted,True
+P031-T11,P031,RENEWAL,Review upcoming renewal,insurance,medium,45,2027-02-06,P031-T03,missing,,P031-S3,ready,P031-O11,restricted,True
+P031-T12,P031,HANDOVER,Prepare handover summary,continuity,low,77,2027-03-10,P031-T05,approved,P031-PR12,P031-S2,untrained,,restricted,True
+P032-T01,P032,BANK_RECORDS,Locate account summary,financial,high,1,2026-12-24,,missing,,P032-S1,untrained,,restricted,True
+P032-T02,P032,HOUSE_BILLS,Review household bills,financial,high,5,2026-12-28,P032-T01,approved,P032-PR02,P032-S1,ready,P032-O02,restricted,True
+P032-T03,P032,INSURANCE,Review insurance file,insurance,high,5,2026-12-28,,missing,,P032-S3,ready,,restricted,True
+P032-T04,P032,LOAN,Review loan installment,financial,high,12,2027-01-04,P032-T01,approved,P032-PR04,,untrained,P032-O04,restricted,True
+P032-T05,P032,CONTACTS,Notify approved contacts,personal,high,4,2026-12-27,,approved,P032-PR05,P032-S1,ready,,restricted,True
+P032-T06,P032,CALENDAR,Review commitments,operational,medium,3,2026-12-26,,approved,P032-PR06,,untrained,,restricted,True
+P032-T07,P032,INCOME,Review income records,financial,medium,8,2026-12-31,P032-T01,approved,P032-PR07,P032-S1,untrained,,restricted,True
+P032-T08,P032,PAYROLL,Prepare payroll / household support review,operational,high,16,2027-01-08,P032-T01,approved,P032-PR08,P032-S2,ready,P032-O08,restricted,True
+P032-T09,P032,VENDOR,Review supplier / service obligations,operational,high,23,2027-01-15,P032-T05,approved,P032-PR09,P032-S2,ready,P032-O09,restricted,True
+P032-T10,P032,COMPLIANCE,Prepare compliance / annual admin documents,operational,medium,31,2027-01-23,P032-T06,missing,,P032-S3,ready,,restricted,True
+P032-T11,P032,RENEWAL,Review upcoming renewal,insurance,medium,45,2027-02-06,P032-T03,missing,,P032-S3,ready,P032-O11,restricted,True
+P032-T12,P032,HANDOVER,Prepare handover summary,continuity,low,76,2027-03-09,P032-T05,approved,P032-PR12,,untrained,,restricted,True
+P033-T01,P033,BANK_RECORDS,Locate account summary,financial,high,1,2026-12-24,,missing,,P033-S1,ready,,restricted,True
+P033-T02,P033,HOUSE_BILLS,Review household bills,financial,high,6,2026-12-29,P033-T01,approved,P033-PR02,P033-S1,ready,P033-O02,restricted,True
+P033-T03,P033,INSURANCE,Review insurance file,insurance,high,4,2026-12-27,,approved,P033-PR03,P033-S3,ready,,restricted,True
+P033-T04,P033,LOAN,Review loan installment,financial,high,14,2027-01-06,P033-T01,approved,P033-PR04,P033-S1,untrained,P033-O04,restricted,True
+P033-T05,P033,CONTACTS,Notify approved contacts,personal,high,2,2026-12-25,,approved,P033-PR05,P033-S1,ready,,restricted,True
+P033-T06,P033,CALENDAR,Review commitments,operational,medium,4,2026-12-27,,approved,P033-PR06,,untrained,,restricted,True
+P033-T07,P033,INCOME,Review income records,financial,medium,8,2026-12-31,P033-T01,stale,P033-PR07,,untrained,,restricted,True
+P033-T08,P033,PAYROLL,Prepare payroll / household support review,operational,high,17,2027-01-09,P033-T01,approved,P033-PR08,P033-S2,ready,P033-O08,restricted,True
+P033-T09,P033,VENDOR,Review supplier / service obligations,operational,high,23,2027-01-15,P033-T05,missing,,P033-S2,ready,P033-O09,restricted,True
+P033-T10,P033,COMPLIANCE,Prepare compliance / annual admin documents,operational,medium,32,2027-01-24,P033-T06,missing,,P033-S3,ready,,restricted,True
+P033-T11,P033,RENEWAL,Review upcoming renewal,insurance,medium,47,2027-02-08,P033-T03,approved,P033-PR11,P033-S3,ready,P033-O11,restricted,True
+P033-T12,P033,HANDOVER,Prepare handover summary,continuity,low,77,2027-03-10,P033-T05,missing,,P033-S2,untrained,,restricted,True
+P034-T01,P034,BANK_RECORDS,Locate account summary,financial,high,3,2026-12-26,,approved,P034-PR01,P034-S1,ready,,restricted,True
+P034-T02,P034,HOUSE_BILLS,Review household bills,financial,high,7,2026-12-30,P034-T01,approved,P034-PR02,P034-S1,ready,P034-O02,restricted,True
+P034-T03,P034,INSURANCE,Review insurance file,insurance,high,2,2026-12-25,,approved,P034-PR03,P034-S3,ready,,restricted,True
+P034-T04,P034,LOAN,Review loan installment,financial,high,14,2027-01-06,P034-T01,approved,P034-PR04,P034-S1,ready,P034-O04,restricted,True
+P034-T05,P034,CONTACTS,Notify approved contacts,personal,high,3,2026-12-26,,stale,P034-PR05,P034-S1,ready,,restricted,True
+P034-T06,P034,CALENDAR,Review commitments,operational,medium,4,2026-12-27,,approved,P034-PR06,P034-S2,ready,,restricted,True
+P034-T07,P034,INCOME,Review income records,financial,medium,8,2026-12-31,P034-T01,stale,P034-PR07,,untrained,,restricted,True
+P034-T08,P034,PAYROLL,Prepare payroll / household support review,operational,high,17,2027-01-09,P034-T01,approved,P034-PR08,P034-S2,ready,P034-O08,restricted,True
+P034-T09,P034,VENDOR,Review supplier / service obligations,operational,high,21,2027-01-13,P034-T05,approved,P034-PR09,P034-S2,untrained,P034-O09,restricted,True
+P034-T10,P034,COMPLIANCE,Prepare compliance / annual admin documents,operational,medium,30,2027-01-22,P034-T06,approved,P034-PR10,,untrained,,restricted,True
+P034-T11,P034,RENEWAL,Review upcoming renewal,insurance,medium,47,2027-02-08,P034-T03,approved,P034-PR11,,untrained,P034-O11,restricted,True
+P034-T12,P034,HANDOVER,Prepare handover summary,continuity,low,77,2027-03-10,P034-T05,stale,P034-PR12,P034-S2,ready,,restricted,True
+P035-T01,P035,BANK_RECORDS,Locate account summary,financial,high,2,2026-12-25,,approved,P035-PR01,P035-S1,ready,,restricted,True
+P035-T02,P035,HOUSE_BILLS,Review household bills,financial,high,7,2026-12-30,P035-T01,approved,P035-PR02,,untrained,P035-O02,restricted,True
+P035-T03,P035,INSURANCE,Review insurance file,insurance,high,5,2026-12-28,,approved,P035-PR03,P035-S3,ready,,restricted,True
+P035-T04,P035,LOAN,Review loan installment,financial,high,13,2027-01-05,P035-T01,approved,P035-PR04,P035-S1,ready,P035-O04,restricted,True
+P035-T05,P035,CONTACTS,Notify approved contacts,personal,high,4,2026-12-27,,missing,,P035-S1,ready,,restricted,True
+P035-T06,P035,CALENDAR,Review commitments,operational,medium,5,2026-12-28,,stale,P035-PR06,P035-S2,ready,,restricted,True
+P035-T07,P035,INCOME,Review income records,financial,medium,10,2027-01-02,P035-T01,missing,,P035-S1,ready,,restricted,True
+P035-T08,P035,PAYROLL,Prepare payroll / household support review,operational,high,17,2027-01-09,P035-T01,missing,,,untrained,P035-O08,restricted,True
+P035-T09,P035,VENDOR,Review supplier / service obligations,operational,high,23,2027-01-15,P035-T05,approved,P035-PR09,P035-S2,ready,P035-O09,restricted,True
+P035-T10,P035,COMPLIANCE,Prepare compliance / annual admin documents,operational,medium,31,2027-01-23,P035-T06,approved,P035-PR10,P035-S3,ready,,restricted,True
+P035-T11,P035,RENEWAL,Review upcoming renewal,insurance,medium,47,2027-02-08,P035-T03,approved,P035-PR11,P035-S3,ready,P035-O11,restricted,True
+P035-T12,P035,HANDOVER,Prepare handover summary,continuity,low,75,2027-03-08,P035-T05,approved,P035-PR12,P035-S2,ready,,restricted,True
+P036-T01,P036,BANK_RECORDS,Locate account summary,financial,high,1,2026-12-24,,approved,P036-PR01,P036-S1,ready,,restricted,True
+P036-T02,P036,HOUSE_BILLS,Review household bills,financial,high,7,2026-12-30,P036-T01,approved,P036-PR02,P036-S1,ready,P036-O02,restricted,True
+P036-T03,P036,INSURANCE,Review insurance file,insurance,high,4,2026-12-27,,missing,,P036-S3,ready,,restricted,True
+P036-T04,P036,LOAN,Review loan installment,financial,high,14,2027-01-06,P036-T01,missing,,P036-S1,ready,P036-O04,restricted,True
+P036-T05,P036,CONTACTS,Notify approved contacts,personal,high,2,2026-12-25,,approved,P036-PR05,P036-S1,ready,,restricted,True
+P036-T06,P036,CALENDAR,Review commitments,operational,medium,3,2026-12-26,,approved,P036-PR06,P036-S2,ready,,restricted,True
+P036-T07,P036,INCOME,Review income records,financial,medium,8,2026-12-31,P036-T01,missing,,,untrained,,restricted,True
+P036-T08,P036,PAYROLL,Prepare payroll / household support review,operational,high,16,2027-01-08,P036-T01,missing,,,untrained,P036-O08,restricted,True
+P036-T09,P036,VENDOR,Review supplier / service obligations,operational,high,21,2027-01-13,P036-T05,approved,P036-PR09,P036-S2,ready,P036-O09,restricted,True
+P036-T10,P036,COMPLIANCE,Prepare compliance / annual admin documents,operational,medium,31,2027-01-23,P036-T06,approved,P036-PR10,P036-S3,ready,,restricted,True
+P036-T11,P036,RENEWAL,Review upcoming renewal,insurance,medium,46,2027-02-07,P036-T03,stale,P036-PR11,P036-S3,ready,P036-O11,restricted,True
+P036-T12,P036,HANDOVER,Prepare handover summary,continuity,low,75,2027-03-08,P036-T05,approved,P036-PR12,P036-S2,ready,,restricted,True
+P037-T01,P037,BANK_RECORDS,Locate account summary,financial,high,1,2026-12-24,,approved,P037-PR01,P037-S1,ready,,restricted,True
+P037-T02,P037,HOUSE_BILLS,Review household bills,financial,high,5,2026-12-28,P037-T01,approved,P037-PR02,,untrained,P037-O02,restricted,True
+P037-T03,P037,INSURANCE,Review insurance file,insurance,high,4,2026-12-27,,approved,P037-PR03,P037-S3,ready,,restricted,True
+P037-T04,P037,LOAN,Review loan installment,financial,high,14,2027-01-06,P037-T01,approved,P037-PR04,P037-S1,ready,P037-O04,restricted,True
+P037-T05,P037,CONTACTS,Notify approved contacts,personal,high,2,2026-12-25,,missing,,P037-S1,untrained,,restricted,True
+P037-T06,P037,CALENDAR,Review commitments,operational,medium,4,2026-12-27,,approved,P037-PR06,P037-S2,ready,,restricted,True
+P037-T07,P037,INCOME,Review income records,financial,medium,9,2027-01-01,P037-T01,approved,P037-PR07,P037-S1,ready,,restricted,True
+P037-T08,P037,PAYROLL,Prepare payroll / household support review,operational,high,17,2027-01-09,P037-T01,approved,P037-PR08,P037-S2,ready,P037-O08,restricted,True
+P037-T09,P037,VENDOR,Review supplier / service obligations,operational,high,21,2027-01-13,P037-T05,missing,,P037-S2,ready,P037-O09,restricted,True
+P037-T10,P037,COMPLIANCE,Prepare compliance / annual admin documents,operational,medium,31,2027-01-23,P037-T06,stale,P037-PR10,P037-S3,ready,,restricted,True
+P037-T11,P037,RENEWAL,Review upcoming renewal,insurance,medium,45,2027-02-06,P037-T03,approved,P037-PR11,P037-S3,ready,P037-O11,restricted,True
+P037-T12,P037,HANDOVER,Prepare handover summary,continuity,low,77,2027-03-10,P037-T05,approved,P037-PR12,P037-S2,ready,,restricted,True
+P038-T01,P038,BANK_RECORDS,Locate account summary,financial,high,2,2026-12-25,,approved,P038-PR01,,untrained,,restricted,True
+P038-T02,P038,HOUSE_BILLS,Review household bills,financial,high,7,2026-12-30,P038-T01,approved,P038-PR02,P038-S1,ready,P038-O02,restricted,True
+P038-T03,P038,INSURANCE,Review insurance file,insurance,high,5,2026-12-28,,missing,,P038-S3,ready,,restricted,True
+P038-T04,P038,LOAN,Review loan installment,financial,high,12,2027-01-04,P038-T01,approved,P038-PR04,P038-S1,ready,P038-O04,restricted,True
+P038-T05,P038,CONTACTS,Notify approved contacts,personal,high,3,2026-12-26,,approved,P038-PR05,,untrained,,restricted,True
+P038-T06,P038,CALENDAR,Review commitments,operational,medium,4,2026-12-27,,approved,P038-PR06,P038-S2,untrained,,restricted,True
+P038-T07,P038,INCOME,Review income records,financial,medium,10,2027-01-02,P038-T01,approved,P038-PR07,P038-S1,ready,,restricted,True
+P038-T08,P038,PAYROLL,Prepare payroll / household support review,operational,high,17,2027-01-09,P038-T01,approved,P038-PR08,P038-S2,ready,P038-O08,restricted,True
+P038-T09,P038,VENDOR,Review supplier / service obligations,operational,high,21,2027-01-13,P038-T05,missing,,P038-S2,ready,P038-O09,restricted,True
+P038-T10,P038,COMPLIANCE,Prepare compliance / annual admin documents,operational,medium,30,2027-01-22,P038-T06,approved,P038-PR10,P038-S3,untrained,,restricted,True
+P038-T11,P038,RENEWAL,Review upcoming renewal,insurance,medium,46,2027-02-07,P038-T03,approved,P038-PR11,P038-S3,ready,P038-O11,restricted,True
+P038-T12,P038,HANDOVER,Prepare handover summary,continuity,low,76,2027-03-09,P038-T05,missing,,,untrained,,restricted,True
+P039-T01,P039,BANK_RECORDS,Locate account summary,financial,high,2,2026-12-25,,approved,P039-PR01,P039-S1,ready,,restricted,True
+P039-T02,P039,HOUSE_BILLS,Review household bills,financial,high,7,2026-12-30,P039-T01,stale,P039-PR02,P039-S1,ready,P039-O02,restricted,True
+P039-T03,P039,INSURANCE,Review insurance file,insurance,high,5,2026-12-28,,approved,P039-PR03,P039-S3,ready,,restricted,True
+P039-T04,P039,LOAN,Review loan installment,financial,high,13,2027-01-05,P039-T01,approved,P039-PR04,P039-S1,untrained,P039-O04,restricted,True
+P039-T05,P039,CONTACTS,Notify approved contacts,personal,high,4,2026-12-27,,approved,P039-PR05,,untrained,,restricted,True
+P039-T06,P039,CALENDAR,Review commitments,operational,medium,5,2026-12-28,,approved,P039-PR06,P039-S2,ready,,restricted,True
+P039-T07,P039,INCOME,Review income records,financial,medium,8,2026-12-31,P039-T01,missing,,P039-S1,ready,,restricted,True
+P039-T08,P039,PAYROLL,Prepare payroll / household support review,operational,high,16,2027-01-08,P039-T01,stale,P039-PR08,P039-S2,ready,P039-O08,restricted,True
+P039-T09,P039,VENDOR,Review supplier / service obligations,operational,high,21,2027-01-13,P039-T05,approved,P039-PR09,P039-S2,ready,P039-O09,restricted,True
+P039-T10,P039,COMPLIANCE,Prepare compliance / annual admin documents,operational,medium,32,2027-01-24,P039-T06,missing,,P039-S3,ready,,restricted,True
+P039-T11,P039,RENEWAL,Review upcoming renewal,insurance,medium,47,2027-02-08,P039-T03,stale,P039-PR11,P039-S3,ready,P039-O11,restricted,True
+P039-T12,P039,HANDOVER,Prepare handover summary,continuity,low,77,2027-03-10,P039-T05,approved,P039-PR12,,untrained,,restricted,True
+P040-T01,P040,BANK_RECORDS,Locate account summary,financial,high,1,2026-12-24,,approved,P040-PR01,P040-S1,ready,,restricted,True
+P040-T02,P040,HOUSE_BILLS,Review household bills,financial,high,6,2026-12-29,P040-T01,approved,P040-PR02,P040-S1,ready,P040-O02,restricted,True
+P040-T03,P040,INSURANCE,Review insurance file,insurance,high,5,2026-12-28,,approved,P040-PR03,,untrained,,restricted,True
+P040-T04,P040,LOAN,Review loan installment,financial,high,12,2027-01-04,P040-T01,missing,,P040-S1,ready,P040-O04,restricted,True
+P040-T05,P040,CONTACTS,Notify approved contacts,personal,high,4,2026-12-27,,approved,P040-PR05,,untrained,,restricted,True
+P040-T06,P040,CALENDAR,Review commitments,operational,medium,3,2026-12-26,,approved,P040-PR06,P040-S2,untrained,,restricted,True
+P040-T07,P040,INCOME,Review income records,financial,medium,9,2027-01-01,P040-T01,approved,P040-PR07,P040-S1,ready,,restricted,True
+P040-T08,P040,PAYROLL,Prepare payroll / household support review,operational,high,15,2027-01-07,P040-T01,stale,P040-PR08,P040-S2,ready,P040-O08,restricted,True
+P040-T09,P040,VENDOR,Review supplier / service obligations,operational,high,22,2027-01-14,P040-T05,approved,P040-PR09,P040-S2,ready,P040-O09,restricted,True
+P040-T10,P040,COMPLIANCE,Prepare compliance / annual admin documents,operational,medium,30,2027-01-22,P040-T06,approved,P040-PR10,P040-S3,ready,,restricted,True
+P040-T11,P040,RENEWAL,Review upcoming renewal,insurance,medium,46,2027-02-07,P040-T03,approved,P040-PR11,P040-S3,ready,P040-O11,restricted,True
+P040-T12,P040,HANDOVER,Prepare handover summary,continuity,low,76,2027-03-09,P040-T05,approved,P040-PR12,P040-S2,ready,,restricted,True
+P041-T01,P041,BANK_RECORDS,Locate account summary,financial,high,1,2026-12-24,,approved,P041-PR01,,untrained,,restricted,True
+P041-T02,P041,HOUSE_BILLS,Review household bills,financial,high,6,2026-12-29,P041-T01,approved,P041-PR02,P041-S1,ready,P041-O02,restricted,True
+P041-T03,P041,INSURANCE,Review insurance file,insurance,high,3,2026-12-26,,approved,P041-PR03,P041-S3,ready,,restricted,True
+P041-T04,P041,LOAN,Review loan installment,financial,high,14,2027-01-06,P041-T01,approved,P041-PR04,P041-S1,ready,P041-O04,restricted,True
+P041-T05,P041,CONTACTS,Notify approved contacts,personal,high,3,2026-12-26,,stale,P041-PR05,P041-S1,untrained,,restricted,True
+P041-T06,P041,CALENDAR,Review commitments,operational,medium,3,2026-12-26,,approved,P041-PR06,P041-S2,untrained,,restricted,True
+P041-T07,P041,INCOME,Review income records,financial,medium,10,2027-01-02,P041-T01,approved,P041-PR07,P041-S1,ready,,restricted,True
+P041-T08,P041,PAYROLL,Prepare payroll / household support review,operational,high,17,2027-01-09,P041-T01,approved,P041-PR08,,untrained,P041-O08,restricted,True
+P041-T09,P041,VENDOR,Review supplier / service obligations,operational,high,22,2027-01-14,P041-T05,missing,,P041-S2,ready,P041-O09,restricted,True
+P041-T10,P041,COMPLIANCE,Prepare compliance / annual admin documents,operational,medium,30,2027-01-22,P041-T06,approved,P041-PR10,P041-S3,ready,,restricted,True
+P041-T11,P041,RENEWAL,Review upcoming renewal,insurance,medium,46,2027-02-07,P041-T03,stale,P041-PR11,P041-S3,ready,P041-O11,restricted,True
+P041-T12,P041,HANDOVER,Prepare handover summary,continuity,low,75,2027-03-08,P041-T05,approved,P041-PR12,P041-S2,ready,,restricted,True
+P042-T01,P042,BANK_RECORDS,Locate account summary,financial,high,3,2026-12-26,,approved,P042-PR01,P042-S1,ready,,restricted,True
+P042-T02,P042,HOUSE_BILLS,Review household bills,financial,high,5,2026-12-28,P042-T01,approved,P042-PR02,,untrained,P042-O02,restricted,True
+P042-T03,P042,INSURANCE,Review insurance file,insurance,high,3,2026-12-26,,missing,,P042-S3,ready,,restricted,True
+P042-T04,P042,LOAN,Review loan installment,financial,high,14,2027-01-06,P042-T01,missing,,P042-S1,ready,P042-O04,restricted,True
+P042-T05,P042,CONTACTS,Notify approved contacts,personal,high,1,2026-12-24,,missing,,P042-S1,ready,,restricted,True
+P042-T06,P042,CALENDAR,Review commitments,operational,medium,3,2026-12-26,,missing,,P042-S2,ready,,restricted,True
+P042-T07,P042,INCOME,Review income records,financial,medium,9,2027-01-01,P042-T01,approved,P042-PR07,P042-S1,ready,,restricted,True
+P042-T08,P042,PAYROLL,Prepare payroll / household support review,operational,high,16,2027-01-08,P042-T01,approved,P042-PR08,P042-S2,ready,P042-O08,restricted,True
+P042-T09,P042,VENDOR,Review supplier / service obligations,operational,high,23,2027-01-15,P042-T05,approved,P042-PR09,,untrained,P042-O09,restricted,True
+P042-T10,P042,COMPLIANCE,Prepare compliance / annual admin documents,operational,medium,30,2027-01-22,P042-T06,approved,P042-PR10,,untrained,,restricted,True
+P042-T11,P042,RENEWAL,Review upcoming renewal,insurance,medium,46,2027-02-07,P042-T03,approved,P042-PR11,P042-S3,untrained,P042-O11,restricted,True
+P042-T12,P042,HANDOVER,Prepare handover summary,continuity,low,77,2027-03-10,P042-T05,approved,P042-PR12,P042-S2,untrained,,restricted,True
+P043-T01,P043,BANK_RECORDS,Locate account summary,financial,high,2,2026-12-25,,missing,,,untrained,,restricted,True
+P043-T02,P043,HOUSE_BILLS,Review household bills,financial,high,7,2026-12-30,P043-T01,approved,P043-PR02,P043-S1,ready,P043-O02,restricted,True
+P043-T03,P043,INSURANCE,Review insurance file,insurance,high,4,2026-12-27,,approved,P043-PR03,P043-S3,untrained,,restricted,True
+P043-T04,P043,LOAN,Review loan installment,financial,high,12,2027-01-04,P043-T01,stale,P043-PR04,,untrained,P043-O04,restricted,True
+P043-T05,P043,CONTACTS,Notify approved contacts,personal,high,2,2026-12-25,,stale,P043-PR05,P043-S1,untrained,,restricted,True
+P043-T06,P043,CALENDAR,Review commitments,operational,medium,5,2026-12-28,,missing,,P043-S2,ready,,restricted,True
+P043-T07,P043,INCOME,Review income records,financial,medium,10,2027-01-02,P043-T01,approved,P043-PR07,P043-S1,ready,,restricted,True
+P043-T08,P043,PAYROLL,Prepare payroll / household support review,operational,high,17,2027-01-09,P043-T01,approved,P043-PR08,P043-S2,ready,P043-O08,restricted,True
+P043-T09,P043,VENDOR,Review supplier / service obligations,operational,high,22,2027-01-14,P043-T05,approved,P043-PR09,,untrained,P043-O09,restricted,True
+P043-T10,P043,COMPLIANCE,Prepare compliance / annual admin documents,operational,medium,32,2027-01-24,P043-T06,approved,P043-PR10,P043-S3,ready,,restricted,True
+P043-T11,P043,RENEWAL,Review upcoming renewal,insurance,medium,45,2027-02-06,P043-T03,approved,P043-PR11,P043-S3,untrained,P043-O11,restricted,True
+P043-T12,P043,HANDOVER,Prepare handover summary,continuity,low,77,2027-03-10,P043-T05,approved,P043-PR12,,untrained,,restricted,True
+P044-T01,P044,BANK_RECORDS,Locate account summary,financial,high,3,2026-12-26,,approved,P044-PR01,P044-S1,ready,,restricted,True
+P044-T02,P044,HOUSE_BILLS,Review household bills,financial,high,7,2026-12-30,P044-T01,approved,P044-PR02,P044-S1,ready,P044-O02,restricted,True
+P044-T03,P044,INSURANCE,Review insurance file,insurance,high,4,2026-12-27,,approved,P044-PR03,,untrained,,restricted,True
+P044-T04,P044,LOAN,Review loan installment,financial,high,13,2027-01-05,P044-T01,approved,P044-PR04,,untrained,P044-O04,restricted,True
+P044-T05,P044,CONTACTS,Notify approved contacts,personal,high,4,2026-12-27,,approved,P044-PR05,P044-S1,ready,,restricted,True
+P044-T06,P044,CALENDAR,Review commitments,operational,medium,4,2026-12-27,,stale,P044-PR06,P044-S2,ready,,restricted,True
+P044-T07,P044,INCOME,Review income records,financial,medium,9,2027-01-01,P044-T01,approved,P044-PR07,P044-S1,ready,,restricted,True
+P044-T08,P044,PAYROLL,Prepare payroll / household support review,operational,high,15,2027-01-07,P044-T01,approved,P044-PR08,P044-S2,ready,P044-O08,restricted,True
+P044-T09,P044,VENDOR,Review supplier / service obligations,operational,high,21,2027-01-13,P044-T05,approved,P044-PR09,P044-S2,ready,P044-O09,restricted,True
+P044-T10,P044,COMPLIANCE,Prepare compliance / annual admin documents,operational,medium,32,2027-01-24,P044-T06,missing,,P044-S3,ready,,restricted,True
+P044-T11,P044,RENEWAL,Review upcoming renewal,insurance,medium,47,2027-02-08,P044-T03,approved,P044-PR11,,untrained,P044-O11,restricted,True
+P044-T12,P044,HANDOVER,Prepare handover summary,continuity,low,77,2027-03-10,P044-T05,approved,P044-PR12,P044-S2,ready,,restricted,True
+P045-T01,P045,BANK_RECORDS,Locate account summary,financial,high,1,2026-12-24,,approved,P045-PR01,P045-S1,ready,,restricted,True
+P045-T02,P045,HOUSE_BILLS,Review household bills,financial,high,6,2026-12-29,P045-T01,approved,P045-PR02,,untrained,P045-O02,restricted,True
+P045-T03,P045,INSURANCE,Review insurance file,insurance,high,3,2026-12-26,,approved,P045-PR03,P045-S3,ready,,restricted,True
+P045-T04,P045,LOAN,Review loan installment,financial,high,14,2027-01-06,P045-T01,missing,,P045-S1,untrained,P045-O04,restricted,True
+P045-T05,P045,CONTACTS,Notify approved contacts,personal,high,4,2026-12-27,,approved,P045-PR05,P045-S1,ready,,restricted,True
+P045-T06,P045,CALENDAR,Review commitments,operational,medium,4,2026-12-27,,missing,,P045-S2,untrained,,restricted,True
+P045-T07,P045,INCOME,Review income records,financial,medium,8,2026-12-31,P045-T01,approved,P045-PR07,P045-S1,ready,,restricted,True
+P045-T08,P045,PAYROLL,Prepare payroll / household support review,operational,high,16,2027-01-08,P045-T01,approved,P045-PR08,,untrained,P045-O08,restricted,True
+P045-T09,P045,VENDOR,Review supplier / service obligations,operational,high,22,2027-01-14,P045-T05,missing,,,untrained,P045-O09,restricted,True
+P045-T10,P045,COMPLIANCE,Prepare compliance / annual admin documents,operational,medium,32,2027-01-24,P045-T06,approved,P045-PR10,P045-S3,untrained,,restricted,True
+P045-T11,P045,RENEWAL,Review upcoming renewal,insurance,medium,45,2027-02-06,P045-T03,approved,P045-PR11,P045-S3,ready,P045-O11,restricted,True
+P045-T12,P045,HANDOVER,Prepare handover summary,continuity,low,76,2027-03-09,P045-T05,approved,P045-PR12,P045-S2,ready,,restricted,True
+P046-T01,P046,BANK_RECORDS,Locate account summary,financial,high,1,2026-12-24,,stale,P046-PR01,P046-S1,ready,,restricted,True
+P046-T02,P046,HOUSE_BILLS,Review household bills,financial,high,7,2026-12-30,P046-T01,approved,P046-PR02,P046-S1,ready,P046-O02,restricted,True
+P046-T03,P046,INSURANCE,Review insurance file,insurance,high,2,2026-12-25,,missing,,,untrained,,restricted,True
+P046-T04,P046,LOAN,Review loan installment,financial,high,14,2027-01-06,P046-T01,approved,P046-PR04,P046-S1,ready,P046-O04,restricted,True
+P046-T05,P046,CONTACTS,Notify approved contacts,personal,high,2,2026-12-25,,approved,P046-PR05,P046-S1,ready,,restricted,True
+P046-T06,P046,CALENDAR,Review commitments,operational,medium,6,2026-12-29,,approved,P046-PR06,P046-S2,ready,,restricted,True
+P046-T07,P046,INCOME,Review income records,financial,medium,10,2027-01-02,P046-T01,stale,P046-PR07,P046-S1,ready,,restricted,True
+P046-T08,P046,PAYROLL,Prepare payroll / household support review,operational,high,16,2027-01-08,P046-T01,approved,P046-PR08,P046-S2,ready,P046-O08,restricted,True
+P046-T09,P046,VENDOR,Review supplier / service obligations,operational,high,22,2027-01-14,P046-T05,missing,,,untrained,P046-O09,restricted,True
+P046-T10,P046,COMPLIANCE,Prepare compliance / annual admin documents,operational,medium,30,2027-01-22,P046-T06,approved,P046-PR10,P046-S3,ready,,restricted,True
+P046-T11,P046,RENEWAL,Review upcoming renewal,insurance,medium,46,2027-02-07,P046-T03,approved,P046-PR11,P046-S3,ready,P046-O11,restricted,True
+P046-T12,P046,HANDOVER,Prepare handover summary,continuity,low,75,2027-03-08,P046-T05,approved,P046-PR12,P046-S2,ready,,restricted,True
+P047-T01,P047,BANK_RECORDS,Locate account summary,financial,high,1,2026-12-24,,missing,,P047-S1,ready,,restricted,True
+P047-T02,P047,HOUSE_BILLS,Review household bills,financial,high,5,2026-12-28,P047-T01,missing,,P047-S1,ready,P047-O02,restricted,True
+P047-T03,P047,INSURANCE,Review insurance file,insurance,high,2,2026-12-25,,approved,P047-PR03,P047-S3,ready,,restricted,True
+P047-T04,P047,LOAN,Review loan installment,financial,high,14,2027-01-06,P047-T01,missing,,P047-S1,untrained,P047-O04,restricted,True
+P047-T05,P047,CONTACTS,Notify approved contacts,personal,high,4,2026-12-27,,approved,P047-PR05,,untrained,,restricted,True
+P047-T06,P047,CALENDAR,Review commitments,operational,medium,4,2026-12-27,,missing,,,untrained,,restricted,True
+P047-T07,P047,INCOME,Review income records,financial,medium,9,2027-01-01,P047-T01,stale,P047-PR07,P047-S1,untrained,,restricted,True
+P047-T08,P047,PAYROLL,Prepare payroll / household support review,operational,high,15,2027-01-07,P047-T01,approved,P047-PR08,P047-S2,ready,P047-O08,restricted,True
+P047-T09,P047,VENDOR,Review supplier / service obligations,operational,high,21,2027-01-13,P047-T05,approved,P047-PR09,P047-S2,ready,P047-O09,restricted,True
+P047-T10,P047,COMPLIANCE,Prepare compliance / annual admin documents,operational,medium,32,2027-01-24,P047-T06,approved,P047-PR10,P047-S3,ready,,restricted,True
+P047-T11,P047,RENEWAL,Review upcoming renewal,insurance,medium,47,2027-02-08,P047-T03,missing,,,untrained,P047-O11,restricted,True
+P047-T12,P047,HANDOVER,Prepare handover summary,continuity,low,75,2027-03-08,P047-T05,approved,P047-PR12,P047-S2,ready,,restricted,True
+P048-T01,P048,BANK_RECORDS,Locate account summary,financial,high,3,2026-12-26,,missing,,P048-S1,ready,,restricted,True
+P048-T02,P048,HOUSE_BILLS,Review household bills,financial,high,7,2026-12-30,P048-T01,stale,P048-PR02,P048-S1,ready,P048-O02,restricted,True
+P048-T03,P048,INSURANCE,Review insurance file,insurance,high,2,2026-12-25,,missing,,P048-S3,ready,,restricted,True
+P048-T04,P048,LOAN,Review loan installment,financial,high,13,2027-01-05,P048-T01,approved,P048-PR04,P048-S1,ready,P048-O04,restricted,True
+P048-T05,P048,CONTACTS,Notify approved contacts,personal,high,3,2026-12-26,,approved,P048-PR05,P048-S1,ready,,restricted,True
+P048-T06,P048,CALENDAR,Review commitments,operational,medium,5,2026-12-28,,stale,P048-PR06,P048-S2,ready,,restricted,True
+P048-T07,P048,INCOME,Review income records,financial,medium,8,2026-12-31,P048-T01,missing,,P048-S1,ready,,restricted,True
+P048-T08,P048,PAYROLL,Prepare payroll / household support review,operational,high,17,2027-01-09,P048-T01,stale,P048-PR08,P048-S2,ready,P048-O08,restricted,True
+P048-T09,P048,VENDOR,Review supplier / service obligations,operational,high,23,2027-01-15,P048-T05,approved,P048-PR09,,untrained,P048-O09,restricted,True
+P048-T10,P048,COMPLIANCE,Prepare compliance / annual admin documents,operational,medium,31,2027-01-23,P048-T06,approved,P048-PR10,,untrained,,restricted,True
+P048-T11,P048,RENEWAL,Review upcoming renewal,insurance,medium,47,2027-02-08,P048-T03,approved,P048-PR11,P048-S3,ready,P048-O11,restricted,True
+P048-T12,P048,HANDOVER,Prepare handover summary,continuity,low,76,2027-03-09,P048-T05,approved,P048-PR12,P048-S2,untrained,,restricted,True
+P049-T01,P049,BANK_RECORDS,Locate account summary,financial,high,1,2026-12-24,,missing,,P049-S1,ready,,restricted,True
+P049-T02,P049,HOUSE_BILLS,Review household bills,financial,high,5,2026-12-28,P049-T01,approved,P049-PR02,P049-S1,ready,P049-O02,restricted,True
+P049-T03,P049,INSURANCE,Review insurance file,insurance,high,2,2026-12-25,,missing,,P049-S3,ready,,restricted,True
+P049-T04,P049,LOAN,Review loan installment,financial,high,14,2027-01-06,P049-T01,missing,,P049-S1,ready,P049-O04,restricted,True
+P049-T05,P049,CONTACTS,Notify approved contacts,personal,high,1,2026-12-24,,approved,P049-PR05,P049-S1,untrained,,restricted,True
+P049-T06,P049,CALENDAR,Review commitments,operational,medium,4,2026-12-27,,missing,,P049-S2,ready,,restricted,True
+P049-T07,P049,INCOME,Review income records,financial,medium,8,2026-12-31,P049-T01,approved,P049-PR07,P049-S1,untrained,,restricted,True
+P049-T08,P049,PAYROLL,Prepare payroll / household support review,operational,high,15,2027-01-07,P049-T01,approved,P049-PR08,P049-S2,ready,P049-O08,restricted,True
+P049-T09,P049,VENDOR,Review supplier / service obligations,operational,high,22,2027-01-14,P049-T05,approved,P049-PR09,,untrained,P049-O09,restricted,True
+P049-T10,P049,COMPLIANCE,Prepare compliance / annual admin documents,operational,medium,30,2027-01-22,P049-T06,approved,P049-PR10,P049-S3,ready,,restricted,True
+P049-T11,P049,RENEWAL,Review upcoming renewal,insurance,medium,45,2027-02-06,P049-T03,missing,,,untrained,P049-O11,restricted,True
+P049-T12,P049,HANDOVER,Prepare handover summary,continuity,low,75,2027-03-08,P049-T05,approved,P049-PR12,P049-S2,ready,,restricted,True
+P050-T01,P050,BANK_RECORDS,Locate account summary,financial,high,1,2026-12-24,,stale,P050-PR01,P050-S1,ready,,restricted,True
+P050-T02,P050,HOUSE_BILLS,Review household bills,financial,high,6,2026-12-29,P050-T01,approved,P050-PR02,P050-S1,ready,P050-O02,restricted,True
+P050-T03,P050,INSURANCE,Review insurance file,insurance,high,2,2026-12-25,,missing,,P050-S3,ready,,restricted,True
+P050-T04,P050,LOAN,Review loan installment,financial,high,12,2027-01-04,P050-T01,approved,P050-PR04,P050-S1,ready,P050-O04,restricted,True
+P050-T05,P050,CONTACTS,Notify approved contacts,personal,high,1,2026-12-24,,approved,P050-PR05,P050-S1,ready,,restricted,True
+P050-T06,P050,CALENDAR,Review commitments,operational,medium,6,2026-12-29,,approved,P050-PR06,,untrained,,restricted,True
+P050-T07,P050,INCOME,Review income records,financial,medium,8,2026-12-31,P050-T01,approved,P050-PR07,P050-S1,ready,,restricted,True
+P050-T08,P050,PAYROLL,Prepare payroll / household support review,operational,high,16,2027-01-08,P050-T01,approved,P050-PR08,P050-S2,ready,P050-O08,restricted,True
+P050-T09,P050,VENDOR,Review supplier / service obligations,operational,high,22,2027-01-14,P050-T05,approved,P050-PR09,P050-S2,ready,P050-O09,restricted,True
+P050-T10,P050,COMPLIANCE,Prepare compliance / annual admin documents,operational,medium,30,2027-01-22,P050-T06,missing,,,untrained,,restricted,True
+P050-T11,P050,RENEWAL,Review upcoming renewal,insurance,medium,46,2027-02-07,P050-T03,approved,P050-PR11,P050-S3,ready,P050-O11,restricted,True
+P050-T12,P050,HANDOVER,Prepare handover summary,continuity,low,77,2027-03-10,P050-T05,approved,P050-PR12,P050-S2,ready,,restricted,True
+P051-T01,P051,BANK_RECORDS,Locate account summary,financial,high,1,2026-12-24,,missing,,,untrained,,restricted,True
+P051-T02,P051,HOUSE_BILLS,Review household bills,financial,high,7,2026-12-30,P051-T01,missing,,P051-S1,ready,P051-O02,restricted,True
+P051-T03,P051,INSURANCE,Review insurance file,insurance,high,5,2026-12-28,,approved,P051-PR03,P051-S3,ready,,restricted,True
+P051-T04,P051,LOAN,Review loan installment,financial,high,12,2027-01-04,P051-T01,approved,P051-PR04,P051-S1,ready,P051-O04,restricted,True
+P051-T05,P051,CONTACTS,Notify approved contacts,personal,high,4,2026-12-27,,stale,P051-PR05,P051-S1,untrained,,restricted,True
+P051-T06,P051,CALENDAR,Review commitments,operational,medium,3,2026-12-26,,approved,P051-PR06,P051-S2,ready,,restricted,True
+P051-T07,P051,INCOME,Review income records,financial,medium,8,2026-12-31,P051-T01,approved,P051-PR07,,untrained,,restricted,True
+P051-T08,P051,PAYROLL,Prepare payroll / household support review,operational,high,17,2027-01-09,P051-T01,approved,P051-PR08,P051-S2,ready,P051-O08,restricted,True
+P051-T09,P051,VENDOR,Review supplier / service obligations,operational,high,23,2027-01-15,P051-T05,approved,P051-PR09,P051-S2,ready,P051-O09,restricted,True
+P051-T10,P051,COMPLIANCE,Prepare compliance / annual admin documents,operational,medium,30,2027-01-22,P051-T06,approved,P051-PR10,P051-S3,untrained,,restricted,True
+P051-T11,P051,RENEWAL,Review upcoming renewal,insurance,medium,45,2027-02-06,P051-T03,approved,P051-PR11,P051-S3,ready,P051-O11,restricted,True
+P051-T12,P051,HANDOVER,Prepare handover summary,continuity,low,77,2027-03-10,P051-T05,approved,P051-PR12,,untrained,,restricted,True
+P052-T01,P052,BANK_RECORDS,Locate account summary,financial,high,2,2026-12-25,,approved,P052-PR01,,untrained,,restricted,True
+P052-T02,P052,HOUSE_BILLS,Review household bills,financial,high,6,2026-12-29,P052-T01,stale,P052-PR02,P052-S1,ready,P052-O02,restricted,True
+P052-T03,P052,INSURANCE,Review insurance file,insurance,high,2,2026-12-25,,stale,P052-PR03,P052-S3,untrained,,restricted,True
+P052-T04,P052,LOAN,Review loan installment,financial,high,13,2027-01-05,P052-T01,approved,P052-PR04,P052-S1,ready,P052-O04,restricted,True
+P052-T05,P052,CONTACTS,Notify approved contacts,personal,high,1,2026-12-24,,missing,,P052-S1,ready,,restricted,True
+P052-T06,P052,CALENDAR,Review commitments,operational,medium,5,2026-12-28,,approved,P052-PR06,P052-S2,ready,,restricted,True
+P052-T07,P052,INCOME,Review income records,financial,medium,8,2026-12-31,P052-T01,approved,P052-PR07,P052-S1,ready,,restricted,True
+P052-T08,P052,PAYROLL,Prepare payroll / household support review,operational,high,15,2027-01-07,P052-T01,missing,,P052-S2,ready,P052-O08,restricted,True
+P052-T09,P052,VENDOR,Review supplier / service obligations,operational,high,23,2027-01-15,P052-T05,approved,P052-PR09,P052-S2,ready,P052-O09,restricted,True
+P052-T10,P052,COMPLIANCE,Prepare compliance / annual admin documents,operational,medium,31,2027-01-23,P052-T06,approved,P052-PR10,,untrained,,restricted,True
+P052-T11,P052,RENEWAL,Review upcoming renewal,insurance,medium,45,2027-02-06,P052-T03,approved,P052-PR11,,untrained,P052-O11,restricted,True
+P052-T12,P052,HANDOVER,Prepare handover summary,continuity,low,77,2027-03-10,P052-T05,approved,P052-PR12,,untrained,,restricted,True
+P053-T01,P053,BANK_RECORDS,Locate account summary,financial,high,2,2026-12-25,,approved,P053-PR01,P053-S1,untrained,,restricted,True
+P053-T02,P053,HOUSE_BILLS,Review household bills,financial,high,6,2026-12-29,P053-T01,approved,P053-PR02,P053-S1,ready,P053-O02,restricted,True
+P053-T03,P053,INSURANCE,Review insurance file,insurance,high,3,2026-12-26,,approved,P053-PR03,P053-S3,untrained,,restricted,True
+P053-T04,P053,LOAN,Review loan installment,financial,high,14,2027-01-06,P053-T01,approved,P053-PR04,,untrained,P053-O04,restricted,True
+P053-T05,P053,CONTACTS,Notify approved contacts,personal,high,3,2026-12-26,,approved,P053-PR05,P053-S1,ready,,restricted,True
+P053-T06,P053,CALENDAR,Review commitments,operational,medium,3,2026-12-26,,missing,,P053-S2,ready,,restricted,True
+P053-T07,P053,INCOME,Review income records,financial,medium,10,2027-01-02,P053-T01,approved,P053-PR07,P053-S1,ready,,restricted,True
+P053-T08,P053,PAYROLL,Prepare payroll / household support review,operational,high,15,2027-01-07,P053-T01,missing,,P053-S2,ready,P053-O08,restricted,True
+P053-T09,P053,VENDOR,Review supplier / service obligations,operational,high,22,2027-01-14,P053-T05,approved,P053-PR09,P053-S2,ready,P053-O09,restricted,True
+P053-T10,P053,COMPLIANCE,Prepare compliance / annual admin documents,operational,medium,30,2027-01-22,P053-T06,approved,P053-PR10,P053-S3,untrained,,restricted,True
+P053-T11,P053,RENEWAL,Review upcoming renewal,insurance,medium,46,2027-02-07,P053-T03,approved,P053-PR11,P053-S3,ready,P053-O11,restricted,True
+P053-T12,P053,HANDOVER,Prepare handover summary,continuity,low,75,2027-03-08,P053-T05,approved,P053-PR12,P053-S2,ready,,restricted,True
+P054-T01,P054,BANK_RECORDS,Locate account summary,financial,high,1,2026-12-24,,approved,P054-PR01,,untrained,,restricted,True
+P054-T02,P054,HOUSE_BILLS,Review household bills,financial,high,7,2026-12-30,P054-T01,approved,P054-PR02,P054-S1,ready,P054-O02,restricted,True
+P054-T03,P054,INSURANCE,Review insurance file,insurance,high,4,2026-12-27,,missing,,P054-S3,untrained,,restricted,True
+P054-T04,P054,LOAN,Review loan installment,financial,high,12,2027-01-04,P054-T01,approved,P054-PR04,,untrained,P054-O04,restricted,True
+P054-T05,P054,CONTACTS,Notify approved contacts,personal,high,3,2026-12-26,,stale,P054-PR05,P054-S1,ready,,restricted,True
+P054-T06,P054,CALENDAR,Review commitments,operational,medium,6,2026-12-29,,stale,P054-PR06,P054-S2,ready,,restricted,True
+P054-T07,P054,INCOME,Review income records,financial,medium,10,2027-01-02,P054-T01,approved,P054-PR07,P054-S1,ready,,restricted,True
+P054-T08,P054,PAYROLL,Prepare payroll / household support review,operational,high,16,2027-01-08,P054-T01,approved,P054-PR08,P054-S2,ready,P054-O08,restricted,True
+P054-T09,P054,VENDOR,Review supplier / service obligations,operational,high,22,2027-01-14,P054-T05,approved,P054-PR09,P054-S2,ready,P054-O09,restricted,True
+P054-T10,P054,COMPLIANCE,Prepare compliance / annual admin documents,operational,medium,30,2027-01-22,P054-T06,approved,P054-PR10,,untrained,,restricted,True
+P054-T11,P054,RENEWAL,Review upcoming renewal,insurance,medium,46,2027-02-07,P054-T03,approved,P054-PR11,P054-S3,ready,P054-O11,restricted,True
+P054-T12,P054,HANDOVER,Prepare handover summary,continuity,low,76,2027-03-09,P054-T05,approved,P054-PR12,P054-S2,ready,,restricted,True
+P055-T01,P055,BANK_RECORDS,Locate account summary,financial,high,1,2026-12-24,,approved,P055-PR01,P055-S1,ready,,restricted,True
+P055-T02,P055,HOUSE_BILLS,Review household bills,financial,high,5,2026-12-28,P055-T01,missing,,P055-S1,ready,P055-O02,restricted,True
+P055-T03,P055,INSURANCE,Review insurance file,insurance,high,3,2026-12-26,,missing,,P055-S3,ready,,restricted,True
+P055-T04,P055,LOAN,Review loan installment,financial,high,13,2027-01-05,P055-T01,stale,P055-PR04,P055-S1,ready,P055-O04,restricted,True
+P055-T05,P055,CONTACTS,Notify approved contacts,personal,high,2,2026-12-25,,approved,P055-PR05,P055-S1,ready,,restricted,True
+P055-T06,P055,CALENDAR,Review commitments,operational,medium,6,2026-12-29,,approved,P055-PR06,P055-S2,ready,,restricted,True
+P055-T07,P055,INCOME,Review income records,financial,medium,10,2027-01-02,P055-T01,approved,P055-PR07,,untrained,,restricted,True
+P055-T08,P055,PAYROLL,Prepare payroll / household support review,operational,high,17,2027-01-09,P055-T01,approved,P055-PR08,P055-S2,ready,P055-O08,restricted,True
+P055-T09,P055,VENDOR,Review supplier / service obligations,operational,high,22,2027-01-14,P055-T05,missing,,P055-S2,ready,P055-O09,restricted,True
+P055-T10,P055,COMPLIANCE,Prepare compliance / annual admin documents,operational,medium,32,2027-01-24,P055-T06,approved,P055-PR10,,untrained,,restricted,True
+P055-T11,P055,RENEWAL,Review upcoming renewal,insurance,medium,45,2027-02-06,P055-T03,approved,P055-PR11,,untrained,P055-O11,restricted,True
+P055-T12,P055,HANDOVER,Prepare handover summary,continuity,low,77,2027-03-10,P055-T05,approved,P055-PR12,P055-S2,ready,,restricted,True
+P056-T01,P056,BANK_RECORDS,Locate account summary,financial,high,1,2026-12-24,,missing,,P056-S1,ready,,restricted,True
+P056-T02,P056,HOUSE_BILLS,Review household bills,financial,high,5,2026-12-28,P056-T01,approved,P056-PR02,P056-S1,ready,P056-O02,restricted,True
+P056-T03,P056,INSURANCE,Review insurance file,insurance,high,5,2026-12-28,,approved,P056-PR03,,untrained,,restricted,True
+P056-T04,P056,LOAN,Review loan installment,financial,high,12,2027-01-04,P056-T01,approved,P056-PR04,P056-S1,ready,P056-O04,restricted,True
+P056-T05,P056,CONTACTS,Notify approved contacts,personal,high,4,2026-12-27,,approved,P056-PR05,P056-S1,ready,,restricted,True
+P056-T06,P056,CALENDAR,Review commitments,operational,medium,4,2026-12-27,,approved,P056-PR06,P056-S2,ready,,restricted,True
+P056-T07,P056,INCOME,Review income records,financial,medium,8,2026-12-31,P056-T01,approved,P056-PR07,P056-S1,ready,,restricted,True
+P056-T08,P056,PAYROLL,Prepare payroll / household support review,operational,high,17,2027-01-09,P056-T01,approved,P056-PR08,P056-S2,ready,P056-O08,restricted,True
+P056-T09,P056,VENDOR,Review supplier / service obligations,operational,high,21,2027-01-13,P056-T05,missing,,,untrained,P056-O09,restricted,True
+P056-T10,P056,COMPLIANCE,Prepare compliance / annual admin documents,operational,medium,32,2027-01-24,P056-T06,missing,,P056-S3,ready,,restricted,True
+P056-T11,P056,RENEWAL,Review upcoming renewal,insurance,medium,45,2027-02-06,P056-T03,approved,P056-PR11,P056-S3,ready,P056-O11,restricted,True
+P056-T12,P056,HANDOVER,Prepare handover summary,continuity,low,76,2027-03-09,P056-T05,approved,P056-PR12,P056-S2,ready,,restricted,True
+P057-T01,P057,BANK_RECORDS,Locate account summary,financial,high,1,2026-12-24,,approved,P057-PR01,,untrained,,restricted,True
+P057-T02,P057,HOUSE_BILLS,Review household bills,financial,high,5,2026-12-28,P057-T01,missing,,P057-S1,ready,P057-O02,restricted,True
+P057-T03,P057,INSURANCE,Review insurance file,insurance,high,5,2026-12-28,,approved,P057-PR03,P057-S3,ready,,restricted,True
+P057-T04,P057,LOAN,Review loan installment,financial,high,12,2027-01-04,P057-T01,approved,P057-PR04,P057-S1,ready,P057-O04,restricted,True
+P057-T05,P057,CONTACTS,Notify approved contacts,personal,high,1,2026-12-24,,missing,,P057-S1,ready,,restricted,True
+P057-T06,P057,CALENDAR,Review commitments,operational,medium,3,2026-12-26,,stale,P057-PR06,P057-S2,ready,,restricted,True
+P057-T07,P057,INCOME,Review income records,financial,medium,9,2027-01-01,P057-T01,approved,P057-PR07,,untrained,,restricted,True
+P057-T08,P057,PAYROLL,Prepare payroll / household support review,operational,high,16,2027-01-08,P057-T01,approved,P057-PR08,P057-S2,untrained,P057-O08,restricted,True
+P057-T09,P057,VENDOR,Review supplier / service obligations,operational,high,23,2027-01-15,P057-T05,approved,P057-PR09,,untrained,P057-O09,restricted,True
+P057-T10,P057,COMPLIANCE,Prepare compliance / annual admin documents,operational,medium,32,2027-01-24,P057-T06,approved,P057-PR10,P057-S3,ready,,restricted,True
+P057-T11,P057,RENEWAL,Review upcoming renewal,insurance,medium,47,2027-02-08,P057-T03,missing,,P057-S3,ready,P057-O11,restricted,True
+P057-T12,P057,HANDOVER,Prepare handover summary,continuity,low,75,2027-03-08,P057-T05,stale,P057-PR12,,untrained,,restricted,True
+P058-T01,P058,BANK_RECORDS,Locate account summary,financial,high,1,2026-12-24,,approved,P058-PR01,P058-S1,ready,,restricted,True
+P058-T02,P058,HOUSE_BILLS,Review household bills,financial,high,6,2026-12-29,P058-T01,missing,,,untrained,P058-O02,restricted,True
+P058-T03,P058,INSURANCE,Review insurance file,insurance,high,3,2026-12-26,,stale,P058-PR03,,untrained,,restricted,True
+P058-T04,P058,LOAN,Review loan installment,financial,high,13,2027-01-05,P058-T01,approved,P058-PR04,P058-S1,ready,P058-O04,restricted,True
+P058-T05,P058,CONTACTS,Notify approved contacts,personal,high,4,2026-12-27,,missing,,P058-S1,ready,,restricted,True
+P058-T06,P058,CALENDAR,Review commitments,operational,medium,4,2026-12-27,,approved,P058-PR06,P058-S2,ready,,restricted,True
+P058-T07,P058,INCOME,Review income records,financial,medium,9,2027-01-01,P058-T01,stale,P058-PR07,P058-S1,untrained,,restricted,True
+P058-T08,P058,PAYROLL,Prepare payroll / household support review,operational,high,15,2027-01-07,P058-T01,stale,P058-PR08,,untrained,P058-O08,restricted,True
+P058-T09,P058,VENDOR,Review supplier / service obligations,operational,high,23,2027-01-15,P058-T05,approved,P058-PR09,P058-S2,untrained,P058-O09,restricted,True
+P058-T10,P058,COMPLIANCE,Prepare compliance / annual admin documents,operational,medium,30,2027-01-22,P058-T06,approved,P058-PR10,P058-S3,ready,,restricted,True
+P058-T11,P058,RENEWAL,Review upcoming renewal,insurance,medium,45,2027-02-06,P058-T03,stale,P058-PR11,,untrained,P058-O11,restricted,True
+P058-T12,P058,HANDOVER,Prepare handover summary,continuity,low,77,2027-03-10,P058-T05,approved,P058-PR12,P058-S2,ready,,restricted,True
+P059-T01,P059,BANK_RECORDS,Locate account summary,financial,high,2,2026-12-25,,missing,,P059-S1,untrained,,restricted,True
+P059-T02,P059,HOUSE_BILLS,Review household bills,financial,high,6,2026-12-29,P059-T01,missing,,P059-S1,ready,P059-O02,restricted,True
+P059-T03,P059,INSURANCE,Review insurance file,insurance,high,2,2026-12-25,,approved,P059-PR03,,untrained,,restricted,True
+P059-T04,P059,LOAN,Review loan installment,financial,high,13,2027-01-05,P059-T01,approved,P059-PR04,P059-S1,ready,P059-O04,restricted,True
+P059-T05,P059,CONTACTS,Notify approved contacts,personal,high,3,2026-12-26,,stale,P059-PR05,,untrained,,restricted,True
+P059-T06,P059,CALENDAR,Review commitments,operational,medium,4,2026-12-27,,approved,P059-PR06,P059-S2,ready,,restricted,True
+P059-T07,P059,INCOME,Review income records,financial,medium,10,2027-01-02,P059-T01,approved,P059-PR07,P059-S1,ready,,restricted,True
+P059-T08,P059,PAYROLL,Prepare payroll / household support review,operational,high,15,2027-01-07,P059-T01,approved,P059-PR08,P059-S2,ready,P059-O08,restricted,True
+P059-T09,P059,VENDOR,Review supplier / service obligations,operational,high,21,2027-01-13,P059-T05,approved,P059-PR09,P059-S2,ready,P059-O09,restricted,True
+P059-T10,P059,COMPLIANCE,Prepare compliance / annual admin documents,operational,medium,30,2027-01-22,P059-T06,approved,P059-PR10,P059-S3,ready,,restricted,True
+P059-T11,P059,RENEWAL,Review upcoming renewal,insurance,medium,46,2027-02-07,P059-T03,missing,,P059-S3,ready,P059-O11,restricted,True
+P059-T12,P059,HANDOVER,Prepare handover summary,continuity,low,77,2027-03-10,P059-T05,approved,P059-PR12,P059-S2,ready,,restricted,True
+P060-T01,P060,BANK_RECORDS,Locate account summary,financial,high,2,2026-12-25,,missing,,P060-S1,ready,,restricted,True
+P060-T02,P060,HOUSE_BILLS,Review household bills,financial,high,5,2026-12-28,P060-T01,approved,P060-PR02,P060-S1,ready,P060-O02,restricted,True
+P060-T03,P060,INSURANCE,Review insurance file,insurance,high,3,2026-12-26,,stale,P060-PR03,,untrained,,restricted,True
+P060-T04,P060,LOAN,Review loan installment,financial,high,12,2027-01-04,P060-T01,missing,,,untrained,P060-O04,restricted,True
+P060-T05,P060,CONTACTS,Notify approved contacts,personal,high,4,2026-12-27,,missing,,P060-S1,ready,,restricted,True
+P060-T06,P060,CALENDAR,Review commitments,operational,medium,6,2026-12-29,,approved,P060-PR06,P060-S2,ready,,restricted,True
+P060-T07,P060,INCOME,Review income records,financial,medium,8,2026-12-31,P060-T01,missing,,P060-S1,ready,,restricted,True
+P060-T08,P060,PAYROLL,Prepare payroll / household support review,operational,high,17,2027-01-09,P060-T01,approved,P060-PR08,P060-S2,ready,P060-O08,restricted,True
+P060-T09,P060,VENDOR,Review supplier / service obligations,operational,high,23,2027-01-15,P060-T05,approved,P060-PR09,,untrained,P060-O09,restricted,True
+P060-T10,P060,COMPLIANCE,Prepare compliance / annual admin documents,operational,medium,31,2027-01-23,P060-T06,approved,P060-PR10,P060-S3,ready,,restricted,True
+P060-T11,P060,RENEWAL,Review upcoming renewal,insurance,medium,46,2027-02-07,P060-T03,missing,,P060-S3,ready,P060-O11,restricted,True
+P060-T12,P060,HANDOVER,Prepare handover summary,continuity,low,77,2027-03-10,P060-T05,approved,P060-PR12,P060-S2,ready,,restricted,True
+P061-T01,P061,BANK_RECORDS,Locate account summary,financial,high,1,2026-12-24,,stale,P061-PR01,P061-S1,ready,,restricted,True
+P061-T02,P061,HOUSE_BILLS,Review household bills,financial,high,7,2026-12-30,P061-T01,approved,P061-PR02,,untrained,P061-O02,restricted,True
+P061-T03,P061,INSURANCE,Review insurance file,insurance,high,4,2026-12-27,,missing,,,untrained,,restricted,True
+P061-T04,P061,LOAN,Review loan installment,financial,high,14,2027-01-06,P061-T01,approved,P061-PR04,,untrained,P061-O04,restricted,True
+P061-T05,P061,CONTACTS,Notify approved contacts,personal,high,2,2026-12-25,,missing,,P061-S1,ready,,restricted,True
+P061-T06,P061,CALENDAR,Review commitments,operational,medium,6,2026-12-29,,approved,P061-PR06,P061-S2,ready,,restricted,True
+P061-T07,P061,INCOME,Review income records,financial,medium,10,2027-01-02,P061-T01,approved,P061-PR07,P061-S1,untrained,,restricted,True
+P061-T08,P061,PAYROLL,Prepare payroll / household support review,operational,high,15,2027-01-07,P061-T01,approved,P061-PR08,P061-S2,ready,P061-O08,restricted,True
+P061-T09,P061,VENDOR,Review supplier / service obligations,operational,high,22,2027-01-14,P061-T05,stale,P061-PR09,P061-S2,ready,P061-O09,restricted,True
+P061-T10,P061,COMPLIANCE,Prepare compliance / annual admin documents,operational,medium,30,2027-01-22,P061-T06,approved,P061-PR10,P061-S3,ready,,restricted,True
+P061-T11,P061,RENEWAL,Review upcoming renewal,insurance,medium,46,2027-02-07,P061-T03,missing,,P061-S3,ready,P061-O11,restricted,True
+P061-T12,P061,HANDOVER,Prepare handover summary,continuity,low,75,2027-03-08,P061-T05,approved,P061-PR12,P061-S2,ready,,restricted,True
+P062-T01,P062,BANK_RECORDS,Locate account summary,financial,high,1,2026-12-24,,approved,P062-PR01,P062-S1,ready,,restricted,True
+P062-T02,P062,HOUSE_BILLS,Review household bills,financial,high,6,2026-12-29,P062-T01,approved,P062-PR02,P062-S1,ready,P062-O02,restricted,True
+P062-T03,P062,INSURANCE,Review insurance file,insurance,high,4,2026-12-27,,approved,P062-PR03,,untrained,,restricted,True
+P062-T04,P062,LOAN,Review loan installment,financial,high,12,2027-01-04,P062-T01,missing,,P062-S1,ready,P062-O04,restricted,True
+P062-T05,P062,CONTACTS,Notify approved contacts,personal,high,2,2026-12-25,,approved,P062-PR05,P062-S1,ready,,restricted,True
+P062-T06,P062,CALENDAR,Review commitments,operational,medium,6,2026-12-29,,approved,P062-PR06,,untrained,,restricted,True
+P062-T07,P062,INCOME,Review income records,financial,medium,8,2026-12-31,P062-T01,missing,,,untrained,,restricted,True
+P062-T08,P062,PAYROLL,Prepare payroll / household support review,operational,high,17,2027-01-09,P062-T01,approved,P062-PR08,,untrained,P062-O08,restricted,True
+P062-T09,P062,VENDOR,Review supplier / service obligations,operational,high,22,2027-01-14,P062-T05,missing,,,untrained,P062-O09,restricted,True
+P062-T10,P062,COMPLIANCE,Prepare compliance / annual admin documents,operational,medium,32,2027-01-24,P062-T06,stale,P062-PR10,P062-S3,untrained,,restricted,True
+P062-T11,P062,RENEWAL,Review upcoming renewal,insurance,medium,45,2027-02-06,P062-T03,stale,P062-PR11,P062-S3,ready,P062-O11,restricted,True
+P062-T12,P062,HANDOVER,Prepare handover summary,continuity,low,77,2027-03-10,P062-T05,stale,P062-PR12,P062-S2,ready,,restricted,True
+P063-T01,P063,BANK_RECORDS,Locate account summary,financial,high,1,2026-12-24,,missing,,P063-S1,ready,,restricted,True
+P063-T02,P063,HOUSE_BILLS,Review household bills,financial,high,7,2026-12-30,P063-T01,approved,P063-PR02,P063-S1,ready,P063-O02,restricted,True
+P063-T03,P063,INSURANCE,Review insurance file,insurance,high,3,2026-12-26,,missing,,P063-S3,ready,,restricted,True
+P063-T04,P063,LOAN,Review loan installment,financial,high,13,2027-01-05,P063-T01,stale,P063-PR04,P063-S1,ready,P063-O04,restricted,True
+P063-T05,P063,CONTACTS,Notify approved contacts,personal,high,4,2026-12-27,,approved,P063-PR05,P063-S1,ready,,restricted,True
+P063-T06,P063,CALENDAR,Review commitments,operational,medium,3,2026-12-26,,approved,P063-PR06,P063-S2,ready,,restricted,True
+P063-T07,P063,INCOME,Review income records,financial,medium,8,2026-12-31,P063-T01,stale,P063-PR07,,untrained,,restricted,True
+P063-T08,P063,PAYROLL,Prepare payroll / household support review,operational,high,15,2027-01-07,P063-T01,missing,,,untrained,P063-O08,restricted,True
+P063-T09,P063,VENDOR,Review supplier / service obligations,operational,high,21,2027-01-13,P063-T05,approved,P063-PR09,P063-S2,ready,P063-O09,restricted,True
+P063-T10,P063,COMPLIANCE,Prepare compliance / annual admin documents,operational,medium,32,2027-01-24,P063-T06,approved,P063-PR10,P063-S3,ready,,restricted,True
+P063-T11,P063,RENEWAL,Review upcoming renewal,insurance,medium,47,2027-02-08,P063-T03,approved,P063-PR11,,untrained,P063-O11,restricted,True
+P063-T12,P063,HANDOVER,Prepare handover summary,continuity,low,77,2027-03-10,P063-T05,missing,,P063-S2,ready,,restricted,True
+P064-T01,P064,BANK_RECORDS,Locate account summary,financial,high,3,2026-12-26,,missing,,P064-S1,ready,,restricted,True
+P064-T02,P064,HOUSE_BILLS,Review household bills,financial,high,6,2026-12-29,P064-T01,approved,P064-PR02,P064-S1,ready,P064-O02,restricted,True
+P064-T03,P064,INSURANCE,Review insurance file,insurance,high,3,2026-12-26,,approved,P064-PR03,P064-S3,ready,,restricted,True
+P064-T04,P064,LOAN,Review loan installment,financial,high,12,2027-01-04,P064-T01,approved,P064-PR04,,untrained,P064-O04,restricted,True
+P064-T05,P064,CONTACTS,Notify approved contacts,personal,high,2,2026-12-25,,stale,P064-PR05,P064-S1,ready,,restricted,True
+P064-T06,P064,CALENDAR,Review commitments,operational,medium,5,2026-12-28,,approved,P064-PR06,P064-S2,ready,,restricted,True
+P064-T07,P064,INCOME,Review income records,financial,medium,8,2026-12-31,P064-T01,missing,,P064-S1,untrained,,restricted,True
+P064-T08,P064,PAYROLL,Prepare payroll / household support review,operational,high,15,2027-01-07,P064-T01,approved,P064-PR08,P064-S2,ready,P064-O08,restricted,True
+P064-T09,P064,VENDOR,Review supplier / service obligations,operational,high,23,2027-01-15,P064-T05,missing,,,untrained,P064-O09,restricted,True
+P064-T10,P064,COMPLIANCE,Prepare compliance / annual admin documents,operational,medium,30,2027-01-22,P064-T06,approved,P064-PR10,,untrained,,restricted,True
+P064-T11,P064,RENEWAL,Review upcoming renewal,insurance,medium,47,2027-02-08,P064-T03,missing,,P064-S3,ready,P064-O11,restricted,True
+P064-T12,P064,HANDOVER,Prepare handover summary,continuity,low,75,2027-03-08,P064-T05,approved,P064-PR12,P064-S2,ready,,restricted,True
+P065-T01,P065,BANK_RECORDS,Locate account summary,financial,high,1,2026-12-24,,approved,P065-PR01,P065-S1,ready,,restricted,True
+P065-T02,P065,HOUSE_BILLS,Review household bills,financial,high,7,2026-12-30,P065-T01,approved,P065-PR02,,untrained,P065-O02,restricted,True
+P065-T03,P065,INSURANCE,Review insurance file,insurance,high,2,2026-12-25,,stale,P065-PR03,,untrained,,restricted,True
+P065-T04,P065,LOAN,Review loan installment,financial,high,14,2027-01-06,P065-T01,missing,,P065-S1,ready,P065-O04,restricted,True
+P065-T05,P065,CONTACTS,Notify approved contacts,personal,high,1,2026-12-24,,missing,,P065-S1,ready,,restricted,True
+P065-T06,P065,CALENDAR,Review commitments,operational,medium,4,2026-12-27,,approved,P065-PR06,P065-S2,ready,,restricted,True
+P065-T07,P065,INCOME,Review income records,financial,medium,8,2026-12-31,P065-T01,approved,P065-PR07,,untrained,,restricted,True
+P065-T08,P065,PAYROLL,Prepare payroll / household support review,operational,high,15,2027-01-07,P065-T01,approved,P065-PR08,P065-S2,ready,P065-O08,restricted,True
+P065-T09,P065,VENDOR,Review supplier / service obligations,operational,high,22,2027-01-14,P065-T05,approved,P065-PR09,P065-S2,untrained,P065-O09,restricted,True
+P065-T10,P065,COMPLIANCE,Prepare compliance / annual admin documents,operational,medium,31,2027-01-23,P065-T06,approved,P065-PR10,P065-S3,ready,,restricted,True
+P065-T11,P065,RENEWAL,Review upcoming renewal,insurance,medium,47,2027-02-08,P065-T03,approved,P065-PR11,,untrained,P065-O11,restricted,True
+P065-T12,P065,HANDOVER,Prepare handover summary,continuity,low,75,2027-03-08,P065-T05,missing,,P065-S2,ready,,restricted,True
+P066-T01,P066,BANK_RECORDS,Locate account summary,financial,high,1,2026-12-24,,missing,,,untrained,,restricted,True
+P066-T02,P066,HOUSE_BILLS,Review household bills,financial,high,7,2026-12-30,P066-T01,approved,P066-PR02,,untrained,P066-O02,restricted,True
+P066-T03,P066,INSURANCE,Review insurance file,insurance,high,5,2026-12-28,,approved,P066-PR03,P066-S3,untrained,,restricted,True
+P066-T04,P066,LOAN,Review loan installment,financial,high,13,2027-01-05,P066-T01,approved,P066-PR04,P066-S1,ready,P066-O04,restricted,True
+P066-T05,P066,CONTACTS,Notify approved contacts,personal,high,3,2026-12-26,,approved,P066-PR05,,untrained,,restricted,True
+P066-T06,P066,CALENDAR,Review commitments,operational,medium,4,2026-12-27,,approved,P066-PR06,,untrained,,restricted,True
+P066-T07,P066,INCOME,Review income records,financial,medium,10,2027-01-02,P066-T01,approved,P066-PR07,,untrained,,restricted,True
+P066-T08,P066,PAYROLL,Prepare payroll / household support review,operational,high,17,2027-01-09,P066-T01,approved,P066-PR08,,untrained,P066-O08,restricted,True
+P066-T09,P066,VENDOR,Review supplier / service obligations,operational,high,22,2027-01-14,P066-T05,approved,P066-PR09,P066-S2,untrained,P066-O09,restricted,True
+P066-T10,P066,COMPLIANCE,Prepare compliance / annual admin documents,operational,medium,30,2027-01-22,P066-T06,approved,P066-PR10,P066-S3,ready,,restricted,True
+P066-T11,P066,RENEWAL,Review upcoming renewal,insurance,medium,47,2027-02-08,P066-T03,stale,P066-PR11,P066-S3,ready,P066-O11,restricted,True
+P066-T12,P066,HANDOVER,Prepare handover summary,continuity,low,76,2027-03-09,P066-T05,approved,P066-PR12,P066-S2,ready,,restricted,True
+P067-T01,P067,BANK_RECORDS,Locate account summary,financial,high,2,2026-12-25,,approved,P067-PR01,,untrained,,restricted,True
+P067-T02,P067,HOUSE_BILLS,Review household bills,financial,high,5,2026-12-28,P067-T01,approved,P067-PR02,P067-S1,ready,P067-O02,restricted,True
+P067-T03,P067,INSURANCE,Review insurance file,insurance,high,2,2026-12-25,,missing,,P067-S3,ready,,restricted,True
+P067-T04,P067,LOAN,Review loan installment,financial,high,13,2027-01-05,P067-T01,approved,P067-PR04,P067-S1,ready,P067-O04,restricted,True
+P067-T05,P067,CONTACTS,Notify approved contacts,personal,high,1,2026-12-24,,approved,P067-PR05,P067-S1,ready,,restricted,True
+P067-T06,P067,CALENDAR,Review commitments,operational,medium,5,2026-12-28,,approved,P067-PR06,,untrained,,restricted,True
+P067-T07,P067,INCOME,Review income records,financial,medium,8,2026-12-31,P067-T01,missing,,P067-S1,ready,,restricted,True
+P067-T08,P067,PAYROLL,Prepare payroll / household support review,operational,high,16,2027-01-08,P067-T01,approved,P067-PR08,P067-S2,untrained,P067-O08,restricted,True
+P067-T09,P067,VENDOR,Review supplier / service obligations,operational,high,23,2027-01-15,P067-T05,approved,P067-PR09,P067-S2,ready,P067-O09,restricted,True
+P067-T10,P067,COMPLIANCE,Prepare compliance / annual admin documents,operational,medium,31,2027-01-23,P067-T06,approved,P067-PR10,P067-S3,untrained,,restricted,True
+P067-T11,P067,RENEWAL,Review upcoming renewal,insurance,medium,47,2027-02-08,P067-T03,stale,P067-PR11,P067-S3,untrained,P067-O11,restricted,True
+P067-T12,P067,HANDOVER,Prepare handover summary,continuity,low,76,2027-03-09,P067-T05,approved,P067-PR12,,untrained,,restricted,True
+P068-T01,P068,BANK_RECORDS,Locate account summary,financial,high,1,2026-12-24,,approved,P068-PR01,P068-S1,ready,,restricted,True
+P068-T02,P068,HOUSE_BILLS,Review household bills,financial,high,5,2026-12-28,P068-T01,approved,P068-PR02,P068-S1,ready,P068-O02,restricted,True
+P068-T03,P068,INSURANCE,Review insurance file,insurance,high,3,2026-12-26,,approved,P068-PR03,,untrained,,restricted,True
+P068-T04,P068,LOAN,Review loan installment,financial,high,14,2027-01-06,P068-T01,stale,P068-PR04,,untrained,P068-O04,restricted,True
+P068-T05,P068,CONTACTS,Notify approved contacts,personal,high,1,2026-12-24,,approved,P068-PR05,P068-S1,ready,,restricted,True
+P068-T06,P068,CALENDAR,Review commitments,operational,medium,4,2026-12-27,,approved,P068-PR06,P068-S2,untrained,,restricted,True
+P068-T07,P068,INCOME,Review income records,financial,medium,9,2027-01-01,P068-T01,approved,P068-PR07,P068-S1,ready,,restricted,True
+P068-T08,P068,PAYROLL,Prepare payroll / household support review,operational,high,17,2027-01-09,P068-T01,approved,P068-PR08,,untrained,P068-O08,restricted,True
+P068-T09,P068,VENDOR,Review supplier / service obligations,operational,high,21,2027-01-13,P068-T05,approved,P068-PR09,P068-S2,ready,P068-O09,restricted,True
+P068-T10,P068,COMPLIANCE,Prepare compliance / annual admin documents,operational,medium,32,2027-01-24,P068-T06,approved,P068-PR10,P068-S3,ready,,restricted,True
+P068-T11,P068,RENEWAL,Review upcoming renewal,insurance,medium,46,2027-02-07,P068-T03,stale,P068-PR11,,untrained,P068-O11,restricted,True
+P068-T12,P068,HANDOVER,Prepare handover summary,continuity,low,77,2027-03-10,P068-T05,approved,P068-PR12,P068-S2,ready,,restricted,True
+P069-T01,P069,BANK_RECORDS,Locate account summary,financial,high,1,2026-12-24,,missing,,P069-S1,ready,,restricted,True
+P069-T02,P069,HOUSE_BILLS,Review household bills,financial,high,5,2026-12-28,P069-T01,missing,,P069-S1,ready,P069-O02,restricted,True
+P069-T03,P069,INSURANCE,Review insurance file,insurance,high,3,2026-12-26,,stale,P069-PR03,P069-S3,untrained,,restricted,True
+P069-T04,P069,LOAN,Review loan installment,financial,high,13,2027-01-05,P069-T01,stale,P069-PR04,,untrained,P069-O04,restricted,True
+P069-T05,P069,CONTACTS,Notify approved contacts,personal,high,1,2026-12-24,,missing,,,untrained,,restricted,True
+P069-T06,P069,CALENDAR,Review commitments,operational,medium,6,2026-12-29,,approved,P069-PR06,P069-S2,ready,,restricted,True
+P069-T07,P069,INCOME,Review income records,financial,medium,9,2027-01-01,P069-T01,approved,P069-PR07,P069-S1,untrained,,restricted,True
+P069-T08,P069,PAYROLL,Prepare payroll / household support review,operational,high,17,2027-01-09,P069-T01,missing,,P069-S2,untrained,P069-O08,restricted,True
+P069-T09,P069,VENDOR,Review supplier / service obligations,operational,high,21,2027-01-13,P069-T05,approved,P069-PR09,P069-S2,ready,P069-O09,restricted,True
+P069-T10,P069,COMPLIANCE,Prepare compliance / annual admin documents,operational,medium,32,2027-01-24,P069-T06,approved,P069-PR10,,untrained,,restricted,True
+P069-T11,P069,RENEWAL,Review upcoming renewal,insurance,medium,47,2027-02-08,P069-T03,missing,,P069-S3,ready,P069-O11,restricted,True
+P069-T12,P069,HANDOVER,Prepare handover summary,continuity,low,76,2027-03-09,P069-T05,stale,P069-PR12,,untrained,,restricted,True
+P070-T01,P070,BANK_RECORDS,Locate account summary,financial,high,2,2026-12-25,,missing,,P070-S1,ready,,restricted,True
+P070-T02,P070,HOUSE_BILLS,Review household bills,financial,high,6,2026-12-29,P070-T01,approved,P070-PR02,P070-S1,ready,P070-O02,restricted,True
+P070-T03,P070,INSURANCE,Review insurance file,insurance,high,5,2026-12-28,,approved,P070-PR03,P070-S3,untrained,,restricted,True
+P070-T04,P070,LOAN,Review loan installment,financial,high,13,2027-01-05,P070-T01,missing,,P070-S1,ready,P070-O04,restricted,True
+P070-T05,P070,CONTACTS,Notify approved contacts,personal,high,4,2026-12-27,,approved,P070-PR05,,untrained,,restricted,True
+P070-T06,P070,CALENDAR,Review commitments,operational,medium,6,2026-12-29,,approved,P070-PR06,P070-S2,ready,,restricted,True
+P070-T07,P070,INCOME,Review income records,financial,medium,10,2027-01-02,P070-T01,approved,P070-PR07,P070-S1,untrained,,restricted,True
+P070-T08,P070,PAYROLL,Prepare payroll / household support review,operational,high,15,2027-01-07,P070-T01,approved,P070-PR08,,untrained,P070-O08,restricted,True
+P070-T09,P070,VENDOR,Review supplier / service obligations,operational,high,23,2027-01-15,P070-T05,approved,P070-PR09,,untrained,P070-O09,restricted,True
+P070-T10,P070,COMPLIANCE,Prepare compliance / annual admin documents,operational,medium,31,2027-01-23,P070-T06,approved,P070-PR10,,untrained,,restricted,True
+P070-T11,P070,RENEWAL,Review upcoming renewal,insurance,medium,47,2027-02-08,P070-T03,approved,P070-PR11,P070-S3,ready,P070-O11,restricted,True
+P070-T12,P070,HANDOVER,Prepare handover summary,continuity,low,75,2027-03-08,P070-T05,stale,P070-PR12,P070-S2,ready,,restricted,True
+P071-T01,P071,BANK_RECORDS,Locate account summary,financial,high,2,2026-12-25,,approved,P071-PR01,,untrained,,restricted,True
+P071-T02,P071,HOUSE_BILLS,Review household bills,financial,high,7,2026-12-30,P071-T01,missing,,P071-S1,ready,P071-O02,restricted,True
+P071-T03,P071,INSURANCE,Review insurance file,insurance,high,5,2026-12-28,,approved,P071-PR03,P071-S3,untrained,,restricted,True
+P071-T04,P071,LOAN,Review loan installment,financial,high,12,2027-01-04,P071-T01,missing,,,untrained,P071-O04,restricted,True
+P071-T05,P071,CONTACTS,Notify approved contacts,personal,high,3,2026-12-26,,approved,P071-PR05,P071-S1,ready,,restricted,True
+P071-T06,P071,CALENDAR,Review commitments,operational,medium,5,2026-12-28,,approved,P071-PR06,,untrained,,restricted,True
+P071-T07,P071,INCOME,Review income records,financial,medium,10,2027-01-02,P071-T01,approved,P071-PR07,P071-S1,ready,,restricted,True
+P071-T08,P071,PAYROLL,Prepare payroll / household support review,operational,high,17,2027-01-09,P071-T01,approved,P071-PR08,,untrained,P071-O08,restricted,True
+P071-T09,P071,VENDOR,Review supplier / service obligations,operational,high,23,2027-01-15,P071-T05,approved,P071-PR09,P071-S2,ready,P071-O09,restricted,True
+P071-T10,P071,COMPLIANCE,Prepare compliance / annual admin documents,operational,medium,31,2027-01-23,P071-T06,approved,P071-PR10,P071-S3,ready,,restricted,True
+P071-T11,P071,RENEWAL,Review upcoming renewal,insurance,medium,47,2027-02-08,P071-T03,approved,P071-PR11,,untrained,P071-O11,restricted,True
+P071-T12,P071,HANDOVER,Prepare handover summary,continuity,low,77,2027-03-10,P071-T05,approved,P071-PR12,,untrained,,restricted,True
+P072-T01,P072,BANK_RECORDS,Locate account summary,financial,high,1,2026-12-24,,approved,P072-PR01,,untrained,,restricted,True
+P072-T02,P072,HOUSE_BILLS,Review household bills,financial,high,6,2026-12-29,P072-T01,approved,P072-PR02,P072-S1,ready,P072-O02,restricted,True
+P072-T03,P072,INSURANCE,Review insurance file,insurance,high,5,2026-12-28,,approved,P072-PR03,,untrained,,restricted,True
+P072-T04,P072,LOAN,Review loan installment,financial,high,14,2027-01-06,P072-T01,approved,P072-PR04,P072-S1,ready,P072-O04,restricted,True
+P072-T05,P072,CONTACTS,Notify approved contacts,personal,high,2,2026-12-25,,approved,P072-PR05,P072-S1,untrained,,restricted,True
+P072-T06,P072,CALENDAR,Review commitments,operational,medium,4,2026-12-27,,approved,P072-PR06,,untrained,,restricted,True
+P072-T07,P072,INCOME,Review income records,financial,medium,10,2027-01-02,P072-T01,stale,P072-PR07,P072-S1,ready,,restricted,True
+P072-T08,P072,PAYROLL,Prepare payroll / household support review,operational,high,17,2027-01-09,P072-T01,approved,P072-PR08,,untrained,P072-O08,restricted,True
+P072-T09,P072,VENDOR,Review supplier / service obligations,operational,high,22,2027-01-14,P072-T05,approved,P072-PR09,P072-S2,ready,P072-O09,restricted,True
+P072-T10,P072,COMPLIANCE,Prepare compliance / annual admin documents,operational,medium,31,2027-01-23,P072-T06,approved,P072-PR10,,untrained,,restricted,True
+P072-T11,P072,RENEWAL,Review upcoming renewal,insurance,medium,47,2027-02-08,P072-T03,approved,P072-PR11,P072-S3,ready,P072-O11,restricted,True
+P072-T12,P072,HANDOVER,Prepare handover summary,continuity,low,76,2027-03-09,P072-T05,stale,P072-PR12,P072-S2,ready,,restricted,True
+P073-T01,P073,BANK_RECORDS,Locate account summary,financial,high,3,2026-12-26,,approved,P073-PR01,P073-S1,ready,,restricted,True
+P073-T02,P073,HOUSE_BILLS,Review household bills,financial,high,7,2026-12-30,P073-T01,approved,P073-PR02,P073-S1,untrained,P073-O02,restricted,True
+P073-T03,P073,INSURANCE,Review insurance file,insurance,high,2,2026-12-25,,approved,P073-PR03,,untrained,,restricted,True
+P073-T04,P073,LOAN,Review loan installment,financial,high,13,2027-01-05,P073-T01,approved,P073-PR04,P073-S1,ready,P073-O04,restricted,True
+P073-T05,P073,CONTACTS,Notify approved contacts,personal,high,3,2026-12-26,,missing,,P073-S1,ready,,restricted,True
+P073-T06,P073,CALENDAR,Review commitments,operational,medium,3,2026-12-26,,approved,P073-PR06,P073-S2,ready,,restricted,True
+P073-T07,P073,INCOME,Review income records,financial,medium,10,2027-01-02,P073-T01,approved,P073-PR07,P073-S1,ready,,restricted,True
+P073-T08,P073,PAYROLL,Prepare payroll / household support review,operational,high,17,2027-01-09,P073-T01,approved,P073-PR08,P073-S2,ready,P073-O08,restricted,True
+P073-T09,P073,VENDOR,Review supplier / service obligations,operational,high,21,2027-01-13,P073-T05,approved,P073-PR09,P073-S2,ready,P073-O09,restricted,True
+P073-T10,P073,COMPLIANCE,Prepare compliance / annual admin documents,operational,medium,31,2027-01-23,P073-T06,approved,P073-PR10,P073-S3,ready,,restricted,True
+P073-T11,P073,RENEWAL,Review upcoming renewal,insurance,medium,47,2027-02-08,P073-T03,approved,P073-PR11,P073-S3,ready,P073-O11,restricted,True
+P073-T12,P073,HANDOVER,Prepare handover summary,continuity,low,76,2027-03-09,P073-T05,approved,P073-PR12,P073-S2,ready,,restricted,True
+P074-T01,P074,BANK_RECORDS,Locate account summary,financial,high,1,2026-12-24,,approved,P074-PR01,P074-S1,ready,,restricted,True
+P074-T02,P074,HOUSE_BILLS,Review household bills,financial,high,7,2026-12-30,P074-T01,missing,,P074-S1,ready,P074-O02,restricted,True
+P074-T03,P074,INSURANCE,Review insurance file,insurance,high,3,2026-12-26,,approved,P074-PR03,,untrained,,restricted,True
+P074-T04,P074,LOAN,Review loan installment,financial,high,12,2027-01-04,P074-T01,missing,,,untrained,P074-O04,restricted,True
+P074-T05,P074,CONTACTS,Notify approved contacts,personal,high,2,2026-12-25,,approved,P074-PR05,P074-S1,ready,,restricted,True
+P074-T06,P074,CALENDAR,Review commitments,operational,medium,3,2026-12-26,,approved,P074-PR06,,untrained,,restricted,True
+P074-T07,P074,INCOME,Review income records,financial,medium,10,2027-01-02,P074-T01,missing,,,untrained,,restricted,True
+P074-T08,P074,PAYROLL,Prepare payroll / household support review,operational,high,16,2027-01-08,P074-T01,missing,,P074-S2,ready,P074-O08,restricted,True
+P074-T09,P074,VENDOR,Review supplier / service obligations,operational,high,23,2027-01-15,P074-T05,approved,P074-PR09,P074-S2,ready,P074-O09,restricted,True
+P074-T10,P074,COMPLIANCE,Prepare compliance / annual admin documents,operational,medium,30,2027-01-22,P074-T06,approved,P074-PR10,P074-S3,ready,,restricted,True
+P074-T11,P074,RENEWAL,Review upcoming renewal,insurance,medium,45,2027-02-06,P074-T03,approved,P074-PR11,P074-S3,ready,P074-O11,restricted,True
+P074-T12,P074,HANDOVER,Prepare handover summary,continuity,low,77,2027-03-10,P074-T05,stale,P074-PR12,,untrained,,restricted,True
+P075-T01,P075,BANK_RECORDS,Locate account summary,financial,high,1,2026-12-24,,stale,P075-PR01,,untrained,,restricted,True
+P075-T02,P075,HOUSE_BILLS,Review household bills,financial,high,5,2026-12-28,P075-T01,approved,P075-PR02,P075-S1,ready,P075-O02,restricted,True
+P075-T03,P075,INSURANCE,Review insurance file,insurance,high,2,2026-12-25,,missing,,P075-S3,ready,,restricted,True
+P075-T04,P075,LOAN,Review loan installment,financial,high,12,2027-01-04,P075-T01,approved,P075-PR04,P075-S1,ready,P075-O04,restricted,True
+P075-T05,P075,CONTACTS,Notify approved contacts,personal,high,3,2026-12-26,,approved,P075-PR05,P075-S1,ready,,restricted,True
+P075-T06,P075,CALENDAR,Review commitments,operational,medium,6,2026-12-29,,missing,,P075-S2,ready,,restricted,True
+P075-T07,P075,INCOME,Review income records,financial,medium,8,2026-12-31,P075-T01,approved,P075-PR07,,untrained,,restricted,True
+P075-T08,P075,PAYROLL,Prepare payroll / household support review,operational,high,16,2027-01-08,P075-T01,stale,P075-PR08,P075-S2,untrained,P075-O08,restricted,True
+P075-T09,P075,VENDOR,Review supplier / service obligations,operational,high,23,2027-01-15,P075-T05,missing,,P075-S2,ready,P075-O09,restricted,True
+P075-T10,P075,COMPLIANCE,Prepare compliance / annual admin documents,operational,medium,31,2027-01-23,P075-T06,missing,,,untrained,,restricted,True
+P075-T11,P075,RENEWAL,Review upcoming renewal,insurance,medium,45,2027-02-06,P075-T03,missing,,P075-S3,untrained,P075-O11,restricted,True
+P075-T12,P075,HANDOVER,Prepare handover summary,continuity,low,77,2027-03-10,P075-T05,approved,P075-PR12,P075-S2,ready,,restricted,True
+P076-T01,P076,BANK_RECORDS,Locate account summary,financial,high,3,2026-12-26,,stale,P076-PR01,P076-S1,ready,,restricted,True
+P076-T02,P076,HOUSE_BILLS,Review household bills,financial,high,6,2026-12-29,P076-T01,approved,P076-PR02,P076-S1,ready,P076-O02,restricted,True
+P076-T03,P076,INSURANCE,Review insurance file,insurance,high,2,2026-12-25,,stale,P076-PR03,P076-S3,untrained,,restricted,True
+P076-T04,P076,LOAN,Review loan installment,financial,high,14,2027-01-06,P076-T01,approved,P076-PR04,P076-S1,untrained,P076-O04,restricted,True
+P076-T05,P076,CONTACTS,Notify approved contacts,personal,high,4,2026-12-27,,approved,P076-PR05,P076-S1,ready,,restricted,True
+P076-T06,P076,CALENDAR,Review commitments,operational,medium,4,2026-12-27,,missing,,P076-S2,untrained,,restricted,True
+P076-T07,P076,INCOME,Review income records,financial,medium,9,2027-01-01,P076-T01,approved,P076-PR07,P076-S1,ready,,restricted,True
+P076-T08,P076,PAYROLL,Prepare payroll / household support review,operational,high,16,2027-01-08,P076-T01,approved,P076-PR08,,untrained,P076-O08,restricted,True
+P076-T09,P076,VENDOR,Review supplier / service obligations,operational,high,21,2027-01-13,P076-T05,approved,P076-PR09,P076-S2,untrained,P076-O09,restricted,True
+P076-T10,P076,COMPLIANCE,Prepare compliance / annual admin documents,operational,medium,31,2027-01-23,P076-T06,missing,,P076-S3,ready,,restricted,True
+P076-T11,P076,RENEWAL,Review upcoming renewal,insurance,medium,47,2027-02-08,P076-T03,missing,,,untrained,P076-O11,restricted,True
+P076-T12,P076,HANDOVER,Prepare handover summary,continuity,low,76,2027-03-09,P076-T05,stale,P076-PR12,P076-S2,ready,,restricted,True
+P077-T01,P077,BANK_RECORDS,Locate account summary,financial,high,1,2026-12-24,,approved,P077-PR01,P077-S1,ready,,restricted,True
+P077-T02,P077,HOUSE_BILLS,Review household bills,financial,high,6,2026-12-29,P077-T01,approved,P077-PR02,P077-S1,untrained,P077-O02,restricted,True
+P077-T03,P077,INSURANCE,Review insurance file,insurance,high,5,2026-12-28,,approved,P077-PR03,P077-S3,ready,,restricted,True
+P077-T04,P077,LOAN,Review loan installment,financial,high,14,2027-01-06,P077-T01,approved,P077-PR04,P077-S1,ready,P077-O04,restricted,True
+P077-T05,P077,CONTACTS,Notify approved contacts,personal,high,3,2026-12-26,,approved,P077-PR05,P077-S1,untrained,,restricted,True
+P077-T06,P077,CALENDAR,Review commitments,operational,medium,4,2026-12-27,,stale,P077-PR06,P077-S2,untrained,,restricted,True
+P077-T07,P077,INCOME,Review income records,financial,medium,9,2027-01-01,P077-T01,approved,P077-PR07,P077-S1,ready,,restricted,True
+P077-T08,P077,PAYROLL,Prepare payroll / household support review,operational,high,15,2027-01-07,P077-T01,approved,P077-PR08,P077-S2,ready,P077-O08,restricted,True
+P077-T09,P077,VENDOR,Review supplier / service obligations,operational,high,23,2027-01-15,P077-T05,approved,P077-PR09,P077-S2,ready,P077-O09,restricted,True
+P077-T10,P077,COMPLIANCE,Prepare compliance / annual admin documents,operational,medium,31,2027-01-23,P077-T06,missing,,P077-S3,untrained,,restricted,True
+P077-T11,P077,RENEWAL,Review upcoming renewal,insurance,medium,45,2027-02-06,P077-T03,stale,P077-PR11,P077-S3,ready,P077-O11,restricted,True
+P077-T12,P077,HANDOVER,Prepare handover summary,continuity,low,77,2027-03-10,P077-T05,approved,P077-PR12,P077-S2,ready,,restricted,True
+P078-T01,P078,BANK_RECORDS,Locate account summary,financial,high,2,2026-12-25,,missing,,P078-S1,ready,,restricted,True
+P078-T02,P078,HOUSE_BILLS,Review household bills,financial,high,7,2026-12-30,P078-T01,approved,P078-PR02,P078-S1,ready,P078-O02,restricted,True
+P078-T03,P078,INSURANCE,Review insurance file,insurance,high,3,2026-12-26,,missing,,P078-S3,ready,,restricted,True
+P078-T04,P078,LOAN,Review loan installment,financial,high,12,2027-01-04,P078-T01,missing,,P078-S1,ready,P078-O04,restricted,True
+P078-T05,P078,CONTACTS,Notify approved contacts,personal,high,3,2026-12-26,,approved,P078-PR05,,untrained,,restricted,True
+P078-T06,P078,CALENDAR,Review commitments,operational,medium,6,2026-12-29,,approved,P078-PR06,P078-S2,ready,,restricted,True
+P078-T07,P078,INCOME,Review income records,financial,medium,9,2027-01-01,P078-T01,missing,,P078-S1,ready,,restricted,True
+P078-T08,P078,PAYROLL,Prepare payroll / household support review,operational,high,16,2027-01-08,P078-T01,approved,P078-PR08,P078-S2,ready,P078-O08,restricted,True
+P078-T09,P078,VENDOR,Review supplier / service obligations,operational,high,22,2027-01-14,P078-T05,approved,P078-PR09,,untrained,P078-O09,restricted,True
+P078-T10,P078,COMPLIANCE,Prepare compliance / annual admin documents,operational,medium,31,2027-01-23,P078-T06,approved,P078-PR10,P078-S3,ready,,restricted,True
+P078-T11,P078,RENEWAL,Review upcoming renewal,insurance,medium,46,2027-02-07,P078-T03,missing,,P078-S3,ready,P078-O11,restricted,True
+P078-T12,P078,HANDOVER,Prepare handover summary,continuity,low,77,2027-03-10,P078-T05,missing,,,untrained,,restricted,True
+P079-T01,P079,BANK_RECORDS,Locate account summary,financial,high,1,2026-12-24,,approved,P079-PR01,P079-S1,ready,,restricted,True
+P079-T02,P079,HOUSE_BILLS,Review household bills,financial,high,5,2026-12-28,P079-T01,approved,P079-PR02,,untrained,P079-O02,restricted,True
+P079-T03,P079,INSURANCE,Review insurance file,insurance,high,2,2026-12-25,,approved,P079-PR03,P079-S3,ready,,restricted,True
+P079-T04,P079,LOAN,Review loan installment,financial,high,13,2027-01-05,P079-T01,approved,P079-PR04,P079-S1,untrained,P079-O04,restricted,True
+P079-T05,P079,CONTACTS,Notify approved contacts,personal,high,4,2026-12-27,,approved,P079-PR05,P079-S1,ready,,restricted,True
+P079-T06,P079,CALENDAR,Review commitments,operational,medium,6,2026-12-29,,missing,,P079-S2,ready,,restricted,True
+P079-T07,P079,INCOME,Review income records,financial,medium,10,2027-01-02,P079-T01,approved,P079-PR07,P079-S1,ready,,restricted,True
+P079-T08,P079,PAYROLL,Prepare payroll / household support review,operational,high,16,2027-01-08,P079-T01,missing,,P079-S2,ready,P079-O08,restricted,True
+P079-T09,P079,VENDOR,Review supplier / service obligations,operational,high,21,2027-01-13,P079-T05,approved,P079-PR09,,untrained,P079-O09,restricted,True
+P079-T10,P079,COMPLIANCE,Prepare compliance / annual admin documents,operational,medium,32,2027-01-24,P079-T06,approved,P079-PR10,P079-S3,ready,,restricted,True
+P079-T11,P079,RENEWAL,Review upcoming renewal,insurance,medium,45,2027-02-06,P079-T03,missing,,,untrained,P079-O11,restricted,True
+P079-T12,P079,HANDOVER,Prepare handover summary,continuity,low,76,2027-03-09,P079-T05,approved,P079-PR12,P079-S2,untrained,,restricted,True
+P080-T01,P080,BANK_RECORDS,Locate account summary,financial,high,2,2026-12-25,,approved,P080-PR01,P080-S1,untrained,,restricted,True
+P080-T02,P080,HOUSE_BILLS,Review household bills,financial,high,7,2026-12-30,P080-T01,approved,P080-PR02,P080-S1,ready,P080-O02,restricted,True
+P080-T03,P080,INSURANCE,Review insurance file,insurance,high,5,2026-12-28,,missing,,P080-S3,ready,,restricted,True
+P080-T04,P080,LOAN,Review loan installment,financial,high,12,2027-01-04,P080-T01,approved,P080-PR04,,untrained,P080-O04,restricted,True
+P080-T05,P080,CONTACTS,Notify approved contacts,personal,high,2,2026-12-25,,stale,P080-PR05,,untrained,,restricted,True
+P080-T06,P080,CALENDAR,Review commitments,operational,medium,4,2026-12-27,,stale,P080-PR06,P080-S2,ready,,restricted,True
+P080-T07,P080,INCOME,Review income records,financial,medium,8,2026-12-31,P080-T01,approved,P080-PR07,P080-S1,ready,,restricted,True
+P080-T08,P080,PAYROLL,Prepare payroll / household support review,operational,high,16,2027-01-08,P080-T01,approved,P080-PR08,P080-S2,ready,P080-O08,restricted,True
+P080-T09,P080,VENDOR,Review supplier / service obligations,operational,high,23,2027-01-15,P080-T05,stale,P080-PR09,P080-S2,untrained,P080-O09,restricted,True
+P080-T10,P080,COMPLIANCE,Prepare compliance / annual admin documents,operational,medium,32,2027-01-24,P080-T06,missing,,P080-S3,ready,,restricted,True
+P080-T11,P080,RENEWAL,Review upcoming renewal,insurance,medium,45,2027-02-06,P080-T03,approved,P080-PR11,,untrained,P080-O11,restricted,True
+P080-T12,P080,HANDOVER,Prepare handover summary,continuity,low,77,2027-03-10,P080-T05,approved,P080-PR12,P080-S2,ready,,restricted,True
+P081-T01,P081,BANK_RECORDS,Locate account summary,financial,high,1,2026-12-24,,approved,P081-PR01,P081-S1,ready,,restricted,True
+P081-T02,P081,HOUSE_BILLS,Review household bills,financial,high,7,2026-12-30,P081-T01,approved,P081-PR02,P081-S1,ready,P081-O02,restricted,True
+P081-T03,P081,INSURANCE,Review insurance file,insurance,high,3,2026-12-26,,approved,P081-PR03,P081-S3,ready,,restricted,True
+P081-T04,P081,LOAN,Review loan installment,financial,high,13,2027-01-05,P081-T01,approved,P081-PR04,P081-S1,ready,P081-O04,restricted,True
+P081-T05,P081,CONTACTS,Notify approved contacts,personal,high,3,2026-12-26,,approved,P081-PR05,P081-S1,ready,,restricted,True
+P081-T06,P081,CALENDAR,Review commitments,operational,medium,4,2026-12-27,,missing,,P081-S2,ready,,restricted,True
+P081-T07,P081,INCOME,Review income records,financial,medium,10,2027-01-02,P081-T01,approved,P081-PR07,,untrained,,restricted,True
+P081-T08,P081,PAYROLL,Prepare payroll / household support review,operational,high,15,2027-01-07,P081-T01,missing,,,untrained,P081-O08,restricted,True
+P081-T09,P081,VENDOR,Review supplier / service obligations,operational,high,22,2027-01-14,P081-T05,approved,P081-PR09,P081-S2,ready,P081-O09,restricted,True
+P081-T10,P081,COMPLIANCE,Prepare compliance / annual admin documents,operational,medium,32,2027-01-24,P081-T06,approved,P081-PR10,P081-S3,ready,,restricted,True
+P081-T11,P081,RENEWAL,Review upcoming renewal,insurance,medium,46,2027-02-07,P081-T03,approved,P081-PR11,P081-S3,ready,P081-O11,restricted,True
+P081-T12,P081,HANDOVER,Prepare handover summary,continuity,low,76,2027-03-09,P081-T05,stale,P081-PR12,,untrained,,restricted,True
+P082-T01,P082,BANK_RECORDS,Locate account summary,financial,high,1,2026-12-24,,missing,,P082-S1,ready,,restricted,True
+P082-T02,P082,HOUSE_BILLS,Review household bills,financial,high,5,2026-12-28,P082-T01,stale,P082-PR02,,untrained,P082-O02,restricted,True
+P082-T03,P082,INSURANCE,Review insurance file,insurance,high,4,2026-12-27,,approved,P082-PR03,P082-S3,untrained,,restricted,True
+P082-T04,P082,LOAN,Review loan installment,financial,high,14,2027-01-06,P082-T01,approved,P082-PR04,P082-S1,ready,P082-O04,restricted,True
+P082-T05,P082,CONTACTS,Notify approved contacts,personal,high,4,2026-12-27,,missing,,P082-S1,ready,,restricted,True
+P082-T06,P082,CALENDAR,Review commitments,operational,medium,6,2026-12-29,,approved,P082-PR06,P082-S2,untrained,,restricted,True
+P082-T07,P082,INCOME,Review income records,financial,medium,9,2027-01-01,P082-T01,approved,P082-PR07,P082-S1,ready,,restricted,True
+P082-T08,P082,PAYROLL,Prepare payroll / household support review,operational,high,16,2027-01-08,P082-T01,missing,,P082-S2,ready,P082-O08,restricted,True
+P082-T09,P082,VENDOR,Review supplier / service obligations,operational,high,22,2027-01-14,P082-T05,missing,,P082-S2,ready,P082-O09,restricted,True
+P082-T10,P082,COMPLIANCE,Prepare compliance / annual admin documents,operational,medium,31,2027-01-23,P082-T06,stale,P082-PR10,P082-S3,ready,,restricted,True
+P082-T11,P082,RENEWAL,Review upcoming renewal,insurance,medium,46,2027-02-07,P082-T03,approved,P082-PR11,,untrained,P082-O11,restricted,True
+P082-T12,P082,HANDOVER,Prepare handover summary,continuity,low,77,2027-03-10,P082-T05,approved,P082-PR12,P082-S2,untrained,,restricted,True
+P083-T01,P083,BANK_RECORDS,Locate account summary,financial,high,1,2026-12-24,,stale,P083-PR01,,untrained,,restricted,True
+P083-T02,P083,HOUSE_BILLS,Review household bills,financial,high,6,2026-12-29,P083-T01,approved,P083-PR02,,untrained,P083-O02,restricted,True
+P083-T03,P083,INSURANCE,Review insurance file,insurance,high,3,2026-12-26,,approved,P083-PR03,P083-S3,ready,,restricted,True
+P083-T04,P083,LOAN,Review loan installment,financial,high,14,2027-01-06,P083-T01,stale,P083-PR04,,untrained,P083-O04,restricted,True
+P083-T05,P083,CONTACTS,Notify approved contacts,personal,high,3,2026-12-26,,missing,,,untrained,,restricted,True
+P083-T06,P083,CALENDAR,Review commitments,operational,medium,5,2026-12-28,,approved,P083-PR06,P083-S2,ready,,restricted,True
+P083-T07,P083,INCOME,Review income records,financial,medium,10,2027-01-02,P083-T01,approved,P083-PR07,P083-S1,ready,,restricted,True
+P083-T08,P083,PAYROLL,Prepare payroll / household support review,operational,high,15,2027-01-07,P083-T01,approved,P083-PR08,,untrained,P083-O08,restricted,True
+P083-T09,P083,VENDOR,Review supplier / service obligations,operational,high,21,2027-01-13,P083-T05,approved,P083-PR09,P083-S2,ready,P083-O09,restricted,True
+P083-T10,P083,COMPLIANCE,Prepare compliance / annual admin documents,operational,medium,31,2027-01-23,P083-T06,approved,P083-PR10,,untrained,,restricted,True
+P083-T11,P083,RENEWAL,Review upcoming renewal,insurance,medium,46,2027-02-07,P083-T03,approved,P083-PR11,P083-S3,ready,P083-O11,restricted,True
+P083-T12,P083,HANDOVER,Prepare handover summary,continuity,low,77,2027-03-10,P083-T05,approved,P083-PR12,P083-S2,ready,,restricted,True
+P084-T01,P084,BANK_RECORDS,Locate account summary,financial,high,3,2026-12-26,,approved,P084-PR01,P084-S1,ready,,restricted,True
+P084-T02,P084,HOUSE_BILLS,Review household bills,financial,high,5,2026-12-28,P084-T01,approved,P084-PR02,,untrained,P084-O02,restricted,True
+P084-T03,P084,INSURANCE,Review insurance file,insurance,high,5,2026-12-28,,approved,P084-PR03,,untrained,,restricted,True
+P084-T04,P084,LOAN,Review loan installment,financial,high,14,2027-01-06,P084-T01,approved,P084-PR04,,untrained,P084-O04,restricted,True
+P084-T05,P084,CONTACTS,Notify approved contacts,personal,high,3,2026-12-26,,approved,P084-PR05,,untrained,,restricted,True
+P084-T06,P084,CALENDAR,Review commitments,operational,medium,3,2026-12-26,,approved,P084-PR06,P084-S2,ready,,restricted,True
+P084-T07,P084,INCOME,Review income records,financial,medium,9,2027-01-01,P084-T01,approved,P084-PR07,P084-S1,ready,,restricted,True
+P084-T08,P084,PAYROLL,Prepare payroll / household support review,operational,high,15,2027-01-07,P084-T01,stale,P084-PR08,P084-S2,ready,P084-O08,restricted,True
+P084-T09,P084,VENDOR,Review supplier / service obligations,operational,high,21,2027-01-13,P084-T05,approved,P084-PR09,P084-S2,ready,P084-O09,restricted,True
+P084-T10,P084,COMPLIANCE,Prepare compliance / annual admin documents,operational,medium,32,2027-01-24,P084-T06,missing,,P084-S3,ready,,restricted,True
+P084-T11,P084,RENEWAL,Review upcoming renewal,insurance,medium,47,2027-02-08,P084-T03,approved,P084-PR11,,untrained,P084-O11,restricted,True
+P084-T12,P084,HANDOVER,Prepare handover summary,continuity,low,76,2027-03-09,P084-T05,stale,P084-PR12,P084-S2,ready,,restricted,True
+P085-T01,P085,BANK_RECORDS,Locate account summary,financial,high,1,2026-12-24,,approved,P085-PR01,P085-S1,ready,,restricted,True
+P085-T02,P085,HOUSE_BILLS,Review household bills,financial,high,6,2026-12-29,P085-T01,approved,P085-PR02,P085-S1,untrained,P085-O02,restricted,True
+P085-T03,P085,INSURANCE,Review insurance file,insurance,high,2,2026-12-25,,approved,P085-PR03,P085-S3,ready,,restricted,True
+P085-T04,P085,LOAN,Review loan installment,financial,high,13,2027-01-05,P085-T01,approved,P085-PR04,P085-S1,ready,P085-O04,restricted,True
+P085-T05,P085,CONTACTS,Notify approved contacts,personal,high,1,2026-12-24,,missing,,,untrained,,restricted,True
+P085-T06,P085,CALENDAR,Review commitments,operational,medium,4,2026-12-27,,approved,P085-PR06,,untrained,,restricted,True
+P085-T07,P085,INCOME,Review income records,financial,medium,8,2026-12-31,P085-T01,missing,,P085-S1,untrained,,restricted,True
+P085-T08,P085,PAYROLL,Prepare payroll / household support review,operational,high,16,2027-01-08,P085-T01,missing,,P085-S2,untrained,P085-O08,restricted,True
+P085-T09,P085,VENDOR,Review supplier / service obligations,operational,high,21,2027-01-13,P085-T05,missing,,P085-S2,ready,P085-O09,restricted,True
+P085-T10,P085,COMPLIANCE,Prepare compliance / annual admin documents,operational,medium,32,2027-01-24,P085-T06,approved,P085-PR10,P085-S3,ready,,restricted,True
+P085-T11,P085,RENEWAL,Review upcoming renewal,insurance,medium,46,2027-02-07,P085-T03,missing,,P085-S3,ready,P085-O11,restricted,True
+P085-T12,P085,HANDOVER,Prepare handover summary,continuity,low,75,2027-03-08,P085-T05,missing,,P085-S2,ready,,restricted,True
+P086-T01,P086,BANK_RECORDS,Locate account summary,financial,high,2,2026-12-25,,approved,P086-PR01,P086-S1,untrained,,restricted,True
+P086-T02,P086,HOUSE_BILLS,Review household bills,financial,high,7,2026-12-30,P086-T01,approved,P086-PR02,P086-S1,ready,P086-O02,restricted,True
+P086-T03,P086,INSURANCE,Review insurance file,insurance,high,4,2026-12-27,,approved,P086-PR03,P086-S3,ready,,restricted,True
+P086-T04,P086,LOAN,Review loan installment,financial,high,13,2027-01-05,P086-T01,approved,P086-PR04,P086-S1,ready,P086-O04,restricted,True
+P086-T05,P086,CONTACTS,Notify approved contacts,personal,high,1,2026-12-24,,approved,P086-PR05,P086-S1,ready,,restricted,True
+P086-T06,P086,CALENDAR,Review commitments,operational,medium,5,2026-12-28,,approved,P086-PR06,P086-S2,ready,,restricted,True
+P086-T07,P086,INCOME,Review income records,financial,medium,8,2026-12-31,P086-T01,approved,P086-PR07,P086-S1,ready,,restricted,True
+P086-T08,P086,PAYROLL,Prepare payroll / household support review,operational,high,17,2027-01-09,P086-T01,missing,,,untrained,P086-O08,restricted,True
+P086-T09,P086,VENDOR,Review supplier / service obligations,operational,high,22,2027-01-14,P086-T05,approved,P086-PR09,P086-S2,untrained,P086-O09,restricted,True
+P086-T10,P086,COMPLIANCE,Prepare compliance / annual admin documents,operational,medium,31,2027-01-23,P086-T06,approved,P086-PR10,P086-S3,ready,,restricted,True
+P086-T11,P086,RENEWAL,Review upcoming renewal,insurance,medium,46,2027-02-07,P086-T03,approved,P086-PR11,P086-S3,ready,P086-O11,restricted,True
+P086-T12,P086,HANDOVER,Prepare handover summary,continuity,low,76,2027-03-09,P086-T05,approved,P086-PR12,P086-S2,untrained,,restricted,True
+P087-T01,P087,BANK_RECORDS,Locate account summary,financial,high,1,2026-12-24,,missing,,P087-S1,ready,,restricted,True
+P087-T02,P087,HOUSE_BILLS,Review household bills,financial,high,5,2026-12-28,P087-T01,missing,,P087-S1,ready,P087-O02,restricted,True
+P087-T03,P087,INSURANCE,Review insurance file,insurance,high,4,2026-12-27,,stale,P087-PR03,P087-S3,ready,,restricted,True
+P087-T04,P087,LOAN,Review loan installment,financial,high,13,2027-01-05,P087-T01,approved,P087-PR04,P087-S1,untrained,P087-O04,restricted,True
+P087-T05,P087,CONTACTS,Notify approved contacts,personal,high,4,2026-12-27,,stale,P087-PR05,P087-S1,ready,,restricted,True
+P087-T06,P087,CALENDAR,Review commitments,operational,medium,6,2026-12-29,,stale,P087-PR06,P087-S2,untrained,,restricted,True
+P087-T07,P087,INCOME,Review income records,financial,medium,10,2027-01-02,P087-T01,approved,P087-PR07,P087-S1,ready,,restricted,True
+P087-T08,P087,PAYROLL,Prepare payroll / household support review,operational,high,16,2027-01-08,P087-T01,missing,,,untrained,P087-O08,restricted,True
+P087-T09,P087,VENDOR,Review supplier / service obligations,operational,high,21,2027-01-13,P087-T05,approved,P087-PR09,,untrained,P087-O09,restricted,True
+P087-T10,P087,COMPLIANCE,Prepare compliance / annual admin documents,operational,medium,32,2027-01-24,P087-T06,approved,P087-PR10,P087-S3,ready,,restricted,True
+P087-T11,P087,RENEWAL,Review upcoming renewal,insurance,medium,47,2027-02-08,P087-T03,approved,P087-PR11,P087-S3,ready,P087-O11,restricted,True
+P087-T12,P087,HANDOVER,Prepare handover summary,continuity,low,77,2027-03-10,P087-T05,missing,,P087-S2,ready,,restricted,True
+P088-T01,P088,BANK_RECORDS,Locate account summary,financial,high,1,2026-12-24,,approved,P088-PR01,P088-S1,untrained,,restricted,True
+P088-T02,P088,HOUSE_BILLS,Review household bills,financial,high,6,2026-12-29,P088-T01,approved,P088-PR02,P088-S1,ready,P088-O02,restricted,True
+P088-T03,P088,INSURANCE,Review insurance file,insurance,high,5,2026-12-28,,approved,P088-PR03,P088-S3,ready,,restricted,True
+P088-T04,P088,LOAN,Review loan installment,financial,high,12,2027-01-04,P088-T01,approved,P088-PR04,,untrained,P088-O04,restricted,True
+P088-T05,P088,CONTACTS,Notify approved contacts,personal,high,2,2026-12-25,,missing,,P088-S1,ready,,restricted,True
+P088-T06,P088,CALENDAR,Review commitments,operational,medium,3,2026-12-26,,missing,,P088-S2,ready,,restricted,True
+P088-T07,P088,INCOME,Review income records,financial,medium,8,2026-12-31,P088-T01,approved,P088-PR07,,untrained,,restricted,True
+P088-T08,P088,PAYROLL,Prepare payroll / household support review,operational,high,16,2027-01-08,P088-T01,stale,P088-PR08,P088-S2,ready,P088-O08,restricted,True
+P088-T09,P088,VENDOR,Review supplier / service obligations,operational,high,23,2027-01-15,P088-T05,approved,P088-PR09,,untrained,P088-O09,restricted,True
+P088-T10,P088,COMPLIANCE,Prepare compliance / annual admin documents,operational,medium,31,2027-01-23,P088-T06,approved,P088-PR10,P088-S3,ready,,restricted,True
+P088-T11,P088,RENEWAL,Review upcoming renewal,insurance,medium,45,2027-02-06,P088-T03,approved,P088-PR11,P088-S3,ready,P088-O11,restricted,True
+P088-T12,P088,HANDOVER,Prepare handover summary,continuity,low,76,2027-03-09,P088-T05,approved,P088-PR12,P088-S2,ready,,restricted,True
+P089-T01,P089,BANK_RECORDS,Locate account summary,financial,high,1,2026-12-24,,approved,P089-PR01,P089-S1,ready,,restricted,True
+P089-T02,P089,HOUSE_BILLS,Review household bills,financial,high,5,2026-12-28,P089-T01,missing,,P089-S1,untrained,P089-O02,restricted,True
+P089-T03,P089,INSURANCE,Review insurance file,insurance,high,4,2026-12-27,,approved,P089-PR03,P089-S3,ready,,restricted,True
+P089-T04,P089,LOAN,Review loan installment,financial,high,12,2027-01-04,P089-T01,approved,P089-PR04,,untrained,P089-O04,restricted,True
+P089-T05,P089,CONTACTS,Notify approved contacts,personal,high,3,2026-12-26,,missing,,P089-S1,ready,,restricted,True
+P089-T06,P089,CALENDAR,Review commitments,operational,medium,6,2026-12-29,,approved,P089-PR06,P089-S2,ready,,restricted,True
+P089-T07,P089,INCOME,Review income records,financial,medium,10,2027-01-02,P089-T01,stale,P089-PR07,P089-S1,ready,,restricted,True
+P089-T08,P089,PAYROLL,Prepare payroll / household support review,operational,high,16,2027-01-08,P089-T01,approved,P089-PR08,,untrained,P089-O08,restricted,True
+P089-T09,P089,VENDOR,Review supplier / service obligations,operational,high,22,2027-01-14,P089-T05,approved,P089-PR09,P089-S2,untrained,P089-O09,restricted,True
+P089-T10,P089,COMPLIANCE,Prepare compliance / annual admin documents,operational,medium,32,2027-01-24,P089-T06,approved,P089-PR10,,untrained,,restricted,True
+P089-T11,P089,RENEWAL,Review upcoming renewal,insurance,medium,46,2027-02-07,P089-T03,stale,P089-PR11,P089-S3,untrained,P089-O11,restricted,True
+P089-T12,P089,HANDOVER,Prepare handover summary,continuity,low,76,2027-03-09,P089-T05,approved,P089-PR12,P089-S2,ready,,restricted,True
+P090-T01,P090,BANK_RECORDS,Locate account summary,financial,high,1,2026-12-24,,approved,P090-PR01,P090-S1,ready,,restricted,True
+P090-T02,P090,HOUSE_BILLS,Review household bills,financial,high,7,2026-12-30,P090-T01,missing,,,untrained,P090-O02,restricted,True
+P090-T03,P090,INSURANCE,Review insurance file,insurance,high,4,2026-12-27,,approved,P090-PR03,P090-S3,ready,,restricted,True
+P090-T04,P090,LOAN,Review loan installment,financial,high,13,2027-01-05,P090-T01,approved,P090-PR04,P090-S1,ready,P090-O04,restricted,True
+P090-T05,P090,CONTACTS,Notify approved contacts,personal,high,3,2026-12-26,,stale,P090-PR05,P090-S1,ready,,restricted,True
+P090-T06,P090,CALENDAR,Review commitments,operational,medium,4,2026-12-27,,missing,,P090-S2,untrained,,restricted,True
+P090-T07,P090,INCOME,Review income records,financial,medium,10,2027-01-02,P090-T01,missing,,,untrained,,restricted,True
+P090-T08,P090,PAYROLL,Prepare payroll / household support review,operational,high,17,2027-01-09,P090-T01,approved,P090-PR08,P090-S2,ready,P090-O08,restricted,True
+P090-T09,P090,VENDOR,Review supplier / service obligations,operational,high,21,2027-01-13,P090-T05,missing,,P090-S2,ready,P090-O09,restricted,True
+P090-T10,P090,COMPLIANCE,Prepare compliance / annual admin documents,operational,medium,31,2027-01-23,P090-T06,stale,P090-PR10,P090-S3,untrained,,restricted,True
+P090-T11,P090,RENEWAL,Review upcoming renewal,insurance,medium,45,2027-02-06,P090-T03,approved,P090-PR11,,untrained,P090-O11,restricted,True
+P090-T12,P090,HANDOVER,Prepare handover summary,continuity,low,77,2027-03-10,P090-T05,approved,P090-PR12,,untrained,,restricted,True
+P091-T01,P091,BANK_RECORDS,Locate account summary,financial,high,2,2026-12-25,,approved,P091-PR01,,untrained,,restricted,True
+P091-T02,P091,HOUSE_BILLS,Review household bills,financial,high,5,2026-12-28,P091-T01,stale,P091-PR02,P091-S1,ready,P091-O02,restricted,True
+P091-T03,P091,INSURANCE,Review insurance file,insurance,high,2,2026-12-25,,missing,,P091-S3,untrained,,restricted,True
+P091-T04,P091,LOAN,Review loan installment,financial,high,14,2027-01-06,P091-T01,stale,P091-PR04,,untrained,P091-O04,restricted,True
+P091-T05,P091,CONTACTS,Notify approved contacts,personal,high,2,2026-12-25,,approved,P091-PR05,P091-S1,ready,,restricted,True
+P091-T06,P091,CALENDAR,Review commitments,operational,medium,5,2026-12-28,,missing,,P091-S2,ready,,restricted,True
+P091-T07,P091,INCOME,Review income records,financial,medium,8,2026-12-31,P091-T01,approved,P091-PR07,P091-S1,ready,,restricted,True
+P091-T08,P091,PAYROLL,Prepare payroll / household support review,operational,high,16,2027-01-08,P091-T01,missing,,P091-S2,untrained,P091-O08,restricted,True
+P091-T09,P091,VENDOR,Review supplier / service obligations,operational,high,22,2027-01-14,P091-T05,approved,P091-PR09,P091-S2,ready,P091-O09,restricted,True
+P091-T10,P091,COMPLIANCE,Prepare compliance / annual admin documents,operational,medium,32,2027-01-24,P091-T06,approved,P091-PR10,P091-S3,untrained,,restricted,True
+P091-T11,P091,RENEWAL,Review upcoming renewal,insurance,medium,45,2027-02-06,P091-T03,missing,,P091-S3,ready,P091-O11,restricted,True
+P091-T12,P091,HANDOVER,Prepare handover summary,continuity,low,76,2027-03-09,P091-T05,approved,P091-PR12,P091-S2,untrained,,restricted,True
+P092-T01,P092,BANK_RECORDS,Locate account summary,financial,high,3,2026-12-26,,approved,P092-PR01,P092-S1,ready,,restricted,True
+P092-T02,P092,HOUSE_BILLS,Review household bills,financial,high,7,2026-12-30,P092-T01,stale,P092-PR02,P092-S1,untrained,P092-O02,restricted,True
+P092-T03,P092,INSURANCE,Review insurance file,insurance,high,3,2026-12-26,,approved,P092-PR03,P092-S3,ready,,restricted,True
+P092-T04,P092,LOAN,Review loan installment,financial,high,12,2027-01-04,P092-T01,missing,,P092-S1,ready,P092-O04,restricted,True
+P092-T05,P092,CONTACTS,Notify approved contacts,personal,high,4,2026-12-27,,approved,P092-PR05,P092-S1,untrained,,restricted,True
+P092-T06,P092,CALENDAR,Review commitments,operational,medium,3,2026-12-26,,missing,,,untrained,,restricted,True
+P092-T07,P092,INCOME,Review income records,financial,medium,10,2027-01-02,P092-T01,stale,P092-PR07,P092-S1,ready,,restricted,True
+P092-T08,P092,PAYROLL,Prepare payroll / household support review,operational,high,15,2027-01-07,P092-T01,approved,P092-PR08,,untrained,P092-O08,restricted,True
+P092-T09,P092,VENDOR,Review supplier / service obligations,operational,high,21,2027-01-13,P092-T05,approved,P092-PR09,,untrained,P092-O09,restricted,True
+P092-T10,P092,COMPLIANCE,Prepare compliance / annual admin documents,operational,medium,32,2027-01-24,P092-T06,approved,P092-PR10,P092-S3,ready,,restricted,True
+P092-T11,P092,RENEWAL,Review upcoming renewal,insurance,medium,47,2027-02-08,P092-T03,approved,P092-PR11,P092-S3,ready,P092-O11,restricted,True
+P092-T12,P092,HANDOVER,Prepare handover summary,continuity,low,77,2027-03-10,P092-T05,approved,P092-PR12,P092-S2,ready,,restricted,True
+P093-T01,P093,BANK_RECORDS,Locate account summary,financial,high,1,2026-12-24,,approved,P093-PR01,P093-S1,ready,,restricted,True
+P093-T02,P093,HOUSE_BILLS,Review household bills,financial,high,6,2026-12-29,P093-T01,approved,P093-PR02,P093-S1,untrained,P093-O02,restricted,True
+P093-T03,P093,INSURANCE,Review insurance file,insurance,high,4,2026-12-27,,missing,,P093-S3,ready,,restricted,True
+P093-T04,P093,LOAN,Review loan installment,financial,high,14,2027-01-06,P093-T01,missing,,P093-S1,untrained,P093-O04,restricted,True
+P093-T05,P093,CONTACTS,Notify approved contacts,personal,high,1,2026-12-24,,stale,P093-PR05,,untrained,,restricted,True
+P093-T06,P093,CALENDAR,Review commitments,operational,medium,3,2026-12-26,,stale,P093-PR06,P093-S2,untrained,,restricted,True
+P093-T07,P093,INCOME,Review income records,financial,medium,9,2027-01-01,P093-T01,missing,,P093-S1,ready,,restricted,True
+P093-T08,P093,PAYROLL,Prepare payroll / household support review,operational,high,16,2027-01-08,P093-T01,missing,,P093-S2,ready,P093-O08,restricted,True
+P093-T09,P093,VENDOR,Review supplier / service obligations,operational,high,22,2027-01-14,P093-T05,approved,P093-PR09,,untrained,P093-O09,restricted,True
+P093-T10,P093,COMPLIANCE,Prepare compliance / annual admin documents,operational,medium,31,2027-01-23,P093-T06,missing,,P093-S3,ready,,restricted,True
+P093-T11,P093,RENEWAL,Review upcoming renewal,insurance,medium,46,2027-02-07,P093-T03,missing,,P093-S3,ready,P093-O11,restricted,True
+P093-T12,P093,HANDOVER,Prepare handover summary,continuity,low,75,2027-03-08,P093-T05,approved,P093-PR12,P093-S2,untrained,,restricted,True
+P094-T01,P094,BANK_RECORDS,Locate account summary,financial,high,2,2026-12-25,,approved,P094-PR01,P094-S1,ready,,restricted,True
+P094-T02,P094,HOUSE_BILLS,Review household bills,financial,high,6,2026-12-29,P094-T01,approved,P094-PR02,,untrained,P094-O02,restricted,True
+P094-T03,P094,INSURANCE,Review insurance file,insurance,high,5,2026-12-28,,approved,P094-PR03,P094-S3,ready,,restricted,True
+P094-T04,P094,LOAN,Review loan installment,financial,high,12,2027-01-04,P094-T01,approved,P094-PR04,P094-S1,ready,P094-O04,restricted,True
+P094-T05,P094,CONTACTS,Notify approved contacts,personal,high,2,2026-12-25,,approved,P094-PR05,P094-S1,ready,,restricted,True
+P094-T06,P094,CALENDAR,Review commitments,operational,medium,4,2026-12-27,,approved,P094-PR06,P094-S2,ready,,restricted,True
+P094-T07,P094,INCOME,Review income records,financial,medium,9,2027-01-01,P094-T01,approved,P094-PR07,P094-S1,ready,,restricted,True
+P094-T08,P094,PAYROLL,Prepare payroll / household support review,operational,high,17,2027-01-09,P094-T01,approved,P094-PR08,P094-S2,ready,P094-O08,restricted,True
+P094-T09,P094,VENDOR,Review supplier / service obligations,operational,high,23,2027-01-15,P094-T05,missing,,,untrained,P094-O09,restricted,True
+P094-T10,P094,COMPLIANCE,Prepare compliance / annual admin documents,operational,medium,30,2027-01-22,P094-T06,missing,,P094-S3,ready,,restricted,True
+P094-T11,P094,RENEWAL,Review upcoming renewal,insurance,medium,46,2027-02-07,P094-T03,approved,P094-PR11,,untrained,P094-O11,restricted,True
+P094-T12,P094,HANDOVER,Prepare handover summary,continuity,low,75,2027-03-08,P094-T05,approved,P094-PR12,P094-S2,ready,,restricted,True
+P095-T01,P095,BANK_RECORDS,Locate account summary,financial,high,2,2026-12-25,,approved,P095-PR01,P095-S1,ready,,restricted,True
+P095-T02,P095,HOUSE_BILLS,Review household bills,financial,high,6,2026-12-29,P095-T01,approved,P095-PR02,P095-S1,ready,P095-O02,restricted,True
+P095-T03,P095,INSURANCE,Review insurance file,insurance,high,5,2026-12-28,,stale,P095-PR03,P095-S3,ready,,restricted,True
+P095-T04,P095,LOAN,Review loan installment,financial,high,13,2027-01-05,P095-T01,approved,P095-PR04,P095-S1,untrained,P095-O04,restricted,True
+P095-T05,P095,CONTACTS,Notify approved contacts,personal,high,4,2026-12-27,,approved,P095-PR05,P095-S1,ready,,restricted,True
+P095-T06,P095,CALENDAR,Review commitments,operational,medium,6,2026-12-29,,approved,P095-PR06,P095-S2,untrained,,restricted,True
+P095-T07,P095,INCOME,Review income records,financial,medium,9,2027-01-01,P095-T01,missing,,P095-S1,ready,,restricted,True
+P095-T08,P095,PAYROLL,Prepare payroll / household support review,operational,high,17,2027-01-09,P095-T01,approved,P095-PR08,,untrained,P095-O08,restricted,True
+P095-T09,P095,VENDOR,Review supplier / service obligations,operational,high,22,2027-01-14,P095-T05,missing,,P095-S2,untrained,P095-O09,restricted,True
+P095-T10,P095,COMPLIANCE,Prepare compliance / annual admin documents,operational,medium,31,2027-01-23,P095-T06,approved,P095-PR10,P095-S3,ready,,restricted,True
+P095-T11,P095,RENEWAL,Review upcoming renewal,insurance,medium,45,2027-02-06,P095-T03,missing,,P095-S3,ready,P095-O11,restricted,True
+P095-T12,P095,HANDOVER,Prepare handover summary,continuity,low,75,2027-03-08,P095-T05,missing,,,untrained,,restricted,True
+P096-T01,P096,BANK_RECORDS,Locate account summary,financial,high,2,2026-12-25,,approved,P096-PR01,P096-S1,untrained,,restricted,True
+P096-T02,P096,HOUSE_BILLS,Review household bills,financial,high,6,2026-12-29,P096-T01,stale,P096-PR02,P096-S1,ready,P096-O02,restricted,True
+P096-T03,P096,INSURANCE,Review insurance file,insurance,high,3,2026-12-26,,approved,P096-PR03,,untrained,,restricted,True
+P096-T04,P096,LOAN,Review loan installment,financial,high,13,2027-01-05,P096-T01,stale,P096-PR04,P096-S1,ready,P096-O04,restricted,True
+P096-T05,P096,CONTACTS,Notify approved contacts,personal,high,2,2026-12-25,,approved,P096-PR05,P096-S1,untrained,,restricted,True
+P096-T06,P096,CALENDAR,Review commitments,operational,medium,6,2026-12-29,,missing,,P096-S2,ready,,restricted,True
+P096-T07,P096,INCOME,Review income records,financial,medium,9,2027-01-01,P096-T01,approved,P096-PR07,P096-S1,ready,,restricted,True
+P096-T08,P096,PAYROLL,Prepare payroll / household support review,operational,high,15,2027-01-07,P096-T01,stale,P096-PR08,P096-S2,untrained,P096-O08,restricted,True
+P096-T09,P096,VENDOR,Review supplier / service obligations,operational,high,21,2027-01-13,P096-T05,approved,P096-PR09,P096-S2,ready,P096-O09,restricted,True
+P096-T10,P096,COMPLIANCE,Prepare compliance / annual admin documents,operational,medium,31,2027-01-23,P096-T06,approved,P096-PR10,,untrained,,restricted,True
+P096-T11,P096,RENEWAL,Review upcoming renewal,insurance,medium,47,2027-02-08,P096-T03,approved,P096-PR11,,untrained,P096-O11,restricted,True
+P096-T12,P096,HANDOVER,Prepare handover summary,continuity,low,77,2027-03-10,P096-T05,approved,P096-PR12,,untrained,,restricted,True
+P097-T01,P097,BANK_RECORDS,Locate account summary,financial,high,3,2026-12-26,,approved,P097-PR01,P097-S1,ready,,restricted,True
+P097-T02,P097,HOUSE_BILLS,Review household bills,financial,high,7,2026-12-30,P097-T01,approved,P097-PR02,,untrained,P097-O02,restricted,True
+P097-T03,P097,INSURANCE,Review insurance file,insurance,high,5,2026-12-28,,approved,P097-PR03,,untrained,,restricted,True
+P097-T04,P097,LOAN,Review loan installment,financial,high,14,2027-01-06,P097-T01,missing,,P097-S1,ready,P097-O04,restricted,True
+P097-T05,P097,CONTACTS,Notify approved contacts,personal,high,4,2026-12-27,,approved,P097-PR05,P097-S1,untrained,,restricted,True
+P097-T06,P097,CALENDAR,Review commitments,operational,medium,6,2026-12-29,,stale,P097-PR06,P097-S2,ready,,restricted,True
+P097-T07,P097,INCOME,Review income records,financial,medium,10,2027-01-02,P097-T01,approved,P097-PR07,P097-S1,ready,,restricted,True
+P097-T08,P097,PAYROLL,Prepare payroll / household support review,operational,high,15,2027-01-07,P097-T01,approved,P097-PR08,,untrained,P097-O08,restricted,True
+P097-T09,P097,VENDOR,Review supplier / service obligations,operational,high,23,2027-01-15,P097-T05,approved,P097-PR09,,untrained,P097-O09,restricted,True
+P097-T10,P097,COMPLIANCE,Prepare compliance / annual admin documents,operational,medium,32,2027-01-24,P097-T06,approved,P097-PR10,P097-S3,ready,,restricted,True
+P097-T11,P097,RENEWAL,Review upcoming renewal,insurance,medium,47,2027-02-08,P097-T03,stale,P097-PR11,P097-S3,ready,P097-O11,restricted,True
+P097-T12,P097,HANDOVER,Prepare handover summary,continuity,low,75,2027-03-08,P097-T05,approved,P097-PR12,P097-S2,ready,,restricted,True
+P098-T01,P098,BANK_RECORDS,Locate account summary,financial,high,1,2026-12-24,,approved,P098-PR01,P098-S1,ready,,restricted,True
+P098-T02,P098,HOUSE_BILLS,Review household bills,financial,high,7,2026-12-30,P098-T01,approved,P098-PR02,P098-S1,untrained,P098-O02,restricted,True
+P098-T03,P098,INSURANCE,Review insurance file,insurance,high,2,2026-12-25,,missing,,P098-S3,ready,,restricted,True
+P098-T04,P098,LOAN,Review loan installment,financial,high,13,2027-01-05,P098-T01,approved,P098-PR04,P098-S1,untrained,P098-O04,restricted,True
+P098-T05,P098,CONTACTS,Notify approved contacts,personal,high,2,2026-12-25,,approved,P098-PR05,,untrained,,restricted,True
+P098-T06,P098,CALENDAR,Review commitments,operational,medium,3,2026-12-26,,stale,P098-PR06,P098-S2,ready,,restricted,True
+P098-T07,P098,INCOME,Review income records,financial,medium,10,2027-01-02,P098-T01,approved,P098-PR07,P098-S1,ready,,restricted,True
+P098-T08,P098,PAYROLL,Prepare payroll / household support review,operational,high,15,2027-01-07,P098-T01,approved,P098-PR08,P098-S2,ready,P098-O08,restricted,True
+P098-T09,P098,VENDOR,Review supplier / service obligations,operational,high,21,2027-01-13,P098-T05,missing,,,untrained,P098-O09,restricted,True
+P098-T10,P098,COMPLIANCE,Prepare compliance / annual admin documents,operational,medium,32,2027-01-24,P098-T06,approved,P098-PR10,P098-S3,ready,,restricted,True
+P098-T11,P098,RENEWAL,Review upcoming renewal,insurance,medium,46,2027-02-07,P098-T03,approved,P098-PR11,,untrained,P098-O11,restricted,True
+P098-T12,P098,HANDOVER,Prepare handover summary,continuity,low,75,2027-03-08,P098-T05,approved,P098-PR12,P098-S2,ready,,restricted,True
+P099-T01,P099,BANK_RECORDS,Locate account summary,financial,high,2,2026-12-25,,missing,,,untrained,,restricted,True
+P099-T02,P099,HOUSE_BILLS,Review household bills,financial,high,5,2026-12-28,P099-T01,missing,,P099-S1,ready,P099-O02,restricted,True
+P099-T03,P099,INSURANCE,Review insurance file,insurance,high,3,2026-12-26,,approved,P099-PR03,P099-S3,ready,,restricted,True
+P099-T04,P099,LOAN,Review loan installment,financial,high,14,2027-01-06,P099-T01,approved,P099-PR04,P099-S1,ready,P099-O04,restricted,True
+P099-T05,P099,CONTACTS,Notify approved contacts,personal,high,3,2026-12-26,,missing,,P099-S1,ready,,restricted,True
+P099-T06,P099,CALENDAR,Review commitments,operational,medium,6,2026-12-29,,approved,P099-PR06,,untrained,,restricted,True
+P099-T07,P099,INCOME,Review income records,financial,medium,10,2027-01-02,P099-T01,approved,P099-PR07,P099-S1,untrained,,restricted,True
+P099-T08,P099,PAYROLL,Prepare payroll / household support review,operational,high,17,2027-01-09,P099-T01,approved,P099-PR08,,untrained,P099-O08,restricted,True
+P099-T09,P099,VENDOR,Review supplier / service obligations,operational,high,22,2027-01-14,P099-T05,approved,P099-PR09,P099-S2,ready,P099-O09,restricted,True
+P099-T10,P099,COMPLIANCE,Prepare compliance / annual admin documents,operational,medium,32,2027-01-24,P099-T06,stale,P099-PR10,P099-S3,ready,,restricted,True
+P099-T11,P099,RENEWAL,Review upcoming renewal,insurance,medium,46,2027-02-07,P099-T03,approved,P099-PR11,P099-S3,ready,P099-O11,restricted,True
+P099-T12,P099,HANDOVER,Prepare handover summary,continuity,low,75,2027-03-08,P099-T05,approved,P099-PR12,P099-S2,ready,,restricted,True
+P100-T01,P100,BANK_RECORDS,Locate account summary,financial,high,2,2026-12-25,,approved,P100-PR01,,untrained,,restricted,True
+P100-T02,P100,HOUSE_BILLS,Review household bills,financial,high,5,2026-12-28,P100-T01,approved,P100-PR02,P100-S1,ready,P100-O02,restricted,True
+P100-T03,P100,INSURANCE,Review insurance file,insurance,high,4,2026-12-27,,approved,P100-PR03,,untrained,,restricted,True
+P100-T04,P100,LOAN,Review loan installment,financial,high,12,2027-01-04,P100-T01,approved,P100-PR04,P100-S1,untrained,P100-O04,restricted,True
+P100-T05,P100,CONTACTS,Notify approved contacts,personal,high,2,2026-12-25,,approved,P100-PR05,,untrained,,restricted,True
+P100-T06,P100,CALENDAR,Review commitments,operational,medium,3,2026-12-26,,stale,P100-PR06,P100-S2,ready,,restricted,True
+P100-T07,P100,INCOME,Review income records,financial,medium,9,2027-01-01,P100-T01,approved,P100-PR07,,untrained,,restricted,True
+P100-T08,P100,PAYROLL,Prepare payroll / household support review,operational,high,17,2027-01-09,P100-T01,approved,P100-PR08,P100-S2,ready,P100-O08,restricted,True
+P100-T09,P100,VENDOR,Review supplier / service obligations,operational,high,23,2027-01-15,P100-T05,approved,P100-PR09,P100-S2,ready,P100-O09,restricted,True
+P100-T10,P100,COMPLIANCE,Prepare compliance / annual admin documents,operational,medium,32,2027-01-24,P100-T06,approved,P100-PR10,P100-S3,ready,,restricted,True
+P100-T11,P100,RENEWAL,Review upcoming renewal,insurance,medium,45,2027-02-06,P100-T03,approved,P100-PR11,P100-S3,ready,P100-O11,restricted,True
+P100-T12,P100,HANDOVER,Prepare handover summary,continuity,low,76,2027-03-09,P100-T05,approved,P100-PR12,,untrained,,restricted,True

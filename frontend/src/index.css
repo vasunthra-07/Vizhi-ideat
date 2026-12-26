@@ -1,0 +1,76 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg-primary: #18171B;
+  --color-bg-secondary: #29262D;
+  --color-accent-amber: #FF9138;
+  --color-accent-violet: #7864E8;
+  --color-text-primary: #F4F1EB;
+  --color-text-muted: #A6A3AB;
+
+  --font-display: "Barlow Condensed", "Arial Narrow", sans-serif;
+  --font-sans: "Manrope", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+:root {
+  color-scheme: dark;
+  --vizhi-bg-primary: #18171B;
+  --vizhi-bg-secondary: #29262D;
+  --vizhi-accent-amber: #FF9138;
+  --vizhi-accent-violet: #7864E8;
+  --vizhi-text-primary: #F4F1EB;
+  --vizhi-text-muted: #A6A3AB;
+}
+
+html {
+  background-color: #18171B;
+  color: #F4F1EB;
+  font-family: var(--font-sans);
+  scroll-behavior: auto;
+}
+
+body {
+  background-color: #18171B;
+  color: #F4F1EB;
+  overflow-x: hidden;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-sans {
+  font-family: var(--font-sans);
+}
+
+.font-mono {
+  font-family: var(--font-mono);
+}
+
+/* Cinematic lighting & surface utilities */
+.vizhi-hero-glow {
+  background:
+    radial-gradient(ellipse 42% 48% at 50% 42%, rgba(255, 145, 56, 0.24) 0%, rgba(120, 100, 232, 0.14) 38%, rgba(24, 23, 27, 0) 76%),
+    radial-gradient(circle at 72% 24%, rgba(120, 100, 232, 0.14) 0%, rgba(24, 23, 27, 0) 52%);
+}
+
+.vizhi-horizon-arc {
+  border-top: 1px solid rgba(255, 145, 56, 0.45);
+  box-shadow: 0 -24px 70px -12px rgba(255, 145, 56, 0.36);
+}
+
+.vizhi-hairline {
+  border-color: rgba(244, 241, 235, 0.1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

@@ -1,0 +1,1 @@
+"""VIZHI backend application package."""

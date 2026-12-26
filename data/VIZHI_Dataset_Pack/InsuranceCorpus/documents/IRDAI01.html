@@ -1,0 +1,1930 @@
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <link rel="manifest" href="/manifest.json" />
+    <link rel="manifest" href="/.well-known/assetlinks.json" />
+
+
+    
+    <link rel="stylesheet" href="/Content/css/bootstrap.min.css" crossorigin="anonymous"> 
+
+
+    <link rel="stylesheet" href="/Content/css/styles.css">
+    
+
+
+    <link rel="stylesheet" href="/Content/css/font-awesome2.css">
+
+    
+
+
+    
+    <script src="/Scripts/jquery-3.6.0.min.js" crossorigin="anonymous"></script> 
+
+    
+    <script src="/Scripts/bootstrap.min.js" crossorigin="anonymous"></script>
+
+    
+    
+    <link rel="stylesheet" href="/Content/css/font-awesome1.css">
+    
+    <script src="/Scripts/js/jquery.min.js"></script>
+    <script src="/Scripts/js/popper.min.js"></script>
+    <script src="/Scripts/jquery.validate.min.js" type="text/javascript"></script>
+    <script src="/Scripts/additional-methods.min.js" type="text/javascript"></script>
+    <script src="/Scripts/js/jquery-ui.js" type="text/javascript"></script>
+    <script src="/Scripts/js/bootstrap.js" type="text/javascript"></script>
+    <script src="/Scripts/js/CommonAjaxCall.js" type="text/javascript"></script>
+    <script src="/Scripts/app/Commonmethod.js" type="text/javascript"></script>
+    <script src="/Scripts/LanguageChange/PHLanguageSelection.js" type="text/javascript"></script>
+    <link rel="shortcut icon" href="/Content/images/irdaihd.ico">
+    <script src="/Scripts/Firebasejs/firebase-app.js"></script>
+    <script src="/Scripts/Firebasejs/firebase-messaging.js"></script>
+    
+
+
+
+
+</head>
+<body>
+    <script nonce="wFqoC6uflk+VD8RwtYt3Gw==">
+        if ('serviceWorker' in navigator) {
+                        var refreshing;
+                        // we are checking here to see if the browser supports the service worker api
+                        window.addEventListener('load', function () {
+                            navigator.serviceWorker.register('/serviceworker.js').then(function (registration) {
+                                registration.addEventListener('updatefound', function (){   // Arrow function not supportive in IE browser=>
+                                    if (refreshing)
+                                        return;
+                                    //refreshing = true;
+                                    window.location.reload(true);
+                                });
+                            });
+                        });
+                    }
+                    var config = {
+            'messagingSenderId': '105811959267',
+            'apiKey': 'AIzaSyAjEy7Tr2jieJZHwSbx_z6bnNHKl3HmJiE',
+            'projectId': 'pwa-notification-46256',
+            'appId': '1:105811959267:web:19fca10f1dbed3acd654d6'
+        };
+
+                firebase.initializeApp(config);
+
+        const messaging = firebase.messaging();
+                messaging
+                    .requestPermission()
+            .then(function () {
+                    // get the token in the form of promise
+                    return messaging.getToken()
+            })
+            .then(function (token) {
+                    //  localStorage.setItem("DeviceToken", token)
+                    sessionStorage.setItem("DeviceToken", token);
+                })
+            .catch(function (err) {
+            });
+
+        let enableForegroundNotification = true;
+            messaging.onMessage(function (payload) {
+            if (enableForegroundNotification) {
+               // const { title, ...options } = payload.notification;   // IE Issue
+                //navigator.serviceWorker.getRegistrations().then(registration => {
+                navigator.serviceWorker.getRegistrations().then(function (registration) {
+                registration[0].showNotification(title, options);
+            });
+            }
+        });
+
+    </script>
+    <div id="top"></div>
+    <header>
+
+<!DOCTYPE html>
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+
+<link rel="stylesheet" href="/Content/css/bootstrap.min.css" crossorigin="anonymous"> 
+
+
+<link rel="stylesheet" href="/Content/css/styles.css">
+<link rel="stylesheet" href="/Content/css/w3.css" type="text/css">
+
+
+<link rel="stylesheet" href="/Content/css/font-awesome.min.css">
+
+<script src="/Scripts/369e24aa0f.js" crossorigin="anonymous" nonce="wFqoC6uflk+VD8RwtYt3Gw=="></script>
+
+<script src="/Scripts/jquery-3.6.0.min.js" crossorigin="anonymous" nonce="wFqoC6uflk+VD8RwtYt3Gw=="></script>
+
+
+<script src="/Scripts/bootstrap.min.js" crossorigin="anonymous" nonce="wFqoC6uflk+VD8RwtYt3Gw=="></script>
+<script src="/Scripts/jquery-3.6.0.min.js" integrity="sha256-/xUj+3OJU5yExlq6GSYGSHk7tPXikynS7ogEvDej/m4=" crossorigin="anonymous" nonce="wFqoC6uflk+VD8RwtYt3Gw=="></script>
+<!-- Bootstrap Bundle with Popper -->
+<script src="/Scripts/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous" nonce="wFqoC6uflk+VD8RwtYt3Gw=="></script>
+
+<script src="/Scripts/js/jquery.min.js"></script>
+<!--<script src="https://ajax.googleapis.com/ajax/libs/jquery/2.1.3/jquery.min.js"></script>-->
+<script src="/Scripts/js/crypto.js"></script>
+
+
+<div class="container-fluid margin0">
+    <div class="primary-nav">
+        <div class="container">
+
+            <div class="row toplogo">
+                <div class="col-md-7">
+                    <div class="d-flex">
+                        <div class="bimalogo bima-bharosa-logo">
+                            <img src="/Content/images/Bima-Bharosa-Logo.jpg" alt="logos" class="logo-width bima-bharosa-logo-width" />
+                            
+                        </div>
+                        <div class="float-left">
+                            <p class="designed-and-managed-by">Designed and Managed by</p>
+                            <img src="/Content/images/irdaihd-login.png" alt="logos" class="logo-width" id="irdiimg">
+
+                        </div>
+                    </div>
+
+                </div>
+                <div class="col-md-5 mt-3 logo-margin">
+                    <div class="float-right flt">
+                        <img src="/Content/images/psd/logo-poster.jpg" alt="logos" class="logo-width1 logo-poster">
+                        <img src="/Content/images/psd/phone.jpg" alt="phone" class="logo-width" id="logotoll">
+                        <select id="langOption1" class="languageOption language-option">
+                            <option value="en">Eng</option>
+                            <option value="hi">हिंदी</option>
+                        </select>
+
+                    </div>
+                </div>
+
+
+
+            </div>
+        </div>
+    </div>
+    <div class="primary-navbar">
+        <div class="container pad-0">
+
+            <nav class="navbar navbar-expand-sm bg-blue navbar-dark">
+                <div class="container-fluid">
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                        <ul class="navbar-nav ml-auto mb-2 mb-lg-0" id="nav">
+                            <li class="nav-item">
+                                <a class="nav-link" aria-current="page" id="hrefHome" href="/Home/Home">HOME</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="/Home/AboutUs" id="hrefAbout">ABOUT US</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="/Home/OurProcess">OUR PROCESS</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="/Home/FAQ">FAQ/HELP</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="/Home/MobileApp">MOBILE ACCESS</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link pad-0" href="/Home/CallCenter">CALL CENTER</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </div>
+
+    <div class="maincontent">
+        <div class="container">
+            <div class="row" id="divContainer">
+                <div class="col-sm-4">
+                    <div class="row">
+                        <div class="track-box-1 mt10">
+                            <p class="txt-track m-4">New User</p>
+                            <button class="btn-box" id="btnRegComplaint">Register Complaint</button>
+                            <p class="txt-complaint m-4">Your complaint will be attended to within 14 days</p>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="track-box mt10">
+                            <p class="txt-track m-4">Track Your Complaint</p>
+                            <div class="position-relative">
+                                <input type="text" class="txt-box text-input" id="txtinput" placeholder="Enter your Registered mobile no." maxlength="10" />
+                                <button class="btn-otp btn-mobile" type="submit" id="btnLogin"> &#10132; </button>
+                                <label id="errorMobileNo" class="error-mob-no"></label>
+
+                            </div>
+                            <div class="col-sm-12" id="onetimepass">
+                                <input type="text" class="otp-box otp-java" id="txtotp1" maxlength="1" />
+                                <input type="text" class="otp-box-1 otp-java" id="txtotp2" maxlength="1" />
+                                <input type="text" class="otp-box-1 otp-java" id="txtotp3" maxlength="1" />
+                                <input type="text" class="otp-box-1 otp-java" id="txtotp4" maxlength="1" />
+                                <input type="text" class="otp-box-1 otp-java  " id="txtotp5" maxlength="1" />
+                                <input type="text" class="otp-box-1 otp-java" id="txtotp6" maxlength="1" />
+
+                                <button id="btnotpvalidate" name="btnotpvalidate" type="button" class="btn btn-primary full-width">
+                                    &#10132;
+                                </button>
+                                <label id="errorOtp" class="error-label"></label>
+                                <span class="error-message" id="otpmessage"></span>
+                                <span class="success-message" id="otptextmessage"></span>
+                                <div id="divTimer" class="d-flex justify-content-center mb-4 timer-container">
+                                    <label id="timer" class="timer-label"></label>
+
+                                </div>
+                            </div>
+                            <div id="resendOtp" class="d-flex justify-content-center mb-4">
+                                <a href="#" id="btnResend">Resend OTP</a>
+
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="row">
+                        <div class="track-box mt10 div-track-box" hidden>
+                            
+                            <button class="btn-box btn-unclaimed-amount" id="btnUnclaimedAmount">Unclaimed Amount</button>
+                            
+                        </div>
+                        <div class="track-box mt10 div-track-box">
+                            <button class="btn-box btn-unclaimed-amount" id="btnUnclaimedAmountQuery">Unclaimed Amount </button>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="col-sm-8 ">
+
+                    <div class="right-box mt10">
+                        <div id="carouselExampleControls" class="carousel slide" data-bs-ride="carousel">
+                            <div class="carousel-inner">
+                                <div class="carousel-item active">
+                                    <img src="/Content/images/psd/Layer 1.png" class="d-block w-100" alt="...">
+                                </div>
+                                <div class="carousel-item">
+                                    <img src="/Content/images/psd/Layer 2.png" class="d-block w-100" alt="...">
+                                </div>
+                                <div class="carousel-item">
+                                    <img src="/Content/images/psd/Layer 3.png" class="d-block w-100" alt="...">
+                                </div>
+                                <div class="carousel-item">
+                                    <video controls muted class="myvid muted-class" id="player2">
+                                        <source src="/Content/images/psd/bimabarosa.mp4" type="video/mp4" />
+                                    </video>
+
+                                </div>
+                            </div>
+                            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControls" data-bs-slide="prev">
+                                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                                <span class="visually-hidden">Previous</span>
+                            </button>
+                            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleControls" data-bs-slide="next">
+                                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                                <span class="visually-hidden">Next</span>
+                            </button>
+                        </div>
+
+
+                        
+
+
+
+                        <div class="row bottom-margin">
+                            
+
+                            <div class="box mt10">
+
+                                <div class="three-box-row containerbox">
+                                    <div class="btn-banner d-flex ml-banner-10 btn-grievance txt-grievance" id="btnDashboard">
+                                        <div class="float-left"><img src="/Content/images/psd/db.png" alt="banner" height="50px" width="50px" class="icon-responsive inner-image img-grievance" /></div>
+                                        <div class="float-left mt10"> <b>Grievance's</b> Dashboard</div>
+                                    </div>
+                                    <div class="btn-banner d-flex ml-banner-5 ml-ban-10  btn-grievance txt-new" id="btnWhat">
+                                        <div class="float-left">
+                                            <img src="/Content/images/psd/wm.png" alt="banner" height="50px" width="50px" class="icon-responsive inner-image img-grievance" />
+                                        </div>
+                                        <div class="float-left mt10">
+                                            <b>What's</b> New
+                                        </div>
+                                    </div>
+                                    <div class="btn-banner d-flex btn-margin-1 ml-ban-10  btn-grievance txt-chairman" id="btnChairman">
+                                        <div class="float-left">
+                                            <img src="/Content/images/psd/wm.png" alt="banner" height="50px" width="50px" class="icon-responsive inner-image img-grievance" />
+                                        </div>
+                                        <div class="float-left mt10">
+                                            <b>Chairman's</b> Message
+                                        </div>
+                                    </div>
+                                    <div class="clear-both"></div>
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+
+                </div>
+            </div>
+
+            <div class="clear"></div>
+            
+
+
+
+
+        </div>
+        <div class="footer" id="footerhome">
+            <div class="container">
+
+                <div class="row mt10">
+                    <div class="col-md-6">
+                        <div class="ft1">
+                            <p class="text-left">Copyright © 2024 | All Rights Reserved.</p>
+                            <p class="text-left">Insurance Regulatory and Development Authority of India. (Version 2.0.0 )</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="ft2">
+                            <p class="text-right">The site can be best viewed at 1420 x 768 resolution in </p>
+                            <p class="text-right">Google Chrome 87+, Microsoft Edge, Mozilla 85+, IE 11, Safari 14+.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="clear"></div>
+            </div>
+            <div class="clear"></div>
+        </div>
+
+    </div>
+</div>
+
+
+
+<div class="modal fade onetimepass" id="modalOnLoginEnglish" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content modal-rounded">
+            <div class="modal-body">
+                <div class="row">
+                    <div class="col-sm-12 col-12 form-group">
+                        <div class="d-flex align-items-center height-ratio">
+                            <img id="imgRefreshCaptcha" src="/Content/images/attention_icn.svg" title=""
+                                 class="btn-ok" />
+                        </div>
+                        <div class="dropdown-styled">
+                            <select id="langDropdownPH" name="langDropdownPH" class="form-control chosen dropdown-floating-container">
+                                <option value="English">English</option>
+                                <option value="Hindi">Hindi</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+                <h3 class="attention-heading">Kind Attention for Complainants:</h3>
+                <p class="attention-heading">
+                    Bima Bharosa (IGMS) Portal does <b>NOT</b> ask for <b>PAYMENTS OF ANY KIND</b> from complainants/policyholders.
+                </p>
+                <p class="blue-paragraph">
+                    FURTHER DO NOT SCAN ANY QR CODE OR USE ANY OTHER LINK WHICH CLAIMS TO RECEIVE DISBURSEMENT IN YOUR ACCOUNT.
+                </p>
+                <div class="modal-footer">
+                    <button type="button" id="btn_ok_1" class="btn btn-primary btn-ok">OK</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade onetimepass" id="modalOnLoginHindi" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content modal-rounded">
+            <div class="modal-body">
+                <div class="row">
+                    <div class="col-sm-12 col-12 form-group">
+                        <div class="d-flex align-items-center height-ratio">
+                            <img id="imgRefreshCaptcha" src="/Content/images/attention_icn.svg" title=""
+                                 class="img-center" />
+                        </div>
+                        <div class="dropdown-styled">
+                            <select id="langDropdownPH" name="langDropdownPH" class="form-control chosen dropdown-floating-container">
+                                <option value="English">English</option>
+                                <option value="Hindi">Hindi</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+                <h2 class="attention-heading">शिकायतकर्ता कृपया ध्यान दें:</h2>
+                <p class="attention-heading">
+                    बीमा भरोसा (आईजीएमएस) पोर्टल शिकायतकर्ताओं/पॉलिसीधारकों से किसी भी प्रकार के भुगतान की मांग नहीं करता है।
+                </p>
+                <p class="blue-paragraph">
+                    इसके अलावा किसी भी क्यूआर कोड को स्कैन न करें या किसी अन्य लिंक का उपयोग न करें जो आपके खाते में भुगतान प्राप्त करने का दावा करता हो।
+                </p>
+                <div class="modal-footer">
+                    <button type="button" id="btn_ok_1" class="btn btn-primary btn-ok">ओके</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+
+
+
+<div id="modalOnLoginEnglish" class="modal fade" role="dialog" data-keyboard="false" data-backdrop="static" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog">
+        <!-- Modal content
+        <div class="modal-content" style="width:61vw;margin-left:-137px;height:40vw;border-radius:14px;">
+
+            <div style="width:155px !important;margin-top:26px;margin-left:555px;float:right;">
+                <select id="langDropdownPH" style="width:155px !important;margin-top:26px;margin-right:14px;float:right;" name="langDropdownPH" class="form-control chosen" onchange="onchangeLanguage();">
+                    <option value="English">English</option>
+                    <option value="Hindi">Hindi</option>
+                </select>
+            </div>
+        <div style="width:155px !important;margin-top:-37px;margin-left:722px;float:right;">
+                <button onclick="closeEnglishModal();" type="button" class="btn close-button" data-dismiss="modal">&#x2715;</button>
+            </div>
+        <div class="modal-body">
+
+
+            <div class="row">
+                <div class="col-sm-6 col-6 form-group">
+                    <div class="d-flex align-items-center height-ratio">
+                        <img id="imgRefreshCaptcha" src="~/Content/images/attention_icn.svg" title=""
+                             style="height: 80px; margin-inline: 366px;" />
+
+                    </div><br />
+                </div>
+            </div>
+            <h3 class="" style="color:black;font-family:Montserrat;">Kind Attention for Complainants:</h3>
+            <p style="color:black;font-family:Montserrat;">
+                Bima Bharosa (IGMS) Portal does <b>NOT</b> ask for <b>PAYMENTS OF ANY KIND</b> from complainants/policyholders.
+            </p>
+        <p>
+                It is therefore, advised not to make any payments and to be aware of any calls, SMSs, emails and scam/Fake websites that look deceptively like <link />www.bimabharosa.irdai.gov.in<link /> and solicit for payments in exchange for quick Redressal of insurance grievances especially for settlement of claims.
+            </p>
+        <p style="color: cornflowerblue; font-family: Montserrat;">
+            FURTHER DO NOT SCAN ANY QR CODE OR USE ANY OTHER LINK WHICH CLAIMS TO RECEIVE DISBURSEMENT IN YOUR ACCOUNT.
+        </p>
+        <p>
+                EITHER IRDAI OR BIMA BHAROSA PORTAL DOES NOT SEEK ANY KIND OF PAYMENTS FROM THE POLICYHOLDERS FOR REDRESSAL OF GRIEVANCES.
+            </p>
+        </div>
+                        <div class="modal-footer">
+
+                            <button onclick="closeEnglishModal();" type="button" style="margin-right:363px;" id="btn_ok_1" class="btn btn-primary">OK</button>
+                        </div>
+                    </div>
+
+                </div>
+            </div>-->
+
+        <div id="modalOnLoginHindi" keyboard="false" data-keyboard="false" data-backdrop="static" class="modal fade" role="dialog" tabindex="-1" aria-hidden="true">
+            <div class="modal-dialog">
+
+                <div class="modal-content modal-custom">
+                    <div class="dropdown-container">
+                        <select id="langDropdownPH" name="langDropdownPH" class="form-control chosen dropdown-custom">
+                            <option value="English">English</option>
+                            <option value="Hindi">Hindi</option>
+                        </select>
+                    </div>
+                    <div class="close-hindi-modal-text">
+                        <button type="button" class="btn close-button" data-dismiss="modal">&#x2715;</button>
+                    </div>
+                    <div class="modal-body">
+                        <div class="row">
+                            <div class="col-sm-6 col-6 form-group">
+                                <div class="d-flex align-items-center height-ratio">
+                                    <img id="imgRefreshCaptcha" src="/Content/images/attention_icn.svg" title=""
+                                         class="img-refresh-captcha" />
+
+                                </div><br />
+                            </div>
+                        </div>
+                        <h3 class="attention-heading">शिकायतकर्ता कृपया ध्यान दें:</h3>
+                        <p class="attention-heading">
+                            बीमा भरोसा (आईजीएमएस) पोर्टल शिकायतकर्ताओं/पॉलिसीधारकों से किसी भी प्रकार के भुगतान की मांग नहीं करता है।
+                        </p>
+                        <p>
+                            इसलिए, यह सलाह दी जाती है कि कोई भी भुगतान न करें और किसी भी कॉल, एसएमएस, ईमेल और धोखाधड़ी/नकली वेबसाइटों से अवगत रहें जो www.bimabharosa.irdai.gov.in जैसी भ्रामक दिखती हैं और बीमा सम्बंधी शिकायतों के त्वरित निवारण विशेष रूप से दावों के निपटान के बदले में भुगतान की मांग करती हैं।
+                        </p>
+                        <p class="blue-paragraph">
+                            इसके अलावा किसी भी क्यूआर कोड को स्कैन न करें या किसी अन्य लिंक का उपयोग न करें जो आपके खाते में भुगतान प्राप्त करने का दावा करता हो।
+                        </p>
+                        <p>
+                            आईआरडीएआई या बीमा भरोसा पोर्टल शिकायतों के निवारण के लिए पॉलिसीधारकों से किसी भी प्रकार के भुगतान की मांग नहीं करता है।
+                        </p>
+                    </div>
+                    <div class="modal-footer">
+
+                        <button type="button" id="btn_ok_1" class="btn btn-primary close-hindi-modal"> ओके </button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <script nonce="wFqoC6uflk+VD8RwtYt3Gw==">
+        var carouselExampleControls = document.querySelector('#carouselExampleControls')
+        var carousel = new bootstrap.Carousel(carouselExampleControls, {
+            interval: 10000,
+            
+        })
+      
+
+        $(document).ready(function () {
+            debugger;
+            document.getElementById('btn_ok_1').addEventListener('click', closeEnglishModal);
+            document.getElementById('btnResend').addEventListener('click', sendOTP);
+
+            //Added by Neha -- for unclaimed amount button
+            $("#btnUnclaimedAmount").click(function () {
+                window.location.href = "/Home/UnclaimedAmount";
+
+
+            });
+            $("#btnUnclaimedAmountQuery").click(function () {
+                window.location.href = "/Home/UnclaimedAmountsQuery";
+            });
+
+            //Ened by neha
+            // $('#modalOnLoginHindi').modal('hide');
+            //$('#hrefHome').addClass('active');
+            //  $('footer').addClass('fixed-bottom');
+            $('.menulinks').hide();
+            $('#resendOtp').addClass("hidden");
+            $("#divFooter").hide();
+            $(".footerdiv").hide();
+            $(".footerhindiinnerpage").hide();
+            $(".footerhindi").hide();
+
+            //getPublicIPAddress();
+            //        $("footer").addClass("fixed-bottom");
+
+            //$('#modalOnLogin').modal({
+            //    show: true
+            //});
+
+            var current = location.pathname;
+            if (current == '/' || current.toUpperCase() == '/HOME/HOME' || current == '/LoginPH/LoginPH') {
+                $('#modalOnLoginEnglish').modal({ backdrop: 'static', keyboard: false });
+                $('#modalOnLoginEnglish').modal('show');
+            }
+
+            if (current == "/") {
+                $('#hrefHome').addClass('active');
+            }
+            else {
+                $('#nav li a').each(function () {
+                    var $this = $(this);
+                    // if the current path is like this link, make it active
+                    if ($this.attr('href').indexOf(current) !== -1) {
+                        $this.addClass('active');
+                    }
+                });
+            }
+            /*$("footer").addClass("fixed-bottom");*/
+            $('.otp-java').on('keyup', function () {
+                if ($(this).val()) {
+                    $(this).next().focus();
+                }
+            });
+
+            $("#onetimepass").hide();
+            $("#btnLogin").click(function () {
+
+                // form.preventDefault();
+                $("#btnLogin").hide();
+                var _globalLanguage = "en_US";//$("#langDropdown").val();
+                var _txtvalue = $("#txtinput").val();
+                //if (_txtvalue != null || _txtvalue != "") {
+                //$("#onetimepass").show();
+                // }
+
+                if (_txtvalue.length < 10) {
+                    console.log('length', _txtvalue.length);
+                    $('#errorMobileNo').show();
+                    $('#errorMobileNo').text('*Invalid Mobile Number');
+                    return false;
+                }
+
+                if (_txtvalue == null) {
+                    $("#onetimepass").show();
+                }
+
+                //var IsLimitExceed = VerifyExceedLimit(_txtvalue);
+                //if (IsLimitExceed == 1) {
+                //    console.log('IsLimitExceed', IsLimitExceed);
+                //    return false;
+                //}
+
+
+                var JsonObject = {
+                    MobileNum: btoa(_txtvalue),
+                    GlobalLanguage: _globalLanguage
+                };
+                var EncryptData =
+                {
+                    EncryptUpdateData: Encryption(JSON.stringify(JsonObject))
+                }
+                console.log('Hi');
+                console.log(btoa(JsonObject));
+                $.ajax({
+                    type: "POST",
+                    url: "/LoginPH/LoginRequestPH",
+                    data: JSON.stringify(JsonObject),
+                    contentType: "application/json; charset=utf-8",
+                    dataType: "json",
+                    success: function (msg) {
+                        var DecryptedData = Decryption(msg.data);
+                        var ResultData = JSON.parse(DecryptedData);
+                        var Result1 = ResultData.Data
+                        var Result = JSON.parse(Result1);
+
+                        //var Result = JSON.parse(msg);
+                        let message = Result._MESSAGE_.split(",");
+                        _userid = message[1];
+                        Mobilenumber = message[2];
+                        Emailid = message[3];
+                        LoginId = message[4];
+
+                        //Start:Added for Validation For unRegistered Mobile No on 12/08/2022
+                        if (message[0] == "Invalid User") {
+
+                            $('#onetimepass').hide();
+                            $('#txtinput').focus();
+                            $('#errorMobileNo').show();
+                            $('#errorMobileNo').text('*mobile number not registered in the system');
+                            //WarningErrorDialog("Error Message", "Invalid Registered Mobile No", "");
+                            return false;
+                        }
+                        else if (message[0] == "LimitExceed") {
+                            console.log('limitExceed condition called');
+                            $('#onetimepass').show();
+                            $('#txtotp1').hide();
+                            $('#txtotp2').hide();
+                            $('#txtotp3').hide();
+                            $('#txtotp4').hide();
+                            $('#txtotp5').hide();
+                            $('#txtotp6').hide();
+                            $('#btnotpvalidate').hide();
+
+                            $('#otptextmessage').text('');
+                            $('#otptextmessage').text('You have exceed no of attempts now can try on tommorrow');
+                            return false;
+                        }
+                        //End:Added for Validation For unRegistered Mobile No on 12/08/2022
+                        else if (message[0] == "NOCOMPLAINT") {
+                            WarningErrorDialog("Error Message", "No Complaint has been registered with this Mobile Number", "");
+                            return false;
+                        }
+
+                        if (Result._STATUS_ == "SUCCESS") {
+                            console.log('LoginPH Success condition called');
+                            $('#txtotp1').show();
+                            $('#txtotp2').show();
+                            $('#txtotp3').show();
+                            $('#txtotp4').show();
+                            $('#txtotp5').show();
+                            $('#txtotp6').show();
+                            $('#btnotpvalidate').show();
+                            $('#btnResend').show();
+                            $('#errorMobileNo').hide();
+                            $('#onetimepass').show();
+
+                            $('#txtotp1').focus();
+
+                            $('#btnLogin').prop('disabled', true);
+                            $('#otptextmessage').text('A One-Time Password(OTP) has been sent to your phone number');
+
+
+                            $('#txtotp1').focus();
+                            $('#btnLogin').prop('disabled', true);
+                            $('#otptextmessage').text('A One-Time Password(OTP) has been sent to your phone number');
+                            /*$("#txtinput").prop("disabled", true);*/
+                            $("#txtinput").hide();
+                            $("#btnLogin").hide();
+
+
+                            startTimer();
+                            sessionStorage.setItem("LoginId", LoginId);
+
+                            // $('#onetimepass').attr('display:block');
+                            /* $("#otpmessage").text(message[0]);*/
+                            $('#txtotp1').focus();
+
+
+                            var uId = {
+                                'id': LoginId
+                            }
+                            //navigator.serviceWorker.controller.postMessage(uId);
+                        }
+                        else if (message[0] == "UPDATE") {
+                            var url = "/LoginPH/UpdateProfile/";
+                            window.location.href = url;
+                        }
+                        else if (message[0] == "MOBILEEMAIL") {
+                            WarningErrorDialog("Error Message", "Please Log In with your Registered Mobile Number or Email Id", "");
+                        }
+                        else {
+                            WarningErrorDialog("Error Message", message[0], "");
+                        }
+                    },
+                    error: function (msg) {
+                        HandleAjaxError(msg, "PH");
+                    }
+                });
+            });
+        });
+
+
+        function closeEnglishModal() {
+            $('#modalOnLoginEnglish').modal('hide');
+        }
+
+        function CloseHindiModal() {
+            $('#modalOnLoginHindi').modal('hide');
+        }
+
+        function onchangeLanguage() {
+            $('#modalOnLoginEnglish').modal({ backdrop: 'static', keyboard: false });
+            $('#modalOnLoginHindi').modal({ backdrop: 'static', keyboard: false });
+            $('#modalOnLoginEnglish').modal('hide');
+            $('#modalOnLoginHindi').modal('show');
+            $('#langDropdownPH option[value="Hindi"]').attr("selected", "selected");
+            document.getElementById("langDropdownPH").selectedIndex = "1";
+        }
+
+        function onchangeLanguageEnglish() {
+            debugger;
+            $('#modalOnLoginEnglish').modal({ backdrop: 'static', keyboard: false });
+            $('#modalOnLoginHindi').modal({ backdrop: 'static', keyboard: false });
+            $('#modalOnLoginHindi').modal('hide');
+            $('#modalOnLoginEnglish').modal('show');
+            document.getElementById("langDropdownPH").selectedIndex = "0";
+        }
+
+
+        //Start:Added for OTP Textbox Issue on 12/08/2022
+        $('.otp-java').on('keyup', function () {
+
+            if ($(this).val()) {
+                $(this).next().focus();
+            }
+        });
+        //End:Added for OTP Textbox Issue on 12/08/2022
+
+        var input = document.getElementsByClassName('otp-java');
+        input.onkeydown = function () {
+            var key = event.keyCode || event.charCode;
+            if (key == 8) {
+                alert('working');
+            }
+        };
+
+        function startTimer() {
+
+            var currentDate = new Date();
+            var countDownDate = new Date(currentDate.getTime() + 1 * 60000);
+            console.log('countDownDate', countDownDate);
+            // Run myfunc every second
+            var myfunc = setInterval(function () {
+
+                var now = new Date().getTime();
+                var timeleft = countDownDate - now;
+
+
+                // Calculating the days, hours, minutes and seconds left
+                var days = Math.floor(timeleft / (1000 * 60 * 60 * 24));
+                var hours = Math.floor((timeleft % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+                var minutes = Math.floor((timeleft % (1000 * 60 * 60)) / (1000 * 60));
+                var seconds = Math.floor((timeleft % (1000 * 60)) / 1000);
+                document.getElementById("timer").innerHTML = minutes + " : " + seconds
+
+                // Display the message when countdown is over
+                if (timeleft < 1) {
+                    clearInterval(myfunc);
+                    $("#txtotp1").val("");
+                    $("#txtotp2").val("");
+                    $("#txtotp3").val("");
+                    $("#txtotp4").val("");
+                    $("#txtotp5").val("");
+                    $("#txtotp6").val("");
+                    $('#txtotp1').focus();
+                    /*$('#onetimepass').hide();*/
+                    $("#btnotpvalidate").prop("disabled", true);
+                    //$("#txtotp2").prop("disabled", true);
+                    //$("#txtotp3").prop("disabled", true);
+                    //$("#txtotp4").prop("disabled", true);
+                    //$("#txtotp5").prop("disabled", true);
+                    //$("#txtotp6").prop("disabled", true);
+                    document.getElementById("timer").innerHTML = "00" + " : " + "00"
+                    $('#timer').hide();
+                    $('#resendOtp').addClass("resend-otp-block");
+                    $('#resendOtp').addClass("resend-otp-center");
+                    $('#resendOtp').addClass("resend-otp-margin");
+                    //$('#divTimer').hide();
+                    //$('#resendOtp').show();
+                    //document.getElementById("timer").innerHTML = "TIME UP!!";
+                }
+            }, 1000);
+
+        }
+        var Count = 1;
+        //Start:Added for Resend OTP on 12/08/2022
+        function sendOTP() {
+            debugger;
+            var _userid = 0;
+            var Emailid = 0;
+            var Mobilenumber = $('#txtinput').val();
+            if (Mobilenumber == '') {
+                alert('Please Enter Mobile No');
+                return false;
+            }
+            Count = Count + 1;
+            cosole.log(Count);
+            var JsonObject = {
+                Userid: _userid,
+                Email: Emailid,
+                Mobile: btoa(Mobilenumber),
+                NoOfAttempts: Count
+            };
+            CallAjaxMethod('POST', "/LoginPH/ResendOTP", JsonObject, onsuccessresendotp, onerrorresendotp);
+        }
+
+        function onsuccessresendotp(msg) {
+
+            var result = JSON.parse(msg);
+
+            if (result._STATUS_ == 'FAIL') {
+                if (result._MESSAGE_ == "LIMITEXCEED") {
+                    $('#txtotp1').hide();
+                    $('#txtotp2').hide();
+                    $('#txtotp3').hide();
+                    $('#txtotp4').hide();
+                    $('#txtotp5').hide();
+                    $('#txtotp6').hide();
+                    $('#btnotpvalidate').hide();
+                    $('#resendOtp').hide();
+                    $('#btnResend').hide();
+                    $('#otptextmessage').text('');
+                    $('#otptextmessage').text('You have exceed no of attempts now can try on tommorrow');
+                }
+            }
+            if (result._STATUS_ == 'FAIL') {
+                WarningErrorDialog("Error Header", result._MESSAGE_, "");
+            }
+            else {
+                if (result._STATUS_ == "SUCCESS") {
+                    ///Count = Count + 1;
+
+                    $("#btnotpvalidate").prop("disabled", false);
+                    //$("#txtotp2").prop("disabled", false);
+                    //$("#txtotp3").prop("disabled", false);
+                    //$("#txtotp4").prop("disabled", false);
+                    //$("#txtotp5").prop("disabled", false);
+                    //$("#txtotp6").prop("disabled", false);
+
+                    $('#timer').show();
+                    $('#resendOtp').css('display', 'none');
+                    $('#onetimepass').addClass("onetime-pass-block");
+                    $("#txtotp1").val("");
+                    $("#txtotp2").val("");
+                    $("#txtotp3").val("");
+                    $("#txtotp4").val("");
+                    $("#txtotp5").val("");
+                    $("#txtotp6").val("");
+                    $('#txtotp1').focus();
+
+                    $('#errorMobileNo').hide();
+                    $('#txtotp1').focus();
+                    $('#otptextmessage').text('A One-Time Password(OTP) has been sent to your phone number');
+                    $('#otpmessage').hide();
+
+
+                    $('#errorMobileNo').hide();
+                    $('#txtotp1').focus();
+                    $('#otptextmessage').text('A One-Time Password(OTP) has been sent to your phone number');
+                    $('#otpmessage').hide();
+
+
+                    startTimer();
+                    // $("#otpmessage").text(result._MESSAGE_.split("||")[0]);
+                    $("#hdnMobileNumber").val(result._MESSAGE_.split("||")[1]);
+                    $("#hdnEmail").val(result._MESSAGE_.split("||")[2]);
+                    //alert('OTP has successfully Resend' + result._MESSAGE_.split("||")[0]);
+                }
+                else {
+                    WarningErrorDialog("Error Header", Result._MESSAGE_, "");
+                }
+            }
+        }
+
+        function onerrorresendotp(msg) {
+            HandleAjaxError(msg, "PH");
+        }
+
+        //End:Added for Resend OTP on 12/08/2022
+
+        $("#btnotpvalidate").click(function () {
+            console.log('Hi');
+            var otp = "";
+            var otp1 = $("#txtotp1").val();
+            var otp2 = $("#txtotp2").val();
+            var otp3 = $("#txtotp3").val();
+            var otp4 = $("#txtotp4").val();
+            var otp5 = $("#txtotp5").val();
+            var otp6 = $("#txtotp6").val();
+            if (otp1 == "" && otp2 == "" && otp3 == "" && otp4 == "" && otp5 == "" && otp6 == "") {
+                WarningErrorDialog("OTP Error", ReqOTPMsg, "");
+                return false;
+            }
+            otp = otp1 + otp2 + otp3 + otp4 + otp5 + otp6;
+            if (otp.length == 6) {
+                var JsonObject = {
+                    OTP: btoa(otp),
+                    UserId: _userid,
+                    IPAddress: localStorage.getItem("IPAddress")
+                };
+                CallAjaxMethod('POST', "/LoginPH/VerifyOTP", JsonObject, onsuccessverify, onerrorverify);
+            }
+            else {
+                WarningErrorDialog("OTP Error", ReqOTPMsg, "");
+                return false;
+            }
+        });
+
+
+
+            function onsuccessverify(msg) {
+                debugger;
+            var result = JSON.parse(msg);
+            let message = result._MESSAGE_.split(",");
+            var msg = message[0];
+            var accesstoken = message[1];
+            var refreshtoken = message[2];
+
+            if (result._STATUS_ == 'FAIL') {
+                WarningErrorDialog(result._MESSAGE_);
+            }
+            else {
+                //if (msg == "Wrong OTP") {
+                //             $('#otpmessage').show();
+                //             $('#otpmessage').text('*Incorrect OTP Entered');
+                //             $('#txtotp1').focus();
+                //             //alert('Please Enter Valid OTP');
+                //         }
+
+                if (msg == "SUCCESS") {
+                    localStorage.clear();
+                    $('#otpmessage').hide();
+                    $('#txtinput').val('');
+                    let hdnUserUpdateDetails = $("#hdnUpdateUserDetail").val();
+                    let hdnMobileNumber = $("#hdnMobileNumber").val();
+                    let hdnEmailId = $("#hdnEmail").val();
+
+                    var JsonData = {
+                        MobileNumber: hdnMobileNumber,
+                        Email: hdnEmailId
+                    };
+
+                    if (hdnUserUpdateDetails == 1) {
+                        CallAjaxMethod('POST', "/LoginPH/UpdateUserMobileAndEmail", JsonData, onSuccessUserDetails, onFailureUserDetails);
+                    }
+
+                    sessionStorage.setItem("UserId", _userid);
+
+                    sessionStorage.setItem("JwtToken", accesstoken);
+                    localStorage.setItem("JwtToken_local", accesstoken);
+
+                    sessionStorage.setItem("refreshJwtToken", refreshtoken);
+                    //sessionStorage.setItem("Languagetype", $("#langDropdown").val());
+                    var DeviceToken = sessionStorage.getItem("DeviceToken");
+
+                    var JsonObject = {
+                        userid: _userid,
+                        token: DeviceToken
+                    };
+                    CallAjaxMethod('POST', "/LoginPH/InsertToken", JsonObject, onsuccessdevicetoken, onerrordevicetoken)
+
+                    var url = "/ViewUpdate/PHViewEditComplaint";
+                    window.location.href = url;
+                }
+                if (result._MESSAGE_ == "EXPIRE") {
+                    $("#otpmessage").text("OTP has been expire");
+                }
+                if (result._MESSAGE_ == "Wrong OTP") {
+                    $("#otpmessage").show();
+                    $("#otpmessage").text("You have entered Wrong OTP");
+                    $("#otptextmessage").text("");
+                    $("#txtotp1").val("");
+                    $("#txtotp2").val("");
+                    $("#txtotp3").val("");
+                    $("#txtotp4").val("");
+                    $("#txtotp5").val("");
+                    $("#txtotp6").val("");
+                    $('#txtotp1').focus();
+                }
+            }
+        }
+
+        function onerrorverify(msg) {
+            HandleAjaxError(msg, "PH");
+        }
+
+        function onsuccessdevicetoken(msg) {
+            var result = JSON.parse(msg);
+            if (result._STATUS_ == 'FAIL') {
+                WarningErrorDialog(result._MESSAGE_);
+            }
+            else {
+                if (result._STATUS_ == "SUCCESS") {
+                }
+                else {
+                }
+            }
+        }
+
+        function onerrordevicetoken(msg) {
+            HandleAjaxError(msg)
+        }
+
+        async function getPublicIPAddress() {
+            debugger;
+            try {
+                const response = await fetch('https://api.ipify.org?format=json');
+                const data = await response.json();
+                const ipAddress = data.ip;
+                localStorage.setItem("IPAddress", ipAddress);
+                console.log(ipAddress);
+            } catch (error) {
+                console.error(error);
+            }
+        }
+
+
+        function movecursor(fromTextBox, toTextBox) {
+            var length = fromTextBox.value.length;
+            var maxlength = fromTextBox.getAttribute("maxLength");
+            if (length == maxlength) {
+                document.getElementById(toTextBox).focus();
+            }
+        }
+
+        function onLinkClick() {
+
+            //   alert('ok1');
+            $("#hrAbout").addClass("active");
+        }
+
+        function onkeyupfunction() {
+
+            //  alert('ok2');
+            $('.otp-java').on('keyup', function () {
+                if ($(this).val()) {
+                    $(this).next().focus();
+                }
+            });
+
+        }
+        function myFunction() {
+            var x = document.getElementById("myTopnav");
+            if (x.className === "topnav") {
+                x.className += " responsive";
+            } else {
+                x.className = "topnav";
+            }
+            }
+
+            function Encryption(encrypteddata) {
+                var KEY = "12345678900000001234567890000000";//32 bit
+                var IV = "7061737323313233";//16 bits
+                var key = CryptoJS.enc.Utf8.parse(KEY);
+                var iv = CryptoJS.enc.Utf8.parse(IV);
+
+                var encrypted = '';
+
+                var srcs = CryptoJS.enc.Utf8.parse(encrypteddata);
+                encrypted = CryptoJS.AES.encrypt(srcs, key, {
+                    iv: iv,
+                    mode: CryptoJS.mode.CBC,
+                    padding: CryptoJS.pad.Pkcs7
+                });
+
+                return encrypted.ciphertext.toString();
+            }
+
+            function Decryption(decrypteddata) {
+                var KEY = "12345678900000001234567890000000";//32 bit
+                var IV = "7061737323313233";//16 bits
+                var key = CryptoJS.enc.Utf8.parse(KEY);
+                var iv = CryptoJS.enc.Utf8.parse(IV);
+                var encryptedHexStr = CryptoJS.enc.Hex.parse(decrypteddata);
+                var srcs = CryptoJS.enc.Base64.stringify(encryptedHexStr);
+                var decrypt = CryptoJS.AES.decrypt(srcs, key, {
+                    iv: iv,
+                    mode: CryptoJS.mode.CBC,
+                    padding: CryptoJS.pad.Pkcs7
+                });
+                var decryptedStr = decrypt.toString(CryptoJS.enc.Utf8);
+                return decryptedStr.toString();
+            }
+
+            document.addEventListener("DOMContentLoaded", function () {
+                function attachCloseEvent(selector) {
+                    document.querySelectorAll(selector).forEach(function (button) {
+                        button.addEventListener("click", function () {
+                            CloseHindiModal();
+                        });
+                    });
+                }
+
+                attachCloseEvent("#btn_ok_1");
+                attachCloseEvent("#btn_ok_2");
+                attachCloseEvent(".close-button");
+
+                var langDropdown = document.getElementById("langDropdownPH");
+
+                if (langDropdown) {
+                    langDropdown.addEventListener("change", onchangeLanguage);
+                }
+            });
+        </script>
+
+
+
+        
+        
+        <div class="menulinks">
+            <div class="pdl navbar navbar-expand-md navbar-light">
+                <div class="d-flex w-100">
+                    <div class="col-lg-2">
+                        <div class="justify-content-start d-flex align-items-center">
+                            <button type="button" class="navbar-toggler" data-toggle="collapse" data-target="#navbarCollapse">
+                                <span class="navbar-toggler-icon"></span>
+                            </button>
+
+
+                        </div>
+
+                    </div>
+                    <div class="col-lg-2 order-md-3 order-lg-3 order-xl-3 order-sm-2 d-md-none d-lg-none d-xl-none">
+                        <div class="justify-content-end d-flex align-items-center">
+                            <select id="langOption1" class="languageOption">
+                                <option value="en"></option>
+                                <option value="hi"></option>
+                            </select>
+                        </div>
+
+                    </div>
+
+                </div>
+                <div class="order-md-1 order-lg-1 order-xl-1 order-sm-3 container">
+                    <nav class="navbar navbar-expand-md navbar-light ">
+
+                        <div class="collapse navbar-collapse" id="navbarCollapse">
+
+                            <div class="navbar-nav ml-auto mt-1">
+                                <a href="/Home/Home" class="nav-item nav-link nowrap"><span class="home"></span></a>
+                                <a href="/Home/ContactUs" class="nav-item nav-link nowrap"><span class="contact"></span></a>
+                                <a href="/Home/AboutUs" class="nav-item nav-link nowrap"><span class="abt"></span></a>
+                                <a href="/Home/FAQ" class="nav-item nav-link nowrap"><span class="faq"></span></a>
+                                <a href="/Home/MobileApp" class="nav-item nav-link nowrap"><span class="mobile"></span></a>
+
+                            </div>
+
+                        </div>
+                    </nav>
+                    <div class="d-sm-none d-md-block d-none">
+                        <div class="justify-content-end d-flex align-items-center">
+                            <select id="langOption2" class="languageOption">
+                                <option value="en"></option>
+                                <option value="hi"></option>
+                                <option value="ma"></option>
+
+                            </select>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+
+
+            <div class="clear"></div>
+        </div>
+        
+
+
+            <style nonce="wFqoC6uflk+VD8RwtYt3Gw==">
+                .bima-bharosa-logo {
+                    border-right: groove;
+                    margin-right: 10px;
+                }
+
+                .bima-bharosa-logo-width {
+                    margin-top: 16px;
+                    width: 100%;
+                    height: 80%;
+                }
+
+                .designed-and-managed-by {
+                    margin-bottom: 0px;
+                    margin-top: 25px;
+                    font-weight: 700;
+                    font-size: 19px;
+                    color: rgb(39, 23, 108);
+                }
+
+                .close-hindi-modal {
+                    margin-right: 363px;
+                }
+
+                .attention-heading {
+                    color: black;
+                    font-family: Montserrat;
+                }
+
+                .blue-paragraph {
+                    color: cornflowerblue;
+                    font-family: Montserrat;
+                }
+
+                .close-hindi-modal-text {
+                    width: 155px !important;
+                    margin-top: -37px;
+                    margin-left: 722px;
+                    float: right;
+                }
+
+                .img-refresh-captcha {
+                    height: 80px;
+                    margin-inline: 366px;
+                }
+
+                .modal-custom {
+                    width: 61vw;
+                    margin-left: -137px;
+                    height: 40vw;
+                    border-radius: 14px;
+                }
+
+                .dropdown-container {
+                    width: 155px !important;
+                    margin-top: 26px;
+                    margin-left: 555px;
+                    float: right;
+                }
+
+                .dropdown-custom {
+                    width: 155px !important;
+                    margin-top: 26px;
+                    margin-right: 14px;
+                    float: right;
+                }
+
+                .btn-ok {
+                    margin: auto;
+                }
+
+                .modal-rounded {
+                    border-radius: 14px;
+                }
+
+                .img-center-container {
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    height: auto; 
+                }
+
+                .img-center {
+                    margin: auto;
+                    margin-top: -6px;
+                }
+
+                .dropdown-floating-container {
+                    float: right;
+                    margin-top: -50px;
+                }
+
+                .dropdown-styled {
+                    float: right;
+                }
+
+                .clear-both {
+                    clear: both;
+                }
+
+                .bottom-margin {
+                    margin-bottom: 65px;
+                }
+
+                .muted-class {
+                    height: 500px;
+                    width: 300px;
+                }
+
+                .btn-unclaimed-amount {
+                    margin-top: 10px;
+                }
+
+                .div-track-box {
+                    height: 75px;
+                }
+
+                .error-label {
+                    color: red;
+                    margin-left: 21px;
+                    display: none;
+                }
+
+                .error-message {
+                    color: red;
+                }
+
+                .success-message {
+                    color: forestgreen;
+                    display: block;
+                    text-align: center;
+                }
+
+                .timer-container {
+                    text-align: center;
+                    margin-top: 12px;
+                }
+
+                .timer-label {
+                    color: red;
+                    font-weight: 500;
+                }
+
+                .logo-poster {
+                    width: 201px;
+                    height: 108px;
+                }
+
+                .language-option {
+                    margin-bottom: 10px;
+                }
+
+                .text-box {
+                    font-size: 15px;
+                    padding: 5px;
+                    width: 100%;
+                    max-width: 300px; 
+                }
+
+                .error-label {
+                    color: red;
+                    margin-left: 21px;
+                    display: none;
+                }
+
+                .error-mob-no {
+                    color: red;
+                    margin-left: 21px;
+                    display: none;
+                }
+
+                .text-input {
+                    font-size: 15px;
+                }
+
+                .hidden {
+                    display: none !important;
+                }
+
+                .resend-otp-block {
+                    display: block !important;
+                }
+
+                .resend-otp-center {
+                    text-align: center;
+                }
+
+                .resend-otp-margin {
+                    margin-top: 25px;
+                }
+
+                .onetime-pass-block {
+                    display: block !important;
+                }
+
+            </style>
+    </header>
+
+    
+
+<script nonce="wFqoC6uflk+VD8RwtYt3Gw==">
+
+    $(document).ready(function () {
+        $("#divContainer").hide();
+        $("#divFooter").hide();
+        $("#divFooter1").hide();
+        $("#divFooter2").hide();
+        $(".footerdiv").show();
+        $("#footerhome").hide();
+        $(".footerhindiinnerpage").hide();
+        $(".footerhindi").hide();
+    });
+    function myFunction() {
+        var x = document.getElementById("myTopnav");
+        if (x.className === "topnav") {
+            x.className += " responsive";
+        } else {
+            x.className = "topnav";
+        }
+    }
+
+    $(document).ready(function () {
+
+        $('.accordion-button').on('click', function () {
+
+            var targetSelector = $(this).data('bs-target');
+
+            var target = $(targetSelector); // get collapse target
+            var icon = $(this).find('.accicon');
+
+            if (target.hasClass('show')) {
+                target.collapse('hide'); // collapse using Bootstrap's API
+                icon.css('transform', 'rotate(90deg)'); // right arrow
+            } else {
+                $('.accordion-collapse').collapse('hide'); // close others
+                target.collapse('show'); // open selected
+                $('.accicon').css('transform', 'rotate(90deg)'); // reset all icons
+                icon.css('transform', 'rotate(-90deg)'); // up arrow
+            }
+        });
+    });
+</script>
+<style nonce="wFqoC6uflk+VD8RwtYt3Gw==">
+    .btn-link {
+        text-decoration: none !important;
+    }
+
+    #accordion ul li, #accordion ol li {
+        font-size: 14px;
+    }
+
+    .btn-link:hover {
+        color: #fff !important;
+    }
+
+    .btn {
+        white-space: normal !important;
+    }
+
+    #accordion .card-body p {
+        font-weight: normal !important;
+    }
+
+    .footer-copyright {
+        position: sticky;
+    }
+
+    .faq-header {
+        overflow-y: scroll;
+    }
+
+    .help-documents {
+        color: cornflowerblue
+    }
+
+    .accordion-header {
+        cursor: pointer;
+        font-size: 16px;
+        font-weight: normal;
+        padding: 10px;
+        background-color: #f0f0f0;
+        border: 1px solid #ddd;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .accordion-icon {
+        transition: transform 0.3s ease;
+        font-size: 20px;
+        color: gray;
+    }
+
+        .accordion-icon.open {
+            transform: rotate(-90deg);
+        }
+
+    .accordion-content {
+        padding: 10px;
+        border: 1px solid #ddd;
+        border-top: none;
+        display: none;
+    }
+
+    .accordion-item.active .accordion-content {
+        display: block;
+    }
+</style>
+<body class="inner-body faq-header">
+    <div class="header-nav">
+        <div class="container">
+            <div>
+                <p class="header-font py-2">FREQUENTLY ASKED QUESTIONS</p>
+            </div>
+        </div>
+    </div>
+    <div>
+        <div class="container">
+            <div>
+                <p class="font-20">How can we help you</p>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="row">
+                <div class="col-sm-10 my-3">
+                    <div class="accordion-item">
+                        <div class="accordion-header">
+                            1. What should you do in case you have a grievance against Insurance Company or its Intermediary/Agent?
+                            <span class="accordion-icon">&#10095;</span>
+                        </div>
+                        <div class="accordion-content">
+                            <p>Approach the Grievance Redressal Officer of its branch or any other office that you deal with. Click here for mail ids of Grievance Redressal Officers, GRO, of all insurance companies</p>
+                            <p>Give your complaint in writing along with the necessary support documents</p>
+                            <p>Take a written acknowledgement of your complaint with the date.</p>
+                            <p>The insurance company should resolve your complaint within 15 days of its receipt.</p>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <div class="accordion-header">
+                            2. What should you do in case the resolution provided by grievance redressal officer of insurance company is unsatisfactory/ no resolution is provided within prescribed timeline?
+                            <span class="accordion-icon">&#10095;</span>
+                        </div>
+                        <div class="accordion-content">
+                            <p>In case if it is not resolved within 2 weeks or if you are unhappy with their resolution you can approach the Grievance Redressal Cell of the Policyholders Protection and Grievance Redressal Department of IRDAI:</p>
+                            <p>Call Toll Free Number 155255 (or)</p>
+                            <p>Send an e-mail to complaints@irdai.gov.in</p>
+                            <p>Make use of IRDAI's online portal - Bima Bharosa:</p>
+                            <p>Register and monitor your complaint on Bima Bharosa Portal - at https://bimabharosa.irdai.gov.in/</p>
+                            <p>Send a letter to IRDAI with your complaint:</p>
+                            <p class="help-documents"><b><a href="/HelpDocuments/policyholder complaints registration Form.pdf" target="_blank">Click here to download Complaint Registration Form </a> </b></p>
+                            <p>Fill and send the Complaint Registration Form along with any letter or enclosures, if felt necessary, by post or courier to:</p>
+                            <p>General Manager</p>
+                            <p>Policyholders Protection and Grievance Redressal Department- Grievance Redressal Cell,</p>
+                            <p>Insurance Regulatory and Development Authority of India(IRDAI),</p>
+                            <p>Sy.No.115/1,Financial District, Nanakramguda,</p>
+                            <p>Gachibowli, Hyderabad-500032</p>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <div class="accordion-header">
+                            3. What happens when I lodge a complaint on Bima Bharosa Portal - https://bimabharosa.irdai.gov.in/?
+                            <span class="accordion-icon">&#10095;</span>
+                        </div>
+                        <div class="accordion-content">
+                            <p>A complaint registered through Bima Bharosa will flow to the insurer's system as well as the IRDAI repository. A Token Number is generated on successful registration of complaint in Bima Bharosa Portal and the complaint can be tracked using the Token Number. Updating of status of the complaint in insurer system will be mirrored in the Bima Bharosa Portal and the details of the update can be viewed in the Bima Bharosa Portal under the complainant login. The final resolution provided by the insurer will be available in the complainant login of Bima Bharosa Portal.</p>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <div class="accordion-header">
+                            4. How do I track my grievance?
+                            <span class="accordion-icon">&#10095;</span>
+                        </div>
+                        <div class="accordion-content">
+                            <p>The status of the complaint is displayed after successful logging in to the Bima Bharosa Portal by the complainant.</p>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <div class="accordion-header">
+                            5. What are the various scenarios of Bima Bharosa complaint
+                            <span class="accordion-icon">&#10095;</span>
+                        </div>
+                        <div class="accordion-content">
+                            <p>Best Case Scenario: New → Acknowledged → Pending → Attended To → Closed</p>
+                            <p>If TAT crossed: New → Acknowledged →Pending → Escalated → Reopened → Attended To →Closed</p>
+                            <p>If Resolution is not acceptable by POLICY HOLDER: New →Acknowledged →Pending →Attended To →Escalated →Reopened → Attended To →Closed</p>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <div class="accordion-header">
+                            6. How do I contact the Grievance Redressal of Insurance Companies?
+                            <span class="accordion-icon">&#10095;</span>
+                        </div>
+                        <div class="accordion-content">
+                            <p>The company wise contact details Grievance Redressal Officers (GROs) and the grievance redressal</p>
+                            <p>procedure of insurance companies are made available in IRDAI’s website i.e.,<a href="https://www.irdai.gov.in/" target="_blank"> https://www.irdai.gov.in/ </a></p>
+                            <p>The direct URL/link is provided below to directly access the GRO details:</p>
+                            <p><a href="https://irdai.gov.in/list-of-gros" target="_blank">https://irdai.gov.in/list-of-gros </a></p>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <div class="accordion-header">
+                            7. How do I contact the Insurance Ombudsman?
+                            <span class="accordion-icon">&#10095;</span>
+                        </div>
+                        <div class="accordion-content">
+                            <p>The contact details of Insurance Ombudsman Centres are made available in the website of Council for</p>
+                            <p>Insurance Ombudsman (CIO) at <a href="https://www.cioins.co.in/" target="_blank"> https://www.cioins.co.in/.  </a></p>
+                            <p>The direct URL for the same is<a href="https://www.cioins.co.in/Ombudsman" target="_blank"> https://www.cioins.co.in/Ombudsman. </a> </p>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="col-sm-2 my-3 faqlink">
+                    <div class="m-2">
+                        <img src="/Content/images/psd/manual.jpg" alt="manual" class="responsive mb-3" />
+                        <p><a href="#">How to Register</a></p>
+                        <p><a href="#">Process flow of Application made</a></p>
+                        <p><a href="#">How Bima Bharosa works</a></p>
+                        <a href="/Home/UserManualDocumentDownload"><u>Click here to download user manual</u></a>
+                    </div>
+                </div>
+            </div>
+            <br />
+            <br />
+            
+        </div>
+    </div>
+
+
+</body>
+
+
+
+
+
+    
+        <script src="/Scripts/js/RegexDef.js" type="text/javascript"></script>
+    <script src="/Scripts/js/RegexPattern.js" type="text/javascript"></script>
+    
+
+    <script nonce="wFqoC6uflk+VD8RwtYt3Gw==">
+        //$("#PHUserManualDownload").click(function (e) {
+        //    var URL = window.location.origin;
+        //    var constructURL = URL + "/HelpDocuments/IRDAI - IGMS 2.0 Policy Holder User Manual - 1.pdf";
+        //    //window.location.href = "/Home/UserManualDocumentDownload?role=PH";
+        //    window.open(constructURL);
+        //});
+        //</script>
+
+
+    <script nonce="wFqoC6uflk+VD8RwtYt3Gw==">
+
+        $(document).ready(function () {
+            $("#divContainer").hide();
+            $("#divFooter").hide();
+            // $(".login-btn").hide();
+            $(".footerdiv").show();
+        });
+
+        function myFunction() {
+            var x = document.getElementById("myTopnav");
+            if (x.className === "topnav") {
+                x.className += " responsive";
+            } else {
+                x.className = "topnav";
+            }
+        }
+
+        $(document).ready(function () {
+            console.log('Accordion script initialized');
+
+            // Keep the first accordion open by default
+            $('.accordion-item:first .accordion-content').show(); // Show the first answer
+            $('.accordion-item:first .accordion-icon').css('transform', 'rotate(-90deg)'); // Rotate icon upward
+
+            // When any accordion header is clicked
+            $('.accordion-header').on('click', function () {
+                console.log('Accordion header clicked');
+
+                var target = $(this).next('.accordion-content'); // Get the content div for the clicked header
+                var icon = $(this).find('.accordion-icon');
+
+                if (target.is(':visible')) {
+                    // Collapse: hide the content and rotate the icon
+                    console.log('Currently expanded → collapsing');
+                    target.slideUp(); // Collapse the content
+                    icon.css('transform', 'rotate(90deg)'); // Rotate to the right
+                    console.log('Icon rotated to 90deg (right)');
+                } else {
+                    // Expand: show the content and rotate the icon
+                    console.log('Currently collapsed → expanding');
+                    $('.accordion-content').slideUp(); // Close all others
+                    $('.accordion-icon').css('transform', 'rotate(90deg)'); // Reset all icons to right
+
+                    target.slideDown(); // Open the selected content
+                    icon.css('transform', 'rotate(-90deg)'); // Rotate to the up position
+                    console.log('Icon rotated to -90deg (up)');
+                }
+            });
+        });
+    </script>
+
+    <div class="footerdiv">
+        <div class="container">
+
+            <div class="row mt10">
+                <div class="col-md-6">
+                    <div class="ft1">
+                        <p class="text-left">Copyright © 2024 | All Rights Reserved.</p>
+                        <p class="text-left">Insurance Regulatory and Development Authority of India. (Version 2.0.0 )</p>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="ft2">
+                        <p class="text-right">The site can be best viewed at 1420 x 768 resolution in </p>
+                        <p class="text-right">Google Chrome 87+, Microsoft Edge, Mozilla 85+, IE 11, Safari 14+.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="clear"></div>
+        </div>
+        <div class="clear"></div>
+    </div>
+
+    <div class="footerhindiinnerpage">
+        <div class="container">
+
+            <div class="row mt10">
+                <div class="col-md-6">
+                    <div class="ft1">
+                        <p class="text-left">कॉपीराइट © 2024 | सर्वाधिकार सुरक्षित।</p>
+                        <p class="text-left">भारतीय बीमा नियामक एवं विकास प्राधिकरण। (संस्करण 2.0.0)</p>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="ft2">
+                        <p class="text-right">साइट को 1420 x 768 रिज़ॉल्यूशन में सबसे अच्छी तरह से देखा जा सकता है </p>
+                        <p class="text-right">Google क्रोम 87+, माइक्रोसॉफ्ट एज, मोज़िला 85+, आईई 11, सफारी 14+.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="clear"></div>
+        </div>
+        <div class="clear"></div>
+    </div>
+    
+    <!--Footer Start-->
+    
+    <!--Footer End-->
+    <script nonce="wFqoC6uflk+VD8RwtYt3Gw==">
+        let deferredPrompt;
+        const addBtn = document.querySelector('.md-toast-bottom-full-width');
+        addBtn.classList.add("hidden");
+
+        window.addEventListener('beforeinstallprompt', function (e) { //=> not supported in IE 11
+            // Prevent Chrome 67 and earlier from automatically showing the prompt
+            e.preventDefault();
+            // Stash the event so it can be triggered later.
+            deferredPrompt = e;
+            // Update UI to notify the user they can add to home screen
+            addBtn.classList.add("block");
+        });
+        addBtn.addEventListener('click', function (e) { // =>
+            // hide our user interface that shows our A2HS button
+            addBtn.classList.add("hidden");
+
+            // Show the prompt
+            deferredPrompt.prompt();
+            // Wait for the user to respond to the prompt
+            deferredPrompt.userChoice.then(function (choiceResult) { //=>
+                if (choiceResult.outcome === 'accepted') {
+                    addBtn.classList.add("hidden");
+
+                    window.location.href = window.location.href;
+                } else {
+                    addBtn.classList.add("block");
+                }
+                deferredPrompt = null;
+            });
+        });
+    </script>
+
+    <script type="text/javascript" language="javascript" nonce="wFqoC6uflk+VD8RwtYt3Gw==">
+        var LoginUrl = "/LoginPH/LoginRequestPH";
+        var SelectedLanguage;
+        var cookieData = document.cookie.split(";");
+        setLangToDropDown();
+        function setLangToDropDown() {
+            //for (i = 0; i < cookieData.length; i++) {
+            //    if (cookieData[i].split("=")[0].trim() == "portal-culture") {
+            //        //document.getElementsByClassName("languageOption").value = cookieData[i].split("=")[1];
+            //        $(".languageOption").val(cookieData[i].split("=")[1]);
+            //        SelectedLanguage = cookieData[i].split("=")[1];
+            //    }
+
+            //}
+
+            var SelectedLanguage = "en";
+            $(".languageOption").val(SelectedLanguage);
+        }
+
+        if (SelectedLanguage == null || SelectedLanguage == undefined || SelectedLanguage == '') {
+            SelectedLanguage = 'en';
+            localStorage.setItem('portal-culture', 'en');
+            TranslatePage();
+        }
+
+        SetLanguageServerSide(SelectedLanguage);
+
+
+
+        $(".languageOption").change(function (e) {
+            $(".languageOption").val(this.value);
+            TranslatePage();
+        });
+
+
+
+        function SetLanguageServerSide(choosedLanguage) {
+            //document.getElementById("langOption").value = choosedLanguage;
+           // document.getElementsByClassName("languageOption").value = choosedLanguage;
+            $(".languageOption").val(choosedLanguage);
+
+            //Set Language at Server Side
+            $.ajax({
+                url: "/Home/SetLanguageInSession",
+                method: "GET",
+                async: false,
+                data: { lang: choosedLanguage },
+                success: function () {
+                    //window.location.reload();
+                },
+                error: function () {
+
+                }
+            });
+        }
+
+
+        function TranslatePage() {
+           // alert('Translatepage');
+           // SelectedLanguage = $("#langOption").val();
+            SelectedLanguage = $(".languageOption").val();
+            SetLanguageServerSide(SelectedLanguage);
+
+            // Reload the page only if the language has changed
+            if (sessionStorage.getItem("lastSelectedLanguage") !== SelectedLanguage) {
+                sessionStorage.setItem("lastSelectedLanguage", SelectedLanguage);
+                window.location.reload();
+            }
+        }
+
+
+
+
+        $("#btnRegComplaint").click(function (e) {
+
+            window.open("/RegComplaint/RegisterComplaint", "_self");
+        });
+
+        $("#btnWhat").click(function (e) {
+           window.open("/Home/WhatNew", "_self");
+
+
+        });
+
+
+        $("#btnChairman").click(function (e) {
+            window.open("/Home/Chairman", "_self");
+
+
+        });
+
+
+        $("#btnDashboard").click(function (e) {
+            window.open("/Home/Dashboard", "_self");
+
+
+        });
+
+    </script>
+    <style nonce="wFqoC6uflk+VD8RwtYt3Gw==">
+        .hidden {
+            display: none;
+        }
+
+        .block {
+            display: block;
+        }
+    </style>
+    
+</body>
+</html>
